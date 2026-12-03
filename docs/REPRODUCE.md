@@ -40,7 +40,7 @@ python scripts/build_snapshot.py --workspace /path/to/s6e11 --output .local/repl
 python scripts/build_snapshot.py --workspace /path/to/s6e11 --output .local/replay-full.zip
 ```
 
-`replay-p01.zip` is about 38 MB and contains the six upstream files necessary for P01. `replay-full.zip` is about 769 MB and adds the source predictions for the historical ensemble, ablations, final batch, held-out pairwise correction and J08. Allocate about 3 GB of free disk space for the full input, temporary work files, and outputs. The competition CSVs are acquired separately. The repository tracks hashes and aggregate evidence.
+`replay-p01.zip` is about 38 MB and contains the six upstream files necessary for P01. `replay-full.zip` is about 769 MB and adds the source predictions for the historical ensemble, ablations, final batch, held-out pairwise correction and J08. Allocate about 3 GB of free disk space for the full input, temporary work files, and outputs. The competition CSVs are acquired separately. The repository tracks hashes and aggregate evidence. ZIP hashes identify the supplied archives. Repacking can change the archive hash, and the runner verifies the hash of each extracted input. [Companion archive checksums](../evidence/snapshot_checksums.json)
 
 ## Run and read the audit
 
@@ -65,6 +65,6 @@ python scripts/refit.py trees --data-dir .local/data --output runs/trees --threa
 python scripts/refit.py j08 --data-dir .local/data --snapshot .local/replay-full.zip --output runs/j08
 ```
 
-The refits emit `oof.parquet`, `test_scores.parquet`, and `metrics.json`. The tree route also outputs fold-wise test predictions and a CSV. Training is checked against the historical AUC with tolerance `2e-5` for the tree route and `2e-6` for J08. Different numerical libraries, CPUs or accelerators can change fitted values. The exact historical submission uses the replay route.
+The refits emit `oof.parquet`, `test_scores.parquet`, `metrics.json`, and `refit_comparison.json`. The tree route also outputs fold-wise test predictions and a CSV. Training is checked against the historical AUC with tolerance `2e-5` for the tree route and `2e-6` for J08. Different numerical libraries, CPUs or accelerators can change fitted values. The exact historical submission uses the replay route. On the verification machine, the tree blend took about six minutes and produced `0.950530235` against the historical `0.950527406`. Both J08 OOF AUCs and both test rank hashes matched. [Tree refit evidence](../evidence/trees_refit_verified.json) · [J08 refit evidence](../evidence/j08_refit_verified.json)
 
 The other runs are notebook recipes. Run `python build_notebook.py --help` from the repository root for all variants. The generated `kaggle/<folder>/training.ipynb` and metadata can be used to create a Kaggle notebook. Replace the historical owner in `kernel-metadata.json` with your account before using the Kaggle CLI. `tpu-smoke` and `tpu-full` need the SHA-pinned Storyteller reference at the path specified in `build_tpu.py`. The full local snapshot contains that exact notebook under `research/sources/tpu/`. [Experiment-to-recipe mapping](EXPERIMENTS.md#experiment-map)

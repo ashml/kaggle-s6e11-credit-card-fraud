@@ -2,8 +2,10 @@
 
 import hashlib
 import json
+import os
 import shutil
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -63,12 +65,17 @@ def copy_data(source, destination):
 def build_snapshot(source, destination, scope):
     manifest = file_manifest()
     paths = snapshot_paths(scope)
+    if destination.exists():
+        raise FileExistsError(f"Snapshot already exists: {destination}")
     for name in paths:
         verify(source / name, manifest[name])
     destination.parent.mkdir(parents=True, exist_ok=True)
-    with ZipFile(destination, "x", compression=ZIP_DEFLATED, compresslevel=3) as archive:
-        for name in paths:
-            archive.write(source / name, name)
+    with TemporaryDirectory(prefix="snapshot-", dir=destination.parent) as work:
+        temporary = Path(work) / destination.name
+        with ZipFile(temporary, "w", compression=ZIP_DEFLATED, compresslevel=3) as archive:
+            for name in paths:
+                archive.write(source / name, name)
+        os.link(temporary, destination)
     return len(paths)
 
 
@@ -76,10 +83,12 @@ def unpack_snapshot(source, destination, scope, *, names=None):
     manifest = file_manifest()
     with ZipFile(source) as archive:
         file_names = archive.namelist()
-        if len(set(file_names)) != len(file_names):
+        members = set(file_names)
+        if len(members) != len(file_names):
             raise ValueError("Duplicate names in snapshot")
-        for name in snapshot_paths(scope) if names is None else names:
-            if name not in file_names:
+        requested = snapshot_paths(scope) if names is None else names
+        for name in requested:
+            if name not in members:
                 raise ValueError(f"{source.name} does not contain {name}")
             if archive.getinfo(name).file_size != manifest[name]["bytes"]:
                 raise ValueError(f"Unexpected uncompressed size: {name}")

@@ -8,7 +8,7 @@ from tempfile import TemporaryDirectory
 
 import numpy as np
 
-from inputs import EVIDENCE, ROOT, copy_data, load_json, unpack_snapshot
+from inputs import EVIDENCE, ROOT, copy_data, load_json, unpack_snapshot, write_json
 
 sys.path.insert(0, str(ROOT))
 
@@ -42,10 +42,16 @@ def verify(output, run):
     actual = load_json(output / "metrics.json")
     expected = load_json(EVIDENCE / "campaign" / f"{run}.json")
     metric, tolerance = ("auc", 2e-6) if run == "cpu_final_meta" else ("pooled_auc", 2e-5)
+    if actual.get("fold_sha256") != expected.get("fold_sha256"):
+        raise ValueError("Training fold hash differs")
+    comparison = {}
     for name, old in expected["metrics"].items():
         new = actual["metrics"][name][metric]
-        np.testing.assert_allclose(new, old[metric], atol=tolerance, rtol=0, err_msg=name)
+        comparison[name] = {"auc": new, "historical_auc": old[metric], "delta": new - old[metric]}
         print(f"{name} {new:.9f} (historical {old[metric]:.9f})")
+    write_json(output / "refit_comparison.json", {"auc_tolerance": tolerance, "models": comparison})
+    for name, check in comparison.items():
+        np.testing.assert_allclose(check["auc"], check["historical_auc"], atol=tolerance, rtol=0, err_msg=name)
 
 
 def main():
@@ -72,13 +78,14 @@ def main():
         results = work / "results"
         if args.model == "j08":
             refit_j08(work, args.snapshot, results)
-            verify(results, "cpu_final_meta")
+            run = "cpu_final_meta"
         else:
             from train import main as train
 
             train(data_dir=data, out=results, threads=args.threads)
-            verify(results, "own_trees")
+            run = "own_trees"
         results.rename(output)
+    verify(output, run)
 
 
 if __name__ == "__main__":
