@@ -1,0 +1,66 @@
+{
+  "metrics": {
+    "glm_bpe_rate": {
+      "raw_auc": 0.9503466168706058,
+      "fold_rank_auc": 0.9503728756345122,
+      "test_cdf_auc": 0.9503767111514763,
+      "raw_fold_auc": [
+        0.9487890501370791,
+        0.9507065625654723,
+        0.9552343975260967,
+        0.9513664223249366,
+        0.9457672808119111
+      ],
+      "raw_fold_median": [
+        -6.5626764042915315,
+        -6.538688769803557,
+        -6.503381000685836,
+        -6.519235338393962,
+        -6.560063055086943
+      ],
+      "test_fold_median": [
+        -6.560472982930829,
+        -6.541670991277421,
+        -6.507616529491372,
+        -6.520990073221739,
+        -6.564189481950137
+      ]
+    },
+    "offset_bpe_rate": {
+      "raw_auc": 0.9506694365756118,
+      "fold_rank_auc": 0.9507023690085227,
+      "test_cdf_auc": 0.9507051770183655,
+      "raw_fold_auc": [
+        0.9492357275333161,
+        0.9510175013503501,
+        0.955358650617087,
+        0.9518173272189132,
+        0.9460820227872506
+      ],
+      "raw_fold_median": [
+        -6.570065000686993,
+        -6.5573690626082,
+        -6.5092684862583905,
+        -6.529729657019738,
+        -6.577856875393928
+      ],
+      "test_fold_median": [
+        -6.567019837630175,
+        -6.558123921427253,
+        -6.515389031627036,
+        -6.527823902036084,
+        -6.580407600120399
+      ]
+    }
+  },
+  "sources": {
+    "artifacts\\campaign\\cpu_glm_rate\\oof.parquet": "8c50fbaa8920a4fe2ecb8c43c89035cdbbeed673013ad116d30469006a27e5a4",
+    "artifacts\\campaign\\cpu_glm_rate\\test_scores.parquet": "48058a35575325dcbb00b482461524b589e41db57f8271656d486a57e4fce5eb",
+    "artifacts\\campaign\\cpu_glm_rate\\test_fold_0.npz": "58b230db37afdeb65ad834458b3acf6cb78e7a28d25c43f6ccea945cfd041bbb",
+    "artifacts\\campaign\\cpu_glm_rate\\test_fold_1.npz": "147230eccf8954a537e3311feabdf1c8a9afdc84edef82f96a373b35d45c612b",
+    "artifacts\\campaign\\cpu_glm_rate\\test_fold_2.npz": "2fdd7f808a0194d3e928790303abc52721beb738113de15c559dc9646fe9d918",
+    "artifacts\\campaign\\cpu_glm_rate\\test_fold_3.npz": "fcb7410b56889a86bb878df81f04821f226c678db911acde39e0021f386bee8f",
+    "artifacts\\campaign\\cpu_glm_rate\\test_fold_4.npz": "074eb97eceb08e7fbe9a1bf88c00ed0a81ac9a01caadde83480368c1d5ec5a27"
+  },
+  "validation": "No label is used to fit score maps. Shared fold OOF selection remains exploratory."
+}

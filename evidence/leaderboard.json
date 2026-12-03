@@ -1,0 +1,9 @@
+{
+  "competition": "playground-series-s6e11",
+  "retrieved_date": "2026-12-03",
+  "team": "ASHML",
+  "team_id": 17255122,
+  "private": {"rank": 163, "auc": "0.94948"},
+  "public": {"rank": 604, "auc": "0.95393"},
+  "source": "https://www.kaggle.com/competitions/playground-series-s6e11/leaderboard"
+}

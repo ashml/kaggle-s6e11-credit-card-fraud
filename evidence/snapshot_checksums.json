@@ -1,0 +1,10 @@
+{
+  "replay-full.zip": {
+    "bytes": 768885905,
+    "sha256": "8e9c0a931f86b52a4cb7e080474f3472c32bb98eec36f95728050783d7a5300a"
+  },
+  "replay-p01.zip": {
+    "bytes": 38075019,
+    "sha256": "e05c5adbe1c7082202d90d9626e88528d5613dbbec132107c1f97a406a4fab2d"
+  }
+}

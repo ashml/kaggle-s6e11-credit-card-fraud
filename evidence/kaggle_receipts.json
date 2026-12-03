@@ -1,0 +1,353 @@
+[
+  {
+    "ref": 59198399,
+    "fileName": "late_P01_soft_extra_cells.csv",
+    "date": "2026-12-01T08:59:21.110000",
+    "description": "S6E11 post-deadline audit | late_P01_soft_extra_cells | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95332",
+    "privateScore": "0.94948"
+  },
+  {
+    "ref": 59198398,
+    "fileName": "late_P01_rishabh10_diagnostic.csv",
+    "date": "2026-12-01T08:59:18.507000",
+    "description": "S6E11 post-deadline audit | late_P01_rishabh10_diagnostic | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95321",
+    "privateScore": "0.94952"
+  },
+  {
+    "ref": 59198392,
+    "fileName": "late_P01_extra_cells.csv",
+    "date": "2026-12-01T08:59:07.133000",
+    "description": "S6E11 post-deadline audit | late_P01_extra_cells | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95349",
+    "privateScore": "0.94786"
+  },
+  {
+    "ref": 59198388,
+    "fileName": "late_P01_j03_05.csv",
+    "date": "2026-12-01T08:59:05.267000",
+    "description": "S6E11 post-deadline audit | late_P01_j03_05 | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95320",
+    "privateScore": "0.94948"
+  },
+  {
+    "ref": 59198380,
+    "fileName": "late_P01_B00_equal.csv",
+    "date": "2026-12-01T08:58:58.890000",
+    "description": "S6E11 post-deadline audit | late_P01_B00_equal | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95340",
+    "privateScore": "0.94937"
+  },
+  {
+    "ref": 59198379,
+    "fileName": "late_P01_attention10.csv",
+    "date": "2026-12-01T08:58:57.430000",
+    "description": "S6E11 post-deadline audit | late_P01_attention10 | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95316",
+    "privateScore": "0.94946"
+  },
+  {
+    "ref": 59198378,
+    "fileName": "late_P01_attention05.csv",
+    "date": "2026-12-01T08:58:56.837000",
+    "description": "S6E11 post-deadline audit | late_P01_attention05 | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95321",
+    "privateScore": "0.94948"
+  },
+  {
+    "ref": 59198376,
+    "fileName": "late_P01_xiffly10.csv",
+    "date": "2026-12-01T08:58:52.237000",
+    "description": "S6E11 post-deadline audit | late_P01_xiffly10 | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95315",
+    "privateScore": "0.94951"
+  },
+  {
+    "ref": 59198372,
+    "fileName": "late_J08_pairwise.csv",
+    "date": "2026-12-01T08:58:48.963000",
+    "description": "S6E11 post-deadline audit | late_J08_pairwise | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95313",
+    "privateScore": "0.94952"
+  },
+  {
+    "ref": 59198371,
+    "fileName": "late_J08_bce.csv",
+    "date": "2026-12-01T08:58:47.643000",
+    "description": "S6E11 post-deadline audit | late_J08_bce | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95319",
+    "privateScore": "0.94950"
+  },
+  {
+    "ref": 59198354,
+    "fileName": "submission_wide_with_tpu20.csv",
+    "date": "2026-12-01T08:57:50.903000",
+    "description": "S6E11 post-deadline audit | submission_wide_with_tpu20 | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95318",
+    "privateScore": "0.94882"
+  },
+  {
+    "ref": 59198352,
+    "fileName": "submission_wide_with_tpu10.csv",
+    "date": "2026-12-01T08:57:50.003000",
+    "description": "S6E11 post-deadline audit | submission_wide_with_tpu10 | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95306",
+    "privateScore": "0.94856"
+  },
+  {
+    "ref": 59198345,
+    "fileName": "submission_wide_with_own20.csv",
+    "date": "2026-12-01T08:57:44.237000",
+    "description": "S6E11 post-deadline audit | submission_wide_with_own20 | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95285",
+    "privateScore": "0.94850"
+  },
+  {
+    "ref": 59198344,
+    "fileName": "submission_wide_with_mlp10.csv",
+    "date": "2026-12-01T08:57:42.040000",
+    "description": "S6E11 post-deadline audit | submission_wide_with_mlp10 | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95287",
+    "privateScore": "0.94843"
+  },
+  {
+    "ref": 59198343,
+    "fileName": "submission_wide_with_compact.csv",
+    "date": "2026-12-01T08:57:40.640000",
+    "description": "S6E11 post-deadline audit | submission_wide_with_compact | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95296",
+    "privateScore": "0.94857"
+  },
+  {
+    "ref": 59198335,
+    "fileName": "submission_wide_with_own10.csv",
+    "date": "2026-12-01T08:57:34.533000",
+    "description": "S6E11 post-deadline audit | submission_wide_with_own10 | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95288",
+    "privateScore": "0.94840"
+  },
+  {
+    "ref": 59198323,
+    "fileName": "submission_wide_wall_two_regions.csv",
+    "date": "2026-12-01T08:57:23.880000",
+    "description": "S6E11 post-deadline audit | submission_wide_wall_two_regions | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95347",
+    "privateScore": "0.94925"
+  },
+  {
+    "ref": 59198322,
+    "fileName": "submission_wide_wall_with_own_all10.csv",
+    "date": "2026-12-01T08:57:23.650000",
+    "description": "S6E11 post-deadline audit | submission_wide_wall_with_own_all10 | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95332",
+    "privateScore": "0.94923"
+  },
+  {
+    "ref": 59198320,
+    "fileName": "submission_wide_wall_with_own10.csv",
+    "date": "2026-12-01T08:57:22.930000",
+    "description": "S6E11 post-deadline audit | submission_wide_wall_with_own10 | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95332",
+    "privateScore": "0.94922"
+  },
+  {
+    "ref": 59198315,
+    "fileName": "submission_wide_wall_equal.csv",
+    "date": "2026-12-01T08:57:16.327000",
+    "description": "S6E11 post-deadline audit | submission_wide_wall_equal | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95342",
+    "privateScore": "0.94920"
+  },
+  {
+    "ref": 59198313,
+    "fileName": "submission_wide_wall_own_floor.csv",
+    "date": "2026-12-01T08:57:15.330000",
+    "description": "S6E11 post-deadline audit | submission_wide_wall_own_floor | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95336",
+    "privateScore": "0.94928"
+  },
+  {
+    "ref": 59198312,
+    "fileName": "submission_wide_tpu10_floor.csv",
+    "date": "2026-12-01T08:57:14.813000",
+    "description": "S6E11 post-deadline audit | submission_wide_tpu10_floor | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95309",
+    "privateScore": "0.94861"
+  },
+  {
+    "ref": 59198303,
+    "fileName": "submission_wide_lm.csv",
+    "date": "2026-12-01T08:57:06.557000",
+    "description": "S6E11 post-deadline audit | submission_wide_lm | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95285",
+    "privateScore": "0.94824"
+  },
+  {
+    "ref": 59198302,
+    "fileName": "submission_wide_floor.csv",
+    "date": "2026-12-01T08:57:05.397000",
+    "description": "S6E11 post-deadline audit | submission_wide_floor | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95289",
+    "privateScore": "0.94828"
+  },
+  {
+    "ref": 59198299,
+    "fileName": "submission_own_tree_mlp.csv",
+    "date": "2026-12-01T08:57:03.187000",
+    "description": "S6E11 post-deadline audit | submission_own_tree_mlp | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95050",
+    "privateScore": "0.94756"
+  },
+  {
+    "ref": 59198296,
+    "fileName": "B00_public50.csv",
+    "date": "2026-12-01T08:56:56.440000",
+    "description": "S6E11 post-deadline audit | B00_public50 | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95377",
+    "privateScore": "0.94916"
+  },
+  {
+    "ref": 59198294,
+    "fileName": "submission_compact_with_own.csv",
+    "date": "2026-12-01T08:56:54.417000",
+    "description": "S6E11 post-deadline audit | submission_compact_with_own | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95180",
+    "privateScore": "0.94889"
+  },
+  {
+    "ref": 59198292,
+    "fileName": "submission_own_fixed_blend.csv",
+    "date": "2026-12-01T08:56:52.487000",
+    "description": "S6E11 post-deadline audit | submission_own_fixed_blend | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95053",
+    "privateScore": "0.94745"
+  },
+  {
+    "ref": 59198289,
+    "fileName": "submission_compact.csv",
+    "date": "2026-12-01T08:56:43.470000",
+    "description": "S6E11 post-deadline audit | submission_compact | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95204",
+    "privateScore": "0.94919"
+  },
+  {
+    "ref": 59198287,
+    "fileName": "B04_own_j03_10.csv",
+    "date": "2026-12-01T08:56:42.373000",
+    "description": "S6E11 post-deadline audit | B04_own_j03_10 | pre-deadline recipe",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95335",
+    "privateScore": "0.94928"
+  },
+  {
+    "ref": 59198222,
+    "fileName": "P01_public50.csv",
+    "date": "2026-12-01T08:54:54.967000",
+    "description": "S6E11 post-deadline audit | P01 + P02 50/50 | frozen final-day diagnostic",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95369",
+    "privateScore": "0.94930"
+  },
+  {
+    "ref": 59174100,
+    "fileName": "P03_P01_pairwise25.csv",
+    "date": "2026-11-30T20:30:51.013000",
+    "description": "S6E11 P03 | frozen P01 + quarter of archived pairwise rank correction | fixed holdout delta +0.000021",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95325",
+    "privateScore": "0.94948"
+  },
+  {
+    "ref": 59106605,
+    "fileName": "H01_ladder_cv20.csv",
+    "date": "2026-11-29T13:55:35.880000",
+    "description": "S6E11 H01 | B00 80 public Ladder v7 CV file20 Z1 | no paired OOF",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95364",
+    "privateScore": "0.94917"
+  },
+  {
+    "ref": 59106595,
+    "fileName": "P02_ladder_cv_open.csv",
+    "date": "2026-11-29T13:55:20.557000",
+    "description": "S6E11 P02 | public Ladder v7 CV file 2/3 Davut 1/3 Z1 Z3 | no paired OOF",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95393",
+    "privateScore": "0.94894"
+  },
+  {
+    "ref": 59106585,
+    "fileName": "B02_xiffly10.csv",
+    "date": "2026-11-29T13:55:03.627000",
+    "description": "S6E11 B02 | B00 90 Xiffly frequency XGB10 Z1 | paired OOF 0.952716",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95334",
+    "privateScore": "0.94932"
+  },
+  {
+    "ref": 59106570,
+    "fileName": "B03_public20.csv",
+    "date": "2026-11-29T13:54:46.633000",
+    "description": "S6E11 B03 | B00 80 DhanMix10 Sameer10 Z1 | F42 OOF 0.952715",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95340",
+    "privateScore": "0.94930"
+  },
+  {
+    "ref": 59106558,
+    "fileName": "B01.csv",
+    "date": "2026-11-29T13:54:29.923000",
+    "description": "S6E11 B01 | four public stacks equal logit rank Z1 Z3 | F42 OOF 0.952730",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95320",
+    "privateScore": "0.94939"
+  },
+  {
+    "ref": 59106544,
+    "fileName": "P01_open_stacks.csv",
+    "date": "2026-11-29T13:54:09.423000",
+    "description": "S6E11 P01 | Davut50 DhanMix25 Sameer25 Z1 Z3 | F42 OOF 0.952757",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95324",
+    "privateScore": "0.94948"
+  },
+  {
+    "ref": 59106387,
+    "fileName": "submission_wide_wall_floor.csv",
+    "date": "2026-11-29T13:50:39.573000",
+    "description": "S6E11 B00 | frozen Wide LM + Davut 50/50, Z1 | F42 OOF 0.952702",
+    "status": "SubmissionStatus.COMPLETE",
+    "publicScore": "0.95346",
+    "privateScore": "0.94925"
+  }
+]

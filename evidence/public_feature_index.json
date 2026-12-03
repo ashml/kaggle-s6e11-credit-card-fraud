@@ -1,0 +1,4190 @@
+{
+  "count": 87,
+  "method": "References are text matches in code, including possible inactive branches. Score mentions are not verified.",
+  "notebooks": {
+    "adilshamim8/predicting-credit-card-fraud-101": {
+      "source": "https://www.kaggle.com/code/adilshamim8/predicting-credit-card-fraud-101",
+      "code_references": {
+        "exact_and_target_encoding": [
+          {
+            "cell": 8,
+            "line": 140
+          },
+          {
+            "cell": 8,
+            "line": 142
+          },
+          {
+            "cell": 8,
+            "line": 143
+          }
+        ],
+        "digits_and_bins": [
+          {
+            "cell": 8,
+            "line": 51
+          },
+          {
+            "cell": 8,
+            "line": 71
+          },
+          {
+            "cell": 8,
+            "line": 83
+          }
+        ],
+        "frequency_and_support": [
+          {
+            "cell": 23,
+            "line": 115
+          },
+          {
+            "cell": 23,
+            "line": 137
+          }
+        ],
+        "one_hot_and_embeddings": [
+          {
+            "cell": 12,
+            "line": 122
+          },
+          {
+            "cell": 12,
+            "line": 127
+          },
+          {
+            "cell": 16,
+            "line": 36
+          }
+        ],
+        "interactions": [
+          {
+            "cell": 4,
+            "line": 32
+          },
+          {
+            "cell": 8,
+            "line": 229
+          },
+          {
+            "cell": 8,
+            "line": 238
+          }
+        ],
+        "glm_offset": [
+          {
+            "cell": 4,
+            "line": 24
+          },
+          {
+            "cell": 10,
+            "line": 42
+          },
+          {
+            "cell": 10,
+            "line": 45
+          }
+        ],
+        "tail_rules": [
+          {
+            "cell": 4,
+            "line": 36
+          },
+          {
+            "cell": 21,
+            "line": 367
+          },
+          {
+            "cell": 21,
+            "line": 423
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 50
+          },
+          {
+            "cell": 4,
+            "line": 6
+          },
+          {
+            "cell": 6,
+            "line": 74
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "aikoog/fraudlab-reproducible-neural-fraud-detection": {
+      "source": "https://www.kaggle.com/code/aikoog/fraudlab-reproducible-neural-fraud-detection",
+      "code_references": {
+        "exact_and_target_encoding": [
+          {
+            "cell": 15,
+            "line": 24
+          },
+          {
+            "cell": 15,
+            "line": 236
+          },
+          {
+            "cell": 15,
+            "line": 245
+          }
+        ],
+        "digits_and_bins": [
+          {
+            "cell": 6,
+            "line": 135
+          },
+          {
+            "cell": 7,
+            "line": 53
+          },
+          {
+            "cell": 7,
+            "line": 62
+          }
+        ],
+        "frequency_and_support": [
+          {
+            "cell": 8,
+            "line": 134
+          },
+          {
+            "cell": 12,
+            "line": 34
+          },
+          {
+            "cell": 12,
+            "line": 70
+          }
+        ],
+        "one_hot_and_embeddings": [
+          {
+            "cell": 15,
+            "line": 20
+          },
+          {
+            "cell": 15,
+            "line": 84
+          },
+          {
+            "cell": 15,
+            "line": 301
+          }
+        ],
+        "interactions": [
+          {
+            "cell": 11,
+            "line": 27
+          },
+          {
+            "cell": 11,
+            "line": 29
+          },
+          {
+            "cell": 14,
+            "line": 30
+          }
+        ],
+        "numeric_tokens": [
+          {
+            "cell": 7,
+            "line": 56
+          },
+          {
+            "cell": 11,
+            "line": 33
+          },
+          {
+            "cell": 11,
+            "line": 35
+          }
+        ],
+        "glm_offset": [
+          {
+            "cell": 17,
+            "line": 15
+          },
+          {
+            "cell": 17,
+            "line": 64
+          },
+          {
+            "cell": 17,
+            "line": 90
+          }
+        ],
+        "splines_and_density": [
+          {
+            "cell": 15,
+            "line": 22
+          },
+          {
+            "cell": 15,
+            "line": 842
+          }
+        ],
+        "target_first_likelihood": [
+          {
+            "cell": 10,
+            "line": 108
+          },
+          {
+            "cell": 10,
+            "line": 136
+          },
+          {
+            "cell": 30,
+            "line": 86
+          }
+        ],
+        "probability_stacking": [
+          {
+            "cell": 6,
+            "line": 184
+          },
+          {
+            "cell": 9,
+            "line": 550
+          },
+          {
+            "cell": 9,
+            "line": 568
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 10,
+            "line": 73
+          },
+          {
+            "cell": 10,
+            "line": 129
+          },
+          {
+            "cell": 19,
+            "line": 17
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "alexalvord/s6e11-fraud-tuning-and-seed-blend-vs-baseline": {
+      "source": "https://www.kaggle.com/code/alexalvord/s6e11-fraud-tuning-and-seed-blend-vs-baseline",
+      "code_references": {
+        "fold_checks": [
+          {
+            "cell": 3,
+            "line": 4
+          },
+          {
+            "cell": 3,
+            "line": 22
+          },
+          {
+            "cell": 3,
+            "line": 66
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "alexchilton/credit-card-fraud-lb-0-9550-shallow-tree-stack": {
+      "source": "https://www.kaggle.com/code/alexchilton/credit-card-fraud-lb-0-9550-shallow-tree-stack",
+      "code_references": {
+        "exact_and_target_encoding": [
+          {
+            "cell": 19,
+            "line": 3
+          },
+          {
+            "cell": 19,
+            "line": 60
+          },
+          {
+            "cell": 21,
+            "line": 11
+          }
+        ],
+        "frequency_and_support": [
+          {
+            "cell": 37,
+            "line": 9
+          },
+          {
+            "cell": 62,
+            "line": 50
+          },
+          {
+            "cell": 69,
+            "line": 23
+          }
+        ],
+        "one_hot_and_embeddings": [
+          {
+            "cell": 30,
+            "line": 18
+          },
+          {
+            "cell": 30,
+            "line": 27
+          },
+          {
+            "cell": 30,
+            "line": 29
+          }
+        ],
+        "glm_offset": [
+          {
+            "cell": 30,
+            "line": 9
+          },
+          {
+            "cell": 46,
+            "line": 89
+          },
+          {
+            "cell": 46,
+            "line": 98
+          }
+        ],
+        "splines_and_density": [
+          {
+            "cell": 30,
+            "line": 18
+          },
+          {
+            "cell": 30,
+            "line": 28
+          },
+          {
+            "cell": 46,
+            "line": 71
+          }
+        ],
+        "tail_rules": [
+          {
+            "cell": 83,
+            "line": 9
+          },
+          {
+            "cell": 83,
+            "line": 10
+          },
+          {
+            "cell": 83,
+            "line": 11
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 3,
+            "line": 6
+          },
+          {
+            "cell": 14,
+            "line": 12
+          },
+          {
+            "cell": 19,
+            "line": 50
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 18,
+          "text": "`submission_b482_wide10.csv` (v33) is 90% goodpjw2008's 0.95482 file and 10% our stack: public LB 0.95476."
+        },
+        {
+          "cell": 1,
+          "line": 19,
+          "text": "Our own stack is `submission_b53dk_zones.csv` (v34, our wide stack + busyaprime's 53 published models + DavutKursun's bag, zero-fraud zones at the bottom): public LB **0.95299**. `submission.csv` is whichever of our own two stacks v25's rule picks on held-out rows (v34: 0.95258)."
+        },
+        {
+          "cell": 1,
+          "line": 20,
+          "text": "`submission_s417_wide10.csv` (v30) is 90% goodpjw2008's public 0.95417 file and 10% our stack: public LB 0.95417."
+        },
+        {
+          "cell": 1,
+          "line": 21,
+          "text": "`submission_b388_wide10.csv` (v29) is 90% areebbb's public 0.95388 file and 10% our stack: public LB 0.95386."
+        },
+        {
+          "cell": 1,
+          "line": 22,
+          "text": "`submission_a370_wide10.csv` (v28) is 90% Aman Atar's public 0.95370 file and 10% our stack: public LB 0.95367."
+        },
+        {
+          "cell": 1,
+          "line": 23,
+          "text": "`submission_p12_ours.csv` is 65% goodpjw2008's Part 12 wide stack and 35% our stack: public LB **0.95305** (section 3, v26)."
+        },
+        {
+          "cell": 1,
+          "line": 24,
+          "text": "Section v27 replays the public \"ladder\" files (0.95330 to 0.95347) on held-out rows, to see what a step picked on the public board is worth on rows it was not picked on."
+        },
+        {
+          "cell": 1,
+          "line": 25,
+          "text": "Section v28 takes the public 0.95370 file apart into 16 public models and scores its mix on labelled rows (0.95186, against 0.95257 for our stack), adds two more language-model seeds to the pool, and runs two checks on every pool member."
+        },
+        {
+          "cell": 1,
+          "line": 26,
+          "text": "Section v29 rebuilds the public 0.95388 file byte for byte from its published weights and scores it on labelled rows (0.95246, in-sample, against 0.95260 for our held-out stack), and applies the same 87-member move to our own stack."
+        },
+        {
+          "cell": 1,
+          "line": 27,
+          "text": "Section v30 rebuilds the public 0.95417 file (goodpjw2008's ten steps past the 0.95388 file, picked with a forecast of the public score) and scores every step on labelled rows: the board went up 29 points (1 point = 0.00001), the labelled rows went down 42."
+        },
+        {
+          "cell": 1,
+          "line": 28,
+          "text": "Section v31 shows that the top public files of 2026-11-16 (0.95421 to 0.95423) each hold about 10% of this notebook's `submission.csv`, measures what that share is worth on labelled rows, and adds one new member: target encodings of the GPT-2 tokens in which the generator wrote the balance and the amount (azizdzhon's idea; a null)."
+        },
+        {
+          "cell": 49,
+          "line": 12,
+          "text": "It adds **+0.00015** (0.95210 -> 0.95224), the only one of 11 new public banks to pass our bar of +0.00005."
+        },
+        {
+          "cell": 51,
+          "line": 13,
+          "text": "stacker held-out **+0.00010** on one 5-fold split of the OOF matrix and **+0.00005** on a second (0.95223 -> 0.95233 and 0.95226 -> 0.95231), at our bar of +0.00005 on both."
+        },
+        {
+          "cell": 51,
+          "line": 15,
+          "text": "goodpjw2008 ([Part 9.4](https://www.kaggle.com/code/goodpjw2008/s6e11-part-12-wide-stack-2nd-lm-lb-0-95298)) measured the same model on their stack: nested CV +0.00007, public LB 0.95235 -> 0.95224."
+        },
+        {
+          "cell": 61,
+          "line": 3,
+          "text": "**The question.** On 2026-11-07 the best public notebooks scored 0.95277-0.95285 and our best was 0.95211."
+        }
+      ]
+    },
+    "amanatar/s6e11-sovereign-0-95447-frontier-dual-shield": {
+      "source": "https://www.kaggle.com/code/amanatar/s6e11-sovereign-0-95447-frontier-dual-shield",
+      "code_references": {},
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 9,
+          "text": "On 17 November 2026, the public leaderboard frontier for Playground Series s6e11 surged from `0.95423` to **`0.95446`** (goodpjw2008) and **`0.95447`** (Asterios Panoras). This notebook provides a rigorous mathematical and data-scientific decomposition of how this breakthrough was achieved, why it works, and how to harness it while safeguarding against private leaderboard shakeup."
+        },
+        {
+          "cell": 1,
+          "line": 33,
+          "text": "- **Track 1 (`submission.csv`):** The **0.95447+ Tri-Frontier Simplex Apex** (targeting public score)."
+        },
+        {
+          "cell": 1,
+          "line": 34,
+          "text": "- **Track 2 (`submission_cv_fortress_095392.csv`):** The **0.952563+ 5-Fold OOF Private-LB Fortress** (5/5 positive outer folds, guaranteeing immunity against private shakeup)."
+        },
+        {
+          "cell": 1,
+          "line": 38,
+          "text": "- **goodpjw2008 ([@goodpjw2008](https://www.kaggle.com/goodpjw2008)):** For the 0.95446 breakthrough, 90-member board stacking, 70-model OOF bank, and for citing our 16-stream bundle in your credits!"
+        },
+        {
+          "cell": 1,
+          "line": 39,
+          "text": "- **Asterios Panoras ([@asteriospanoras](https://www.kaggle.com/asteriospanoras)):** For the 0.95447 frontier, nested CV Winner's Curse proofs, and the `s6e11-public-board-files` repository."
+        },
+        {
+          "cell": 7,
+          "line": 9,
+          "text": "steps_names = ['PJW Part 12', 'Bhuvan Step 8', 'Sriram 0.95440', 'PJW Step A (CV-led)', 'PJW Step B (0.95446)', 'Asterios 1.5x (0.95447)']"
+        },
+        {
+          "cell": 7,
+          "line": 22,
+          "text": "# Right: 5-Fold Lift of Private Fortress (0.952563 OOF)"
+        },
+        {
+          "cell": 8,
+          "line": 45,
+          "text": "# 4. Track 2: The Private-LB CV Fortress (0.952563 OOF / 0.95392 LB)"
+        },
+        {
+          "cell": 8,
+          "line": 62,
+          "text": "ax1.plot(quantiles, np.quantile(sub_fortress, quantiles), color='#bc8cff', linestyle='--', linewidth=2.0, label='Track 2: CV Fortress (0.952563 OOF)')"
+        }
+      ]
+    },
+    "aphoristicartist/s6e11-geometry-of-what-models-learn-cv-0-9500": {
+      "source": "https://www.kaggle.com/code/aphoristicartist/s6e11-geometry-of-what-models-learn-cv-0-9500",
+      "code_references": {
+        "digits_and_bins": [
+          {
+            "cell": 4,
+            "line": 17
+          },
+          {
+            "cell": 16,
+            "line": 27
+          }
+        ],
+        "splines_and_density": [
+          {
+            "cell": 16,
+            "line": 1
+          },
+          {
+            "cell": 16,
+            "line": 11
+          },
+          {
+            "cell": 16,
+            "line": 12
+          }
+        ],
+        "tail_rules": [
+          {
+            "cell": 14,
+            "line": 34
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 3,
+            "line": 17
+          },
+          {
+            "cell": 4,
+            "line": 9
+          },
+          {
+            "cell": 4,
+            "line": 36
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "areebbb/s6e11-split-then-push-lb-0-95431": {
+      "source": "https://www.kaggle.com/code/areebbb/s6e11-split-then-push-lb-0-95431",
+      "code_references": {},
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 6,
+          "text": "<span style=\"display: inline-block; background: #ffffff; color: #0f1b2d; border-radius: 12px; padding: 3px 12px; font-weight: 700; margin: 0 6px 6px 0;\">public LB 0.95431</span>"
+        },
+        {
+          "cell": 1,
+          "line": 19,
+          "text": "| **What this file is** | The top public file (0.95430) plus half of the part of its last step that is genuinely new. Public LB **0.95431**. |"
+        },
+        {
+          "cell": 1,
+          "line": 36,
+          "text": "| 10 | **Keep one CV-backed final** | Our v12 (0.95300) is the CV-backed file we keep next to every ladder file. |"
+        },
+        {
+          "cell": 1,
+          "line": 41,
+          "text": "d = P - G            # the last public step, 0.95427 -> 0.95430"
+        },
+        {
+          "cell": 1,
+          "line": 50,
+          "text": "| P, the top public file | 0.95430 |"
+        },
+        {
+          "cell": 1,
+          "line": 58,
+          "text": "| v12 | wide LM stack + shallow-tree fusion, CV-backed | 0.95300 |"
+        },
+        {
+          "cell": 2,
+          "line": 37,
+          "text": "'P': '78ef53ae6facfaf3a3ae2a67ebaa603b732f95a2ec06cc714b520d234685ff04',  # top public file, LB 0.95430 (step 12 of an LM ladder)"
+        },
+        {
+          "cell": 4,
+          "line": 30,
+          "text": "title(a, '1  Our ladder: 0.95239 to 0.95431', 'public LB by version; the big jumps came from new information, not bigger steps')"
+        },
+        {
+          "cell": 4,
+          "line": 64,
+          "text": "('P  (step 12, top public)', 0.95430, MUTED), ('P + 0.5 r  (this version)', 0.95431, GREEN)]"
+        },
+        {
+          "cell": 4,
+          "line": 71,
+          "text": "a.set_xlabel('public LB gain over 0.95427 (points of 0.00001)')"
+        },
+        {
+          "cell": 5,
+          "line": 5,
+          "text": "- **For your two final picks, pair this with a CV-backed file**, such as our v12 (0.95300) or the CV files published by the source notebooks."
+        },
+        {
+          "cell": 5,
+          "line": 18,
+          "text": "- **goodpjw2008**, [S6E11 LM Ladder | Ladder Meets Stack | LB 0.95430](https://www.kaggle.com/code/goodpjw2008/s6e11-lm-ladder-ladder-meets-stack-lb-0-95430): the files `P` and `G`, the LM ladder and the public-score forecast most top files grow from, plus the OOF bank, the compact seed-7 LM and the wide LM stack."
+        },
+        {
+          "cell": 5,
+          "line": 19,
+          "text": "- **bhuvannr2006**, [S6E11 | Fable & Two families Forecast | LB 0.95426](https://www.kaggle.com/code/bhuvannr2006/s6e11-fable-two-families-forecast-lb-0-95426): the file `B` and a public-board forecast written from scratch."
+        },
+        {
+          "cell": 5,
+          "line": 20,
+          "text": "- **asteriospanoras**, [S6E11 | LB 0.95428 | This Score Is Not Real](https://www.kaggle.com/code/asteriospanoras/s6e11-lb-0-95428-this-score-is-not-real): the file `A`, the steering move and the nested-CV audit behind rule 9."
+        }
+      ]
+    },
+    "areebbb/s6e11-which-signals-rank-fraud-lb-0-95687": {
+      "source": "https://www.kaggle.com/code/areebbb/s6e11-which-signals-rank-fraud-lb-0-95687",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "areebbb/s6e11-which-signals-rank-fraud-lb-0-95779": {
+      "source": "https://www.kaggle.com/code/areebbb/s6e11-which-signals-rank-fraud-lb-0-95779",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "asteriospanoras/s6e11-lb-0-95552-will-the-top-survive-private": {
+      "source": "https://www.kaggle.com/code/asteriospanoras/s6e11-lb-0-95552-will-the-top-survive-private",
+      "code_references": {
+        "digits_and_bins": [
+          {
+            "cell": 13,
+            "line": 23
+          }
+        ],
+        "frequency_and_support": [
+          {
+            "cell": 14,
+            "line": 22
+          },
+          {
+            "cell": 21,
+            "line": 80
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 8
+          },
+          {
+            "cell": 2,
+            "line": 122
+          },
+          {
+            "cell": 120,
+            "line": 10
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 4,
+          "text": "<div style=\"color: #ffffff; font-size: 17px; margin-top: 8px;\">The race from 0.95442 to 0.95504 in two days, every step checked against its public noise and its OOF replay &mdash; including our own steps, which fail the check</div>"
+        },
+        {
+          "cell": 1,
+          "line": 19,
+          "text": "<li><b style=\"color: #1a1a1a;\">Our own 0.95496 file is the clearest public-board fit at the top.</b> Six times goodpjw2008's step F: +9 public points, &minus;59 on the OOF replay, 0 of 5 folds up. Our TabM step: +37 public, &minus;9.4 OOF.</li>"
+        },
+        {
+          "cell": 7,
+          "line": 35,
+          "text": "check(\"0.95354 ladder file rebuilt from public inputs\", \"byte-identical to the published file (SHA-256)\" if _ok else \"SHA-256 differs (float rounding can swap tied ranks)\", _ok)"
+        },
+        {
+          "cell": 7,
+          "line": 48,
+          "text": "check(\"0.95354 ladder inputs\", \"not all attached; the rung figure uses the OOF moves only\", False)"
+        },
+        {
+          "cell": 8,
+          "line": 20,
+          "text": "# A frozen snapshot of the public leaderboard (2026-11-12 12:11 UTC): scores >= 0.95200 in units of 1e-5 above 0.95,"
+        },
+        {
+          "cell": 9,
+          "line": 14,
+          "text": "# The 0.95370 file has no OOF of its own. goodpjw2008's replay: fit it on the test rows from the 16 bundle models and the"
+        },
+        {
+          "cell": 9,
+          "line": 27,
+          "text": "check(\"0.95370 file replayed on OOF rows (goodpjw2008's least-squares replay)\", f\"R\\u00b2 {REPLAY_R2:.4f} on the test rows; replay OOF AUC {roc_auc_score(y, REF_OOF):.6f}\")"
+        },
+        {
+          "cell": 9,
+          "line": 28,
+          "text": "log(\"0.95370 file replayed on the OOF rows\")"
+        },
+        {
+          "cell": 10,
+          "line": 1,
+          "text": "# The weights of the three mixes (goodpjw2008, Public and CV Up v4) and of the 0.95388 file (Areeb Ali, Bold Then Bolder v21),"
+        },
+        {
+          "cell": 10,
+          "line": 25,
+          "text": "check(\"0.95388 file (Areeb Ali) rebuilt from public inputs\", \"byte-identical to the published file (SHA-256)\" if REBUILD_OK else"
+        },
+        {
+          "cell": 10,
+          "line": 59,
+          "text": "check(\"bold mix vs the 0.95370 replay: two estimators of the OOF change\", f\"all rows {chg('bold', 'ref')[0]:+.1f}e-5, mean of the five fold changes {chg('bold', 'ref')[1].mean():+.1f}e-5 (goodpjw2008 reports +32.8 in-sample)\")"
+        },
+        {
+          "cell": 12,
+          "line": 13,
+          "text": "# Leaderboard snapshot 14 Nov 2026 01:03 UTC (scores >= 0.95200 as points above 0.95, and submission counts; no names)."
+        },
+        {
+          "cell": 13,
+          "line": 61,
+          "text": "B_O = L(MO[\"388\"])        # the 0.95388 file on the OOF rows (the extension itself runs in the v6 cells, on the 0.95390 file)"
+        },
+        {
+          "cell": 14,
+          "line": 1,
+          "text": "# ERROR ANALYSIS on the OOF rows (the stand-in test set): the honest wide LM stack W, the 0.95370 replay REF, the bold mix"
+        },
+        {
+          "cell": 14,
+          "line": 2,
+          "text": "# and the 0.95388 file's OOF counterpart. Every change below is computed by applying a step to a SUBSET of rows only."
+        }
+      ]
+    },
+    "avazaku/s6e11-distance-to-fraud-support": {
+      "source": "https://www.kaggle.com/code/avazaku/s6e11-distance-to-fraud-support",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "bawanthabeliwaththa/the-honest-stack-cv-lb-and-the-0-9533-trap": {
+      "source": "https://www.kaggle.com/code/bawanthabeliwaththa/the-honest-stack-cv-lb-and-the-0-9533-trap",
+      "code_references": {
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 5
+          },
+          {
+            "cell": 4,
+            "line": 17
+          },
+          {
+            "cell": 5,
+            "line": 22
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 8,
+          "line": 1,
+          "text": "# Optional: the 0.95333 public-best pick, only if Strike 9 and the two members are attached"
+        },
+        {
+          "cell": 8,
+          "line": 18,
+          "text": "print('wrote submission_ladder.csv  — the public-best pick (LB ~0.95333)')"
+        },
+        {
+          "cell": 9,
+          "line": 36,
+          "text": "whose CV table this notebook reproduces (with the +0.00003 step that reached 0.95333)"
+        },
+        {
+          "cell": 10,
+          "line": 19,
+          "text": "print(f'Public-best ladder: LB 0.95333    -> expected private ~0.9522–0.9528')"
+        }
+      ]
+    },
+    "busyaprime/s6e11-124-voices-the-top-rebuilt-lb-0-95465": {
+      "source": "https://www.kaggle.com/code/busyaprime/s6e11-124-voices-the-top-rebuilt-lb-0-95465",
+      "code_references": {
+        "digits_and_bins": [
+          {
+            "cell": 6,
+            "line": 7
+          },
+          {
+            "cell": 6,
+            "line": 9
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 9
+          },
+          {
+            "cell": 2,
+            "line": 66
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 3,
+          "text": "The public top of S6E11, read notebook by notebook, with the 0.95442 file rebuilt byte for byte from public files."
+        },
+        {
+          "cell": 1,
+          "line": 4,
+          "text": "Next to it, a nested-CV stack of 124 models with every weight drawn. Then the move that took the top from 0.95432 to"
+        },
+        {
+          "cell": 1,
+          "line": 9,
+          "text": "| submission.csv | **public LB 0.95465** | the 0.95442 recipe (asteriospanoras, after sriram00777) plus a 0.15 step towards our TabM; scored by us; a public-board file |"
+        },
+        {
+          "cell": 1,
+          "line": 11,
+          "text": "| submission_stack.csv | nested CV 0.952110 | our stack of 52 own models, 70 public bank models and 2 public language models; the same stack scored public 0.95246 |"
+        },
+        {
+          "cell": 1,
+          "line": 16,
+          "text": "1. **The public record as one picture** (section 10): 27 files from 0.95330 to 0.95465, where each score comes from"
+        },
+        {
+          "cell": 1,
+          "line": 19,
+          "text": "v15); the step size and the bases were chosen on the public board. Four step sizes on the board: 0.95439, 0.95442,"
+        },
+        {
+          "cell": 1,
+          "line": 20,
+          "text": "0.95441, 0.95440. Out of fold, on two overlapping nested stacks, the pooled change is about +2 points at w = 0.15"
+        },
+        {
+          "cell": 4,
+          "line": 20,
+          "text": "box(7.15, 2.35, 2.5, 2.0, \"logistic stack\", f\"rank -> logit -> L2, C=0.01\\n{len(names)} inputs, converged\\nnested CV {CV:.6f}\\npublic LB 0.95246\", col=INK)"
+        },
+        {
+          "cell": 4,
+          "line": 23,
+          "text": "box(10.25, 3.75, 2.6, 1.75, \"the public top\", \"27 files, 0.95330 to 0.95465\\nthree top files (0.95427,\\n0.95431, 0.95432)\\n+ a new RealMLP release\", col=MUTED, fill=\"white\")"
+        },
+        {
+          "cell": 13,
+          "line": 9,
+          "text": "0.952565 (public 0.95285, scored by Ahmet Kağan Koral; goodpjw2008's Part 12 blend, 0.7 of it plus 0.3 of his Part 9,"
+        },
+        {
+          "cell": 13,
+          "line": 10,
+          "text": "is nested 0.952522 and public 0.95298). This stack is 0.00045 below the wide LM stack; what it adds is the full"
+        },
+        {
+          "cell": 24,
+          "line": 10,
+          "text": "ax.text(H.cv.max(), H.lb.max() - 0.00018, \"this notebook's stack\\nCV 0.952110, LB 0.95246\", ha=\"right\", fontsize=9.5, color=ACCENT)"
+        },
+        {
+          "cell": 25,
+          "line": 3,
+          "text": "Everything above stops at public LB 0.95246. The top of the public board is built differently: public files plus"
+        },
+        {
+          "cell": 25,
+          "line": 12,
+          "text": "- goodpjw2008's careful, balanced and bold mixes (0.95376 to 0.95386) were chosen on CV and a public forecast"
+        },
+        {
+          "cell": 25,
+          "line": 15,
+          "text": "- From 0.95388 to 0.95417 (goodpjw2008's *Forecast the Board*) the public score rose 29 points while nested OOF fell"
+        }
+      ]
+    },
+    "casati8/s6e11-fastai-fold": {
+      "source": "https://www.kaggle.com/code/casati8/s6e11-fastai-fold",
+      "code_references": {
+        "exact_and_target_encoding": [
+          {
+            "cell": 18,
+            "line": 1
+          },
+          {
+            "cell": 23,
+            "line": 13
+          }
+        ],
+        "frequency_and_support": [
+          {
+            "cell": 11,
+            "line": 1
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 1,
+            "line": 5
+          },
+          {
+            "cell": 26,
+            "line": 9
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "daoviet/s6e11-on-the-journey-to-your-first-top-100": {
+      "source": "https://www.kaggle.com/code/daoviet/s6e11-on-the-journey-to-your-first-top-100",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "dariushafshar/s6e11-145-oof-pairs-one-stack-lb-0-95246": {
+      "source": "https://www.kaggle.com/code/dariushafshar/s6e11-145-oof-pairs-one-stack-lb-0-95246",
+      "code_references": {
+        "digits_and_bins": [
+          {
+            "cell": 6,
+            "line": 89
+          }
+        ],
+        "frequency_and_support": [
+          {
+            "cell": 15,
+            "line": 2
+          }
+        ],
+        "target_first_likelihood": [
+          {
+            "cell": 4,
+            "line": 76
+          },
+          {
+            "cell": 4,
+            "line": 81
+          },
+          {
+            "cell": 4,
+            "line": 107
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 8
+          },
+          {
+            "cell": 2,
+            "line": 50
+          },
+          {
+            "cell": 2,
+            "line": 55
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 3,
+          "text": "> **Version 3 (Nov 16).** I added three models I trained on a Kaggle GPU as a 13th source and measured what they add to the stack. The answer is nothing (section 3 and the last section). One public source also changed since the first version (alexchilton's dataset replaced one pair by two), so the pool is now 149 pairs, not 145, and the title's 145 and its LB 0.95246 belong to the first version's file."
+        },
+        {
+          "cell": 13,
+          "line": 2,
+          "text": "PUBLIC = {\"this stack, refit, the file my laptop run of this code wrote (submission 58244097)\": 0.95246,"
+        },
+        {
+          "cell": 13,
+          "line": 7,
+          "text": "\"areebbb, three ladders (a public notebook near the top)\": 0.95347}"
+        },
+        {
+          "cell": 13,
+          "line": 13,
+          "text": "print(f\"public score minus this notebook's nested CV ({AUC_SUB:.6f}): {0.95246 - AUC_SUB:+.6f}\")"
+        }
+      ]
+    },
+    "davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep": {
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+      "code_references": {
+        "target_first_likelihood": [
+          {
+            "cell": 2,
+            "line": 5
+          },
+          {
+            "cell": 2,
+            "line": 22
+          },
+          {
+            "cell": 3,
+            "line": 138
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 5,
+            "line": 2
+          },
+          {
+            "cell": 5,
+            "line": 14
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "davutkursun/s6e11-missed-frauds": {
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-missed-frauds",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "davutkursun/s6e11-the-0-9526-wall-who-still-adds-signal": {
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-the-0-9526-wall-who-still-adds-signal",
+      "code_references": {
+        "frequency_and_support": [
+          {
+            "cell": 33,
+            "line": 1
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 3,
+            "line": 10
+          },
+          {
+            "cell": 4,
+            "line": 12
+          },
+          {
+            "cell": 6,
+            "line": 19
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 14,
+          "text": "- **The wall.** The stack of all 92 members scores **0.9526** nested CV. goodpjw2008's wide stack of 201 members scores 0.95257 on the same rows, the stack of my own 9 models 0.9519, the best single member 0.95159."
+        }
+      ]
+    },
+    "davutkursun/s6e11-what-a-board-model-learns": {
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-what-a-board-model-learns",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "davutkursun/s6e11-what-worked-what-didn-t-lb-0-9526": {
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-what-worked-what-didn-t-lb-0-9526",
+      "code_references": {
+        "exact_and_target_encoding": [
+          {
+            "cell": 19,
+            "line": 5
+          },
+          {
+            "cell": 21,
+            "line": 7
+          },
+          {
+            "cell": 23,
+            "line": 3
+          }
+        ],
+        "digits_and_bins": [
+          {
+            "cell": 7,
+            "line": 13
+          },
+          {
+            "cell": 10,
+            "line": 7
+          },
+          {
+            "cell": 10,
+            "line": 11
+          }
+        ],
+        "frequency_and_support": [
+          {
+            "cell": 10,
+            "line": 18
+          },
+          {
+            "cell": 28,
+            "line": 4
+          }
+        ],
+        "one_hot_and_embeddings": [
+          {
+            "cell": 39,
+            "line": 55
+          }
+        ],
+        "glm_offset": [
+          {
+            "cell": 32,
+            "line": 51
+          },
+          {
+            "cell": 32,
+            "line": 54
+          },
+          {
+            "cell": 32,
+            "line": 55
+          }
+        ],
+        "tail_rules": [
+          {
+            "cell": 52,
+            "line": 4
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 3,
+            "line": 5
+          },
+          {
+            "cell": 15,
+            "line": 2
+          },
+          {
+            "cell": 36,
+            "line": 6
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 5,
+          "text": "**Which score is whose.** The public LB in the title is a stack of my models and public prediction banks of other authors (section 15); the best so far is 0.95342 (V19). Without the banks, my own models reach 0.95178 (V8). Both are tracked in the changelog below."
+        },
+        {
+          "cell": 1,
+          "line": 21,
+          "text": "- **One weight is easier to estimate than 44** (V14, section 15). Mixed in with a single weight (0.6) instead of refitted inside the stack, the wide stack gave the best nested CV so far, 0.95259 (+0.00006 over V13's stack, 4 of 5 folds). The public LB stayed level (0.95314 vs 0.95316), as a gain this small should."
+        },
+        {
+          "cell": 1,
+          "line": 22,
+          "text": "- **Width helps a stack, less so a mix** (V15, section 15). The bank's other 47 members (3 more were copies) lifted the stack of the rest from 0.95249 to 0.95256 (4 of 5 folds), but the mix only from 0.95258 to 0.95260 (3 of 5): the wide stack already carries most of their information. The public LB stayed level again (0.95312)."
+        },
+        {
+          "cell": 1,
+          "line": 23,
+          "text": "- **A stack with only positive weights lost** (V16, section 15). Forced to weights of 0 or more, the stack of the rest kept 10 of its 90 members and fell from 0.95256 to 0.95209 (0 of 5 folds up); the mix moved to 0.9 × wide stack and lost 0.00004 (2 of 5). With 700,000 rows, the negative weights between near-copies carry information. `submission.csv` stayed the signed mix of V15 (public LB 0.95312 again)."
+        },
+        {
+          "cell": 1,
+          "line": 41,
+          "text": "| V9 | + Section 15: public prediction banks (goodpjw2008's 20 core members and two target-first language models) in a logistic stacker; my own models scored apart (0.95109) | **0.95206** | **0.95263** |"
+        },
+        {
+          "cell": 1,
+          "line": 43,
+          "text": "| V11 | + Section 15: a third language model (target-first GPT-2, seed 2026) in the public pool; TabM switched off after V10 | 0.95213 | 0.95243 |"
+        },
+        {
+          "cell": 1,
+          "line": 45,
+          "text": "| V13 | + Section 15: a wider public pool (Aman Atar's 16-model bundle, goodpjw2008's 201-member wide stack), checks against duplicates and misordered files, and the stacker's penalty chosen by nested CV | 0.95253 | **0.95316** |"
+        },
+        {
+          "cell": 1,
+          "line": 46,
+          "text": "| V14 | + Section 15: the wide stack mixed in with one weight chosen by nested CV instead of being refitted inside the stack; the stacker's penalty searched on a wider grid | **0.95259** | 0.95314 |"
+        },
+        {
+          "cell": 1,
+          "line": 47,
+          "text": "| V15 | + Section 15: all 70 members of goodpjw2008's OOF bank through the duplicate check; the stack of the rest and the mix of V14 built with all of them and with the core 20 only, compared fold by fold | **0.95260** | 0.95312 |"
+        },
+        {
+          "cell": 1,
+          "line": 49,
+          "text": "| V17 | + Section 15.1: the per-field scores of a public GPT-2 language model (mojjeed, trained on a TPU) given to my GLM and my GLM-started XGBoost as inputs next to the encodings; that language model and busyaprime's TabM join the pool; the checks of V15 and V16 are retired | **0.95264** | **0.95327** |"
+        },
+        {
+          "cell": 1,
+          "line": 51,
+          "text": "| V19 | + Section 15.2: the four zero-fraud zones of the public notebooks, checked with every edge refitted inside the fold at its distance to the first fraud beyond it; a zone is used only if no held-out fraud falls into it, and the best file with the used zones at the bottom is one more candidate, next to the same file without them | **0.95271** | **0.95342** |"
+        },
+        {
+          "cell": 1,
+          "line": 97,
+          "text": "| Mix with a stack of weights ≥ 0 (V16; lost on CV, not submitted) | 0.95256 | – |"
+        },
+        {
+          "cell": 45,
+          "line": 3,
+          "text": "Several authors publish out-of-fold and test predictions made on the same folds as mine (`StratifiedKFold(5, shuffle=True, random_state=42)`), so their models can join a stack row by row without any training. The top public notebooks are built this way. In Alex Chilton's notebook, most of the gap between his own models (public 0.95146) and his best stack (0.95260) came from such banks and from language-model members."
+        },
+        {
+          "cell": 60,
+          "line": 112,
+          "text": "| **All** | **30** | **0.95206** (public LB **0.95263**) |"
+        },
+        {
+          "cell": 60,
+          "line": 126,
+          "text": "| Stack of all, 30 / 31 members | 0.95206 / 0.95206 | TabM weight 0.007; public LB 0.95263 → 0.95264 |"
+        }
+      ]
+    },
+    "debshibaditya/64-models-later-what-actually-moves-auc": {
+      "source": "https://www.kaggle.com/code/debshibaditya/64-models-later-what-actually-moves-auc",
+      "code_references": {
+        "digits_and_bins": [
+          {
+            "cell": 14,
+            "line": 1
+          },
+          {
+            "cell": 14,
+            "line": 6
+          },
+          {
+            "cell": 14,
+            "line": 11
+          }
+        ],
+        "frequency_and_support": [
+          {
+            "cell": 13,
+            "line": 3
+          }
+        ],
+        "one_hot_and_embeddings": [
+          {
+            "cell": 18,
+            "line": 4
+          },
+          {
+            "cell": 18,
+            "line": 27
+          }
+        ],
+        "glm_offset": [
+          {
+            "cell": 21,
+            "line": 22
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 18,
+            "line": 3
+          },
+          {
+            "cell": 18,
+            "line": 13
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 34,
+          "line": 22,
+          "text": "each outer fold, scored **0.95235** in nested CV: **+0.0016** over our best single model, ahead in 100% of"
+        }
+      ]
+    },
+    "dennis6886/s6e11-fraud-signal-rank-fusion-four-refinements": {
+      "source": "https://www.kaggle.com/code/dennis6886/s6e11-fraud-signal-rank-fusion-four-refinements",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "dhananjayk2609/s6e11-fraud-part-3-final-blend-lb-0-953": {
+      "source": "https://www.kaggle.com/code/dhananjayk2609/s6e11-fraud-part-3-final-blend-lb-0-953",
+      "code_references": {
+        "tail_rules": [
+          {
+            "cell": 18,
+            "line": 1
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 5,
+          "text": "> **Series status, 26 Nov 2026:** own stack nested CV 0.95263 · public LB 0.95300 (no public submission file) · two more zero-fraud zones (clean rows, low velocity and merchant risk; 0 frauds in 20,362 train rows) checked: +0.00001 out-of-fold, all five folds; public score unchanged"
+        },
+        {
+          "cell": 4,
+          "line": 18,
+          "text": "| v1 | our models + 3 public banks, hill climb | 40 | 0.95147 | 0.95200 |"
+        },
+        {
+          "cell": 4,
+          "line": 22,
+          "text": "| v15 | v14 + megayak's target-first LM (OOF 0.95043) + mathsonchain's 17 single models | 254 | 0.95257 to 0.95259 | 0.95245 |"
+        },
+        {
+          "cell": 4,
+          "line": 26,
+          "text": "second TabPFN raise the nested CV of the stack by 0.00003 (0.952588 to 0.952616) and the public score by 0.00002. The honest stack has"
+        },
+        {
+          "cell": 4,
+          "line": 37,
+          "text": "two independently built stacks cancels part of that noise. Nested CV cannot reward it (0.95259 against 0.95257), the public"
+        },
+        {
+          "cell": 19,
+          "line": 1,
+          "text": "The gain is small (about +0.00004) and holds in all five folds; on the public board it took this file from 0.95294 to 0.95300."
+        },
+        {
+          "cell": 22,
+          "line": 3,
+          "text": "* **Public LB 0.95294, nested CV 0.95259** (v16). Two equally good stacks disagree on the test rows far more than out of fold;"
+        },
+        {
+          "cell": 22,
+          "line": 5,
+          "text": "* Nested CV about 0.9526 (v15), up from 0.95254 (v14), 0.95206 (v13) and 0.95223 (v10): width and a converged solver gave the"
+        },
+        {
+          "cell": 22,
+          "line": 34,
+          "text": "| Part 3: wide stack of public OOF banks, nested CV | 0.95259 (public LB 0.95294) |"
+        }
+      ]
+    },
+    "dimitriostsiakoulias/s6e11-0-95105-lb-original-stack": {
+      "source": "https://www.kaggle.com/code/dimitriostsiakoulias/s6e11-0-95105-lb-original-stack",
+      "code_references": {
+        "probability_stacking": [
+          {
+            "cell": 15,
+            "line": 8
+          },
+          {
+            "cell": 15,
+            "line": 12
+          },
+          {
+            "cell": 15,
+            "line": 15
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 12
+          },
+          {
+            "cell": 4,
+            "line": 2
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "duypruoi/vduy-lgbm-fe-5fold": {
+      "source": "https://www.kaggle.com/code/duypruoi/vduy-lgbm-fe-5fold",
+      "code_references": {
+        "frequency_and_support": [
+          {
+            "cell": 1,
+            "line": 44
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 1,
+            "line": 7
+          },
+          {
+            "cell": 1,
+            "line": 73
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "duypruoi/vduy-mlp-nn-5fold": {
+      "source": "https://www.kaggle.com/code/duypruoi/vduy-mlp-nn-5fold",
+      "code_references": {
+        "one_hot_and_embeddings": [
+          {
+            "cell": 1,
+            "line": 11
+          },
+          {
+            "cell": 1,
+            "line": 55
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 1,
+            "line": 8
+          },
+          {
+            "cell": 1,
+            "line": 67
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "duypruoi/vduy-rf-bagging-5fold": {
+      "source": "https://www.kaggle.com/code/duypruoi/vduy-rf-bagging-5fold",
+      "code_references": {
+        "fold_checks": [
+          {
+            "cell": 1,
+            "line": 9
+          },
+          {
+            "cell": 1,
+            "line": 63
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "evgendvorkin/s6e11-deep-eda-9-model-blend-oof-0-951881": {
+      "source": "https://www.kaggle.com/code/evgendvorkin/s6e11-deep-eda-9-model-blend-oof-0-951881",
+      "code_references": {
+        "digits_and_bins": [
+          {
+            "cell": 25,
+            "line": 6
+          },
+          {
+            "cell": 25,
+            "line": 60
+          },
+          {
+            "cell": 25,
+            "line": 61
+          }
+        ],
+        "frequency_and_support": [
+          {
+            "cell": 70,
+            "line": 3
+          },
+          {
+            "cell": 77,
+            "line": 6
+          },
+          {
+            "cell": 77,
+            "line": 7
+          }
+        ],
+        "interactions": [
+          {
+            "cell": 114,
+            "line": 7
+          },
+          {
+            "cell": 114,
+            "line": 21
+          },
+          {
+            "cell": 114,
+            "line": 22
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 7,
+          "text": "<div style=\"font-size:13px;font-weight:800;letter-spacing:.01em;color:#F7D18F;line-height:1.45;margin-top:3px;\">9-Model Logit-Rank Blend &nbsp;·&nbsp; OOF <span style=\"color:#FFFFFF;\">0.951881</span>&nbsp;&nbsp;·&nbsp;&nbsp;Public LB <span style=\"color:#79E9D9;\">0.95204</span></div>"
+        },
+        {
+          "cell": 1,
+          "line": 8,
+          "text": "<div style=\"font-size:11px;color:#A7BED0;line-height:1.4;margin-top:5px;\">New Public LB best: <span style=\"color:#D6F2ED;font-weight:700;\">0.95204</span> &nbsp;·&nbsp; +0.00017 vs previous 8M Logit-Rank</div></div>"
+        },
+        {
+          "cell": 148,
+          "line": 11,
+          "text": "**The new best Public LB is 0.95204**, the first result above 0.95200 in this series. My artifact research and independently trained boosting models remain at the core of the work, with the public OOF Bank contributing an additional set of predictions."
+        }
+      ]
+    },
+    "evgendvorkin/s6e11-deep-eda-wide-lm-stack-oof-0-952642": {
+      "source": "https://www.kaggle.com/code/evgendvorkin/s6e11-deep-eda-wide-lm-stack-oof-0-952642",
+      "code_references": {
+        "digits_and_bins": [
+          {
+            "cell": 25,
+            "line": 6
+          },
+          {
+            "cell": 25,
+            "line": 60
+          },
+          {
+            "cell": 25,
+            "line": 61
+          }
+        ],
+        "frequency_and_support": [
+          {
+            "cell": 70,
+            "line": 3
+          },
+          {
+            "cell": 77,
+            "line": 6
+          },
+          {
+            "cell": 77,
+            "line": 7
+          }
+        ],
+        "interactions": [
+          {
+            "cell": 114,
+            "line": 7
+          },
+          {
+            "cell": 114,
+            "line": 21
+          },
+          {
+            "cell": 114,
+            "line": 22
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 7,
+          "text": "<div style=\"font-size:13px;font-weight:800;letter-spacing:.01em;color:#F7D18F;line-height:1.45;margin-top:3px;\">Wide LM Residual Consensus &nbsp;·&nbsp; OOF <span style=\"color:#FFFFFF;\">0.952642</span>&nbsp;&nbsp;·&nbsp;&nbsp;Best Public LB <span style=\"color:#79E9D9;\">0.95314</span></div>"
+        },
+        {
+          "cell": 1,
+          "line": 8,
+          "text": "<div style=\"font-size:11px;color:#A7BED0;line-height:1.4;margin-top:5px;\">New OOF high: <span style=\"color:#D6F2ED;font-weight:700;\">0.952642</span> &nbsp;·&nbsp; +0.000658 vs 5M &nbsp;·&nbsp; Public LB <span style=\"color:#D6F2ED;font-weight:700;\">0.95314</span></div></div>"
+        },
+        {
+          "cell": 148,
+          "line": 3,
+          "text": "## 62 · Wide LM and Residual Consensus: OOF Above 0.95264"
+        },
+        {
+          "cell": 148,
+          "line": 5,
+          "text": "After optimizing the five-component Logit-Rank blend to **0.95198400**, I moved from a small ensemble to a wide stack. As the new baseline, I used the public OOF/test predictions of Wide LM Stack, which contains 201 components. Its OOF of **0.95256513** already exceeded the previous five-component record. Wide Stack (200 components) reached **0.95250427**. The two stacks overlap in their composition."
+        },
+        {
+          "cell": 148,
+          "line": 21,
+          "text": "**Public LB increased from 0.95211 to 0.95314.** The final ensemble combines the wide stack with residual signals; public prediction files optimized against the leaderboard were not used in the final V4."
+        },
+        {
+          "cell": 149,
+          "line": 20,
+          "text": "_fig.text(.055,.870,'0.95264169 OOF     ·     0.95314 Public LB     ·     5/5 folds improved vs Wide LM',color='#F7D18F',fontsize=13,weight='bold',va='top')"
+        },
+        {
+          "cell": 149,
+          "line": 47,
+          "text": "_cards = [('FULL OOF','0.95264169','+0.00065769 vs 5M'),('PUBLIC LB','0.95314','+0.00103 vs 5M'),('FOLDS','5/5','+0.00007656 OOF vs Wide LM')]"
+        }
+      ]
+    },
+    "georgymamarin/s6e11-fraud-when-higher-auc-finds-less": {
+      "source": "https://www.kaggle.com/code/georgymamarin/s6e11-fraud-when-higher-auc-finds-less",
+      "code_references": {
+        "exact_and_target_encoding": [
+          {
+            "cell": 54,
+            "line": 8
+          },
+          {
+            "cell": 54,
+            "line": 13
+          },
+          {
+            "cell": 54,
+            "line": 53
+          }
+        ],
+        "digits_and_bins": [
+          {
+            "cell": 4,
+            "line": 1
+          },
+          {
+            "cell": 4,
+            "line": 20
+          },
+          {
+            "cell": 54,
+            "line": 15
+          }
+        ],
+        "frequency_and_support": [
+          {
+            "cell": 24,
+            "line": 13
+          },
+          {
+            "cell": 34,
+            "line": 20
+          },
+          {
+            "cell": 38,
+            "line": 28
+          }
+        ],
+        "glm_offset": [
+          {
+            "cell": 145,
+            "line": 96
+          },
+          {
+            "cell": 145,
+            "line": 126
+          },
+          {
+            "cell": 145,
+            "line": 127
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 11,
+            "line": 44
+          },
+          {
+            "cell": 34,
+            "line": 23
+          },
+          {
+            "cell": 41,
+            "line": 7
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 170,
+          "line": 5,
+          "text": "A follow-up submission scored **0.95352 public ROC AUC** on 22 November 2026. The table pairs each public result with its score on the labelled training rows."
+        },
+        {
+          "cell": 171,
+          "line": 5,
+          "text": "The saved out-of-fold predictions behind the 0.95352 public submission rank 4,770 fraud cases in the top 1%. Those cases account for 0.7% of its AUC errors. The 2,915 frauds between the 50th and 95th percentiles account for 74.8%."
+        }
+      ]
+    },
+    "goodpjw2008/s6e11-board-model-realmlp-lb-0-95687": {
+      "source": "https://www.kaggle.com/code/goodpjw2008/s6e11-board-model-realmlp-lb-0-95687",
+      "code_references": {
+        "tail_rules": [
+          {
+            "cell": 4,
+            "line": 60
+          },
+          {
+            "cell": 4,
+            "line": 61
+          },
+          {
+            "cell": 4,
+            "line": 68
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 2,
+          "line": 601,
+          "text": "| step G (version 6) | 0.95496 | a member step | nested +7.2, 5/5 | 0.95498 |"
+        },
+        {
+          "cell": 2,
+          "line": 609,
+          "text": "**Public LB 0.95498**, two points above the best public file before it (0.95496)."
+        },
+        {
+          "cell": 2,
+          "line": 615,
+          "text": "**+7.2, up in all five folds**; the board gave **+2: 0.95498**. DavutKursun's new XGBoost-on-GLM bag (OOF 0.95069) joins the"
+        },
+        {
+          "cell": 2,
+          "line": 620,
+          "text": "| step F (version 5) | 0.95487 | +2.4 | nested -11.7, 0/5 | 0.95489 |"
+        },
+        {
+          "cell": 2,
+          "line": 622,
+          "text": "| **step G (this version)** | 0.95496 | **+0.7 (+2.4)** | **nested +7.2, 5/5** | **0.95498** |"
+        },
+        {
+          "cell": 2,
+          "line": 626,
+          "text": "**Public LB 0.95489**, two points above step E (0.95487), which asteriospanoras ships as it is."
+        },
+        {
+          "cell": 2,
+          "line": 639,
+          "text": "| **step F (this version)** | 0.95487 | **+2.4** | nested -11.7, 0/5 | **0.95489** |"
+        },
+        {
+          "cell": 2,
+          "line": 644,
+          "text": "**Public LB 0.95487**, three points above the best public file before it (0.95484)."
+        },
+        {
+          "cell": 2,
+          "line": 649,
+          "text": "refitted search (nested CV +0.9 and +5.8 on their own). Forecast **+2.3**, written down first; the board gave **+3: 0.95487**."
+        },
+        {
+          "cell": 2,
+          "line": 655,
+          "text": "| step D (version 3) | 0.95479 | +2.8 | nested +7.8, 5/5 | 0.95482 |"
+        },
+        {
+          "cell": 2,
+          "line": 662,
+          "text": "**Public LB 0.95482**, three points above the best public file before it (0.95479)."
+        },
+        {
+          "cell": 2,
+          "line": 667,
+          "text": "TabM joins the members with its real out-of-fold predictions. From the 0.95479 file, **step D**: forecast +2.8, nested CV"
+        },
+        {
+          "cell": 2,
+          "line": 668,
+          "text": "**+7.8, up in all five folds**; the board gave **+3: 0.95482**. A larger step of the same search (forecast +4.1, nested CV +0.1,"
+        },
+        {
+          "cell": 2,
+          "line": 669,
+          "text": "two folds up) scored 0.95484; we keep step D, the one CV supports."
+        },
+        {
+          "cell": 2,
+          "line": 680,
+          "text": "**Public LB 0.95450**, three points above the best public file before it (0.95447)."
+        }
+      ]
+    },
+    "goodpjw2008/s6e11-lm-ladder-ladder-meets-stack-lb-0-95432": {
+      "source": "https://www.kaggle.com/code/goodpjw2008/s6e11-lm-ladder-ladder-meets-stack-lb-0-95432",
+      "code_references": {},
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 10,
+          "text": "TOP = {'Areeb Ali, Malyshev Danil': 0.95431, 'Asterios Panoras': 0.95428}      # top public notebooks on 17 Nov afternoon, before this version"
+        },
+        {
+          "cell": 1,
+          "line": 50,
+          "text": "TILES = [('Public LB of this version', '0.95432', 'version 9: 0.95430; version 6: 0.95421'),"
+        },
+        {
+          "cell": 2,
+          "line": 3,
+          "text": "**Public LB 0.95432**: 2 points above version 9 and 11 above version 6 (1 point = 0.00001)."
+        },
+        {
+          "cell": 2,
+          "line": 15,
+          "text": "public rows. `submission_cv.csv` (0.95379) is the CV-backed file of version 7: the best out-of-fold AUC we have, and the one we"
+        },
+        {
+          "cell": 2,
+          "line": 25,
+          "text": "| v3 | 0.95370 | moved to Aman Atar's public 0.95370 file and measured it on CV: public and CV pulled in opposite directions |"
+        },
+        {
+          "cell": 2,
+          "line": 27,
+          "text": "| v5 | 0.95417 | the public model in the lead: ten probes with their forecasts, seven up, one of them up on CV as well |"
+        },
+        {
+          "cell": 2,
+          "line": 28,
+          "text": "| v6 | 0.95421 | three more scored public files in the model, and a step that raises the board (+4) and nested CV (+7.7, all five folds) |"
+        },
+        {
+          "cell": 2,
+          "line": 29,
+          "text": "| v7 | 0.95421 | a new CV-backed file (OOF 0.95266): language-model weight moved to the GPT-2 seeds, +7.3 nested; and what a stronger model of the same family is worth to the blend |"
+        },
+        {
+          "cell": 2,
+          "line": 93,
+          "text": "the step that maximises `CV change + mu x forecast` from the 0.95421 file:"
+        },
+        {
+          "cell": 2,
+          "line": 116,
+          "text": "`submission.csv` did not change in version 7 (0.95421). The CV-backed file `submission_cv.csv` does. It comes out of two"
+        },
+        {
+          "cell": 2,
+          "line": 137,
+          "text": "| the CV-led step of version 5 (the previous `submission_cv.csv`) | 0.952583 | 0.95387 |"
+        },
+        {
+          "cell": 2,
+          "line": 167,
+          "text": "| step 8 | 0.95417 | CV and forecast | +9.6 | 5/5 | +5.3 | 0.95418 (+1) |"
+        },
+        {
+          "cell": 2,
+          "line": 168,
+          "text": "| **step 9 (this version)** | 0.95417 | **CV and forecast** | **+7.7** | **5/5** | **+3.4** | **0.95421 (+4)** |"
+        },
+        {
+          "cell": 2,
+          "line": 196,
+          "text": "| joint | 0.95388 | forecast and CV | +3.3 | 3/5 | +3.1 | 0.95388 (0) |"
+        },
+        {
+          "cell": 2,
+          "line": 197,
+          "text": "| CV-led | 0.95388 | CV | +7.3 | 5/5 | -0.3 | 0.95387 (-1) |"
+        }
+      ]
+    },
+    "goodpjw2008/s6e11-part-12-wide-stack-2nd-lm-lb-0-95298": {
+      "source": "https://www.kaggle.com/code/goodpjw2008/s6e11-part-12-wide-stack-2nd-lm-lb-0-95298",
+      "code_references": {
+        "digits_and_bins": [
+          {
+            "cell": 1,
+            "line": 342
+          },
+          {
+            "cell": 1,
+            "line": 351
+          },
+          {
+            "cell": 35,
+            "line": 9
+          }
+        ],
+        "frequency_and_support": [
+          {
+            "cell": 25,
+            "line": 1
+          },
+          {
+            "cell": 37,
+            "line": 10
+          },
+          {
+            "cell": 75,
+            "line": 310
+          }
+        ],
+        "one_hot_and_embeddings": [
+          {
+            "cell": 5,
+            "line": 18
+          },
+          {
+            "cell": 15,
+            "line": 9
+          },
+          {
+            "cell": 15,
+            "line": 11
+          }
+        ],
+        "numeric_tokens": [
+          {
+            "cell": 75,
+            "line": 83
+          },
+          {
+            "cell": 75,
+            "line": 104
+          }
+        ],
+        "glm_offset": [
+          {
+            "cell": 75,
+            "line": 430
+          },
+          {
+            "cell": 75,
+            "line": 434
+          },
+          {
+            "cell": 75,
+            "line": 436
+          }
+        ],
+        "splines_and_density": [
+          {
+            "cell": 5,
+            "line": 18
+          },
+          {
+            "cell": 15,
+            "line": 10
+          }
+        ],
+        "probability_stacking": [
+          {
+            "cell": 1,
+            "line": 651
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 5,
+            "line": 17
+          },
+          {
+            "cell": 5,
+            "line": 49
+          },
+          {
+            "cell": 9,
+            "line": 8
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 854,
+          "text": "_p8bars(fig, [0.70, 0.45, 0.26, 0.24], lb_rows, \"What the public board paid\", \"public LB change over Part 8 (0.95235)\", \"× 1e-4\")"
+        },
+        {
+          "cell": 1,
+          "line": 894,
+          "text": "stats=[('Public LB', '0.95285', '+0.00046 over Part 10'), ('Nested CV', '0.95245', '+0.00039 over Part 7'), ('Members', '200', 'from 12 sources, same folds'), ('Public files used', '0', 'all out-of-fold stacks')],"
+        },
+        {
+          "cell": 1,
+          "line": 896,
+          "text": "nested=[('Part 6', 0.951632), ('Part 9', 0.951987), ('Part 7', 0.952057), ('Part 11', 0.952452), ('wide stack', 0.952504)],"
+        },
+        {
+          "cell": 2,
+          "line": 15,
+          "text": "| **Part 6** | trees that start from the GLM's logit (5-seed bag, CV 0.95151); 55 public same-fold members pooled with ours in a converged logistic stack, scored by nested CV | 0.95163 | 0.95215 |"
+        },
+        {
+          "cell": 2,
+          "line": 16,
+          "text": "| **Part 7** | a target-first GPT-2 classifier and residual MLPs join the stack; why one public score cannot confirm a gain of this size | 0.95206 | 0.95222 |"
+        },
+        {
+          "cell": 2,
+          "line": 17,
+          "text": "| **Part 8** | 28 more public members and TabPFN add nothing; a rank mean of the stacks with and without GPT-2 peaks on the public board; a second GPT-2 seed measured | 0.95199 | 0.95235 |"
+        },
+        {
+          "cell": 2,
+          "line": 18,
+          "text": "| **Part 9** | average every refit on the test side only; 10-fold members, soft-label encodings, a digit CNN and public-file fusions all fail to raise the public score | 0.95199 | 0.95236 |"
+        },
+        {
+          "cell": 2,
+          "line": 19,
+          "text": "| **Part 10** | a rank mean of Part 9 and amanatar's public Sovereign Fusion file; the first public file in this series, with no CV behind it | 0.95199 | 0.95239 |"
+        },
+        {
+          "cell": 2,
+          "line": 21,
+          "text": "| **Part 12** (this version) | megayak's target-first language model joins the wide stack as its 201st member, out of fold instead of as a public file | 0.95252 | 0.95298 |"
+        },
+        {
+          "cell": 2,
+          "line": 25,
+          "text": "**Public LB 0.95285 (our best, +0.00046 over Part 10) · nested CV 0.95245 (+0.00039 over Part 7).** No public submission"
+        },
+        {
+          "cell": 2,
+          "line": 30,
+          "text": "12 sources, nested CV 0.95250, public 0.95267."
+        },
+        {
+          "cell": 2,
+          "line": 31,
+          "text": "2. **Blend it with Part 9** (11.2). 70% wide stack + 30% Part 9 keeps most of the nested CV and scores **0.95285**: this notebook's"
+        },
+        {
+          "cell": 2,
+          "line": 38,
+          "text": "| Part 10 | Part 9 + a public file | none | 0.95239 |"
+        },
+        {
+          "cell": 2,
+          "line": 43,
+          "text": "series, with no CV behind it. LB 0.95239."
+        },
+        {
+          "cell": 2,
+          "line": 47,
+          "text": "Nested CV 0.95199, LB 0.95236."
+        }
+      ]
+    },
+    "hongbotrn/credit-card-fraud-stage-2-diversity-rank-fusion": {
+      "source": "https://www.kaggle.com/code/hongbotrn/credit-card-fraud-stage-2-diversity-rank-fusion",
+      "code_references": {
+        "one_hot_and_embeddings": [
+          {
+            "cell": 17,
+            "line": 20
+          }
+        ],
+        "tail_rules": [
+          {
+            "cell": 38,
+            "line": 11
+          },
+          {
+            "cell": 39,
+            "line": 11
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 7,
+            "line": 5
+          },
+          {
+            "cell": 9,
+            "line": 21
+          },
+          {
+            "cell": 9,
+            "line": 52
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 31,
+          "line": 18,
+          "text": "print(f\"Tham chiếu: OOF AUC = {roc_auc_score(y, ref_o):.6f} (báo cáo trước ghi 0.9525651344 cho wide_lm_stack_nested.npy; lệch lớn = sai thứ tự/nhãn)\")"
+        }
+      ]
+    },
+    "huyenah/ml-train-catboost": {
+      "source": "https://www.kaggle.com/code/huyenah/ml-train-catboost",
+      "code_references": {
+        "frequency_and_support": [
+          {
+            "cell": 4,
+            "line": 5
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 1,
+            "line": 7
+          },
+          {
+            "cell": 8,
+            "line": 6
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "inderpsingh/s6e11-credit-card-fraud-detection-with-catboost": {
+      "source": "https://www.kaggle.com/code/inderpsingh/s6e11-credit-card-fraud-detection-with-catboost",
+      "code_references": {
+        "frequency_and_support": [
+          {
+            "cell": 2,
+            "line": 14
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "kagankoral/s6e11-final-pick-check-cv-vs-the-public-top": {
+      "source": "https://www.kaggle.com/code/kagankoral/s6e11-final-pick-check-cv-vs-the-public-top",
+      "code_references": {
+        "fold_checks": [
+          {
+            "cell": 3,
+            "line": 10
+          },
+          {
+            "cell": 3,
+            "line": 27
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 3,
+          "text": "> **Version 3 (2026-11-17).** The public top is now 0.95446. Section 3b adds what happened above 0.95417: one new model (yekenot's RealMLP v15) and more steps picked with a model of the public board. The public pick is now goodpjw2008's newer **CV-backed file** (public 0.95379, OOF 0.95266), which has replaced the CV-led file (0.95387) in the output of their LM Ladder notebook."
+        },
+        {
+          "cell": 1,
+          "line": 5,
+          "text": "> **Version 2 (2026-11-15).** Section 3b on the 0.95417 file; the public pick moved from the bold mix to the CV-led file."
+        },
+        {
+          "cell": 1,
+          "line": 9,
+          "text": "1. Can any public model add to goodpjw2008's 201-member wide LM stack (nested CV 0.952565)?"
+        },
+        {
+          "cell": 1,
+          "line": 10,
+          "text": "2. How far can the public board be trusted on the 0.9537-0.9545 files, which all build on amanatar's 0.95370 file?"
+        },
+        {
+          "cell": 1,
+          "line": 19,
+          "text": "| public minus OOF, the 0.95370 file | **+0.00166** (replay) / +0.00115 (the bundle's own counterpart) |"
+        },
+        {
+          "cell": 1,
+          "line": 20,
+          "text": "| public minus OOF, the 0.95417 file (step 7 of goodpjw2008's climb) | **+0.00213** (in-sample OOF, so if anything too low) |"
+        },
+        {
+          "cell": 1,
+          "line": 21,
+          "text": "| the climb 0.95388 → 0.95417 on labelled rows | public +29, labelled rows −42 (× 1e-5); none of 100 random 60,000-row samples of labelled rows shows +29 |"
+        },
+        {
+          "cell": 1,
+          "line": 22,
+          "text": "| the ladder from the bold mix (0.95386) to 0.95432, goodpjw2008's own replay | public +46, out of fold about −56 (× 1e-5) |"
+        },
+        {
+          "cell": 1,
+          "line": 23,
+          "text": "| public minus OOF, goodpjw2008's CV-backed file (the public pick) | +0.00113 (in-sample OOF 0.95266) |"
+        },
+        {
+          "cell": 1,
+          "line": 25,
+          "text": "**Advice: pick one file of each kind.** The wide stack is the CV pick; goodpjw2008's CV-backed file (public 0.95379) the public pick. Not the files at 0.95417-0.95446: their gains over 0.95388 were fitted to the public rows (section 3b). Kaggle keeps the better"
+        },
+        {
+          "cell": 1,
+          "line": 28,
+          "text": "This notebook's `submission.csv` is the wide stack (public 0.95285)."
+        },
+        {
+          "cell": 2,
+          "line": 8,
+          "text": "| [amanatar/s6e11-rank1-q17-meta-bundle](https://www.kaggle.com/datasets/amanatar/s6e11-rank1-q17-meta-bundle) | 16 public models with OOF and test predictions, and the public 0.95370 file with an OOF counterpart (`rank1_q17_streams.npz`) |"
+        },
+        {
+          "cell": 13,
+          "line": 1,
+          "text": "## 3. The CV view and the public view of the 0.95370 file"
+        },
+        {
+          "cell": 13,
+          "line": 3,
+          "text": "The public files at 0.9537-0.9539 all build on amanatar's 0.95370 file. Its out-of-fold side can be measured two ways:"
+        },
+        {
+          "cell": 14,
+          "line": 11,
+          "text": "PUBLIC = {'wide': 0.95285, 'anchor': 0.95370}"
+        }
+      ]
+    },
+    "kanuriviveknag/credit-card-fraud-lightgbm-xgb-catboost-blend": {
+      "source": "https://www.kaggle.com/code/kanuriviveknag/credit-card-fraud-lightgbm-xgb-catboost-blend",
+      "code_references": {
+        "frequency_and_support": [
+          {
+            "cell": 1,
+            "line": 90
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 1,
+            "line": 28
+          },
+          {
+            "cell": 1,
+            "line": 145
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "kimyounghwan24/notebookb4a1f04a98": {
+      "source": "https://www.kaggle.com/code/kimyounghwan24/notebookb4a1f04a98",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "kirikiti/as-fe-stack-e6s11": {
+      "source": "https://www.kaggle.com/code/kirikiti/as-fe-stack-e6s11",
+      "code_references": {
+        "one_hot_and_embeddings": [
+          {
+            "cell": 2,
+            "line": 11
+          },
+          {
+            "cell": 5,
+            "line": 102
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 10
+          },
+          {
+            "cell": 4,
+            "line": 45
+          },
+          {
+            "cell": 5,
+            "line": 110
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "kiza123123/s6e11-exp08-final-nested-ensemble": {
+      "source": "https://www.kaggle.com/code/kiza123123/s6e11-exp08-final-nested-ensemble",
+      "code_references": {
+        "probability_stacking": [
+          {
+            "cell": 3,
+            "line": 13
+          },
+          {
+            "cell": 5,
+            "line": 10
+          },
+          {
+            "cell": 5,
+            "line": 12
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 23
+          },
+          {
+            "cell": 4,
+            "line": 35
+          },
+          {
+            "cell": 4,
+            "line": 90
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "kiza123123/s6e11-exp10b-rigorous-stats-audit": {
+      "source": "https://www.kaggle.com/code/kiza123123/s6e11-exp10b-rigorous-stats-audit",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "kiza123123/s6e11-exp11d-isolation-audit": {
+      "source": "https://www.kaggle.com/code/kiza123123/s6e11-exp11d-isolation-audit",
+      "code_references": {
+        "probability_stacking": [
+          {
+            "cell": 2,
+            "line": 90
+          },
+          {
+            "cell": 2,
+            "line": 92
+          },
+          {
+            "cell": 2,
+            "line": 97
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 16
+          },
+          {
+            "cell": 2,
+            "line": 103
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "knightfork/s6e11-top-15-cpu-blend-eda-lb-0-95357": {
+      "source": "https://www.kaggle.com/code/knightfork/s6e11-top-15-cpu-blend-eda-lb-0-95357",
+      "code_references": {
+        "digits_and_bins": [
+          {
+            "cell": 18,
+            "line": 8
+          },
+          {
+            "cell": 18,
+            "line": 10
+          }
+        ],
+        "frequency_and_support": [
+          {
+            "cell": 8,
+            "line": 1
+          },
+          {
+            "cell": 16,
+            "line": 5
+          }
+        ],
+        "probability_stacking": [
+          {
+            "cell": 26,
+            "line": 1
+          },
+          {
+            "cell": 26,
+            "line": 2
+          },
+          {
+            "cell": 26,
+            "line": 5
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 37,
+            "line": 2
+          },
+          {
+            "cell": 37,
+            "line": 7
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 4,
+          "line": 30,
+          "text": "ax.text(0.953555, -.20, '+0.00003 public ROC AUC', ha='center', fontsize=13, fontweight='bold', color=TEAL)"
+        },
+        {
+          "cell": 4,
+          "line": 31,
+          "text": "ax.set(xlim=(0.953528,0.953582), ylim=(-.45,.6), yticks=[], xlabel='Public ROC AUC — zoomed axis to show a small difference')"
+        },
+        {
+          "cell": 19,
+          "line": 9,
+          "text": "We first reconstruct the published 0.95354 reference, then compare two related public ensembles on a common score scale."
+        },
+        {
+          "cell": 20,
+          "line": 7,
+          "text": "box(.15,2.45,3,1,'Public LM Ladder recipe\\nRecreate the 0.95354 reference',BLUE)"
+        },
+        {
+          "cell": 43,
+          "line": 5,
+          "text": "| **Actual public submissions** | 0.95354 | **0.95357** | **+0.00003** |"
+        },
+        {
+          "cell": 43,
+          "line": 6,
+          "text": "| Wide-stack OOF proxy | 0.95256513 | 0.95258272 | +0.00001758 |"
+        },
+        {
+          "cell": 44,
+          "line": 22,
+          "text": "print('Exact match to submission 58271633, public ROC AUC 0.95357.')"
+        }
+      ]
+    },
+    "liamob96/0-95742-blend-your-model-with-public-best": {
+      "source": "https://www.kaggle.com/code/liamob96/0-95742-blend-your-model-with-public-best",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "lucifer19/the-golden-signal-consensus-blend-v22": {
+      "source": "https://www.kaggle.com/code/lucifer19/the-golden-signal-consensus-blend-v22",
+      "code_references": {
+        "digits_and_bins": [
+          {
+            "cell": 6,
+            "line": 49
+          }
+        ],
+        "probability_stacking": [
+          {
+            "cell": 4,
+            "line": 172
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 4,
+            "line": 15
+          },
+          {
+            "cell": 4,
+            "line": 259
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 5,
+          "text": "**Hello Kagglers!** V26 scored **0.95321 public ROC-AUC**. I tested whether a separate model for transactions with zero warning flags could improve the ranking. It lost on four of five held-out folds at both tested weights, so V26 remains the selected output."
+        },
+        {
+          "cell": 1,
+          "line": 9,
+          "text": "/\\_/\\     V19  | 0.95300 public ROC-AUC | 65/35 rank-logit blend"
+        },
+        {
+          "cell": 1,
+          "line": 10,
+          "text": "( o.o )    V26  | 0.95321 public ROC-AUC | adds TabM and RealMLP v2"
+        },
+        {
+          "cell": 3,
+          "line": 7,
+          "text": "| V19 65/35 rank-logit blend | **0.95300 public AUC**, submission 58128519 | Keep as the scored anchor |"
+        },
+        {
+          "cell": 3,
+          "line": 8,
+          "text": "| XGBoost residual correction, 5% shrinkage | Conditional OOF **0.95256337**, delta **−0.00000176**, 2/5 partition wins | Reject |"
+        },
+        {
+          "cell": 3,
+          "line": 9,
+          "text": "| XGBoost residual correction, 10% shrinkage | Conditional OOF **0.95256157**, delta **−0.00000356**, 2/5 partition wins | Reject |"
+        },
+        {
+          "cell": 3,
+          "line": 10,
+          "text": "| One fixed 60/40 public probe | **0.95299 public AUC**, submission 58128954 | Reject; restore V19 |"
+        },
+        {
+          "cell": 4,
+          "line": 150,
+          "text": "event(\"ANCHOR VALIDATED\", \"V18 0.95298 public anchor reproduced byte for byte\")"
+        },
+        {
+          "cell": 4,
+          "line": 176,
+          "text": "event(\"ANCHOR VALIDATED\", \"V19 0.95300 public anchor restored from exact scored bytes\")"
+        },
+        {
+          "cell": 4,
+          "line": 226,
+          "text": "v26_status = \"selected: +3.75e-05 OOF AUC vs the LM stack, 4/5 folds; 0.95321 public AUC, submission 58684839\""
+        },
+        {
+          "cell": 6,
+          "line": 16,
+          "text": "BOARD_1 = 0.95328   # public leaderboard number one on 2026-11-08"
+        },
+        {
+          "cell": 9,
+          "line": 8,
+          "text": "SCORED = {0.60: 0.95299, 0.65: 0.95300, 0.70: 0.95298}   # public receipts of our own submissions (section 02)"
+        },
+        {
+          "cell": 16,
+          "line": 5,
+          "text": "| `submission.csv` | SHA-verified V26 blend (0.95321 public AUC) when all pinned inputs are present |"
+        },
+        {
+          "cell": 16,
+          "line": 6,
+          "text": "| `v19_anchor.csv` | Previous scored anchor, 0.95300 public AUC in submission 58128519 |"
+        },
+        {
+          "cell": 16,
+          "line": 7,
+          "text": "| `v18_anchor.csv` | Protected previous 70/30 rank blend, 0.95298 public AUC |"
+        }
+      ]
+    },
+    "luthfimuthathohirin/credit-card-fraud-ensemble-forensics": {
+      "source": "https://www.kaggle.com/code/luthfimuthathohirin/credit-card-fraud-ensemble-forensics",
+      "code_references": {
+        "frequency_and_support": [
+          {
+            "cell": 3,
+            "line": 131
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 3,
+            "line": 11
+          },
+          {
+            "cell": 15,
+            "line": 1
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "malyshevdanil/fraud-signal-lab-gpt-2-and-glm-fusion": {
+      "source": "https://www.kaggle.com/code/malyshevdanil/fraud-signal-lab-gpt-2-and-glm-fusion",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "malyshevdanil/predicting-credit-card-fraud-getting-started": {
+      "source": "https://www.kaggle.com/code/malyshevdanil/predicting-credit-card-fraud-getting-started",
+      "code_references": {},
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 1,
+          "text": "# Credit Card Fraud — Public Score 0.95239"
+        },
+        {
+          "cell": 1,
+          "line": 13,
+          "text": "The current public result is **0.95239**, confirmed by completed competition submission **58027987** from version 14. This version refreshes the public notebook and reruns the verified 60/40 recipe."
+        }
+      ]
+    },
+    "masayakawamata/s6e11-gpt-2-target-first-classifier-cv-0-9500": {
+      "source": "https://www.kaggle.com/code/masayakawamata/s6e11-gpt-2-target-first-classifier-cv-0-9500",
+      "code_references": {
+        "target_first_likelihood": [
+          {
+            "cell": 4,
+            "line": 76
+          },
+          {
+            "cell": 4,
+            "line": 119
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 3,
+            "line": 8
+          },
+          {
+            "cell": 4,
+            "line": 8
+          },
+          {
+            "cell": 4,
+            "line": 10
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "mathsonchain/s6e11-fraud-what-worked-what-didn-t": {
+      "source": "https://www.kaggle.com/code/mathsonchain/s6e11-fraud-what-worked-what-didn-t",
+      "code_references": {
+        "digits_and_bins": [
+          {
+            "cell": 18,
+            "line": 1
+          },
+          {
+            "cell": 20,
+            "line": 2
+          },
+          {
+            "cell": 20,
+            "line": 3
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 5,
+            "line": 7
+          },
+          {
+            "cell": 5,
+            "line": 29
+          },
+          {
+            "cell": 6,
+            "line": 28
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 3,
+          "text": "### Current best: two independently built wide stacks of public models (Yash Teotia's and goodpjw2008's) and a third one (DavutKursun's) as an equal member, with two zero-fraud zones at the bottom – **CV about 0.95273 (0.95262 + 0.00011), public 0.95328**"
+        },
+        {
+          "cell": 1,
+          "line": 30,
+          "text": "> files, from 0.95442 to step AB (public 0.95569), fitted on the test rows from 157 public members and scored on the"
+        },
+        {
+          "cell": 1,
+          "line": 52,
+          "text": "> predictions on the shared folds, nested CV 0.952611 on my folds), is adopted (section 19). The plain mean of four"
+        },
+        {
+          "cell": 1,
+          "line": 55,
+          "text": "> Both final files now carry it, with zones 1 and 3 still at the bottom: public **0.95328** (+19) and **0.95400** (+10)."
+        },
+        {
+          "cell": 1,
+          "line": 84,
+          "text": "| Pool of 64 single models (8 mine + 56 public, 5 sources), all on the same folds | 0.95203 | 0.95196 |"
+        },
+        {
+          "cell": 1,
+          "line": 89,
+          "text": "| Second final slot, a hedge: goodpjw2008's public ladder file (the CV-led step of his version 5) – section 19 | about 0.95245 (replayed on OOF, nested); with DavutKursun's stack and zones 1 and 3 about 0.9527 (replay of 24 November, section 19) | 0.95387 |"
+        },
+        {
+          "cell": 1,
+          "line": 90,
+          "text": "| **Both final files: the rows with `merchant_risk_score < 13.1` (no fraud in 12,736 training rows) moved to the bottom – section 19** | **+0.000027 to +0.000029 nested, 15 of 15 held-out folds up** | **0.95308 / 0.95390** |"
+        },
+        {
+          "cell": 1,
+          "line": 91,
+          "text": "| **+ zone 3: all eight risk flags clear, `velocity_score <= 4.1`, `merchant_risk_score < 34.8` (no fraud in 22,573 rows)** | **+0.000013 more, nested, 30 of 30 held-out readings up** | **0.95309 / 0.95390** |"
+        },
+        {
+          "cell": 1,
+          "line": 115,
+          "text": "public score and a higher out-of-fold AUC (0.95387, the \"CV-led step\"). The 0.95417 file published with it is tuned"
+        },
+        {
+          "cell": 1,
+          "line": 119,
+          "text": "(public 0.95386, CV below my first file) as a hedge: Kaggle scores the better of the two files, my previous second"
+        },
+        {
+          "cell": 31,
+          "line": 4,
+          "text": "Teotia pooled 78 of them (nested CV 0.95214, public 0.95200). My notebook *S6e11 stack v7* loads five such"
+        },
+        {
+          "cell": 33,
+          "line": 9,
+          "text": "removed, and one converged logistic stack (C = 0.01) gives **nested CV 0.952504**. The sources my pool did not"
+        },
+        {
+          "cell": 33,
+          "line": 30,
+          "text": "dozens of variants. The public score matched the published one exactly (0.95267), so the file is right."
+        },
+        {
+          "cell": 34,
+          "line": 12,
+          "text": "| nested CV, 200 → 201 members | 0.952504 → 0.952565 (**+0.000061**) |"
+        },
+        {
+          "cell": 34,
+          "line": 17,
+          "text": "| public LB | 0.95267 → 0.95285 |"
+        }
+      ]
+    },
+    "megayak/s6e11-per-value-digit-te-shallow-tree-stack": {
+      "source": "https://www.kaggle.com/code/megayak/s6e11-per-value-digit-te-shallow-tree-stack",
+      "code_references": {
+        "frequency_and_support": [
+          {
+            "cell": 4,
+            "line": 10
+          },
+          {
+            "cell": 17,
+            "line": 28
+          }
+        ],
+        "numeric_tokens": [
+          {
+            "cell": 6,
+            "line": 21
+          },
+          {
+            "cell": 6,
+            "line": 42
+          }
+        ],
+        "glm_offset": [
+          {
+            "cell": 17,
+            "line": 7
+          },
+          {
+            "cell": 17,
+            "line": 8
+          },
+          {
+            "cell": 17,
+            "line": 15
+          }
+        ],
+        "target_first_likelihood": [
+          {
+            "cell": 4,
+            "line": 6
+          },
+          {
+            "cell": 4,
+            "line": 29
+          },
+          {
+            "cell": 4,
+            "line": 31
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 9
+          },
+          {
+            "cell": 2,
+            "line": 48
+          },
+          {
+            "cell": 10,
+            "line": 13
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 26,
+          "text": "| v16 | RealMLP at 0.25, and the language model's test side from the fold 0 model alone (both picked on the public board, inside the noise) | same as v15 | 0.95241 |"
+        },
+        {
+          "cell": 1,
+          "line": 33,
+          "text": "it is higher (0.95066 against 0.95050 on fold 0 rows), and the public score moves from 0.95269 to 0.95303."
+        },
+        {
+          "cell": 1,
+          "line": 35,
+          "text": "ranks the rows less like the trees and the language model, and the public score rises from 0.95241 to 0.95269. 6 and 8"
+        },
+        {
+          "cell": 1,
+          "line": 43,
+          "text": "properly (inside each fold) it adds nothing (0.95186 → 0.95187), and the public score fell (0.95217 → 0.95198). v13's"
+        },
+        {
+          "cell": 1,
+          "line": 47,
+          "text": "* **v11:** a second fold model. The public score did not follow (0.95226 → 0.95218, inside the noise), while the rows of"
+        },
+        {
+          "cell": 1,
+          "line": 50,
+          "text": "fold but lower on the public board, with the language model too (0.95213 against 0.95226). This choice follows the public"
+        },
+        {
+          "cell": 1,
+          "line": 53,
+          "text": "fold model alone lifts the public score from 0.95160 to 0.95213 at weight 0.4. Out of fold it adds less"
+        },
+        {
+          "cell": 23,
+          "line": 12,
+          "text": "worse on the public board (0.95160 against 0.95178), and the order holds with the language model too (0.95213 against"
+        },
+        {
+          "cell": 26,
+          "line": 21,
+          "text": "whose test ranks agree with the fold models at 0.9988. On the public board that moved the blend from 0.95217 to 0.95219."
+        },
+        {
+          "cell": 26,
+          "line": 33,
+          "text": "the mix. It does nothing: 0.95186 → 0.95187 out of fold, and 0.95217 → 0.95198 on the public board. v13's text said 0.95198 out"
+        },
+        {
+          "cell": 26,
+          "line": 41,
+          "text": "| public LB, this blend | 0.95178 | 0.95215 | not run | **0.95226** | not run | not run |"
+        },
+        {
+          "cell": 26,
+          "line": 42,
+          "text": "| public LB, v8's rank mean | 0.95160 | 0.95200 | 0.95209 | 0.95213 | 0.95209 | 0.95200 |"
+        },
+        {
+          "cell": 26,
+          "line": 48,
+          "text": "**A second language model did not help.** I also scored the test rows with my plain-text model. Sharing the 0.4 weight equally between the two lowered the public score from 0.95226 to 0.95194, so only the compact model is used."
+        },
+        {
+          "cell": 27,
+          "line": 78,
+          "text": "# measured only: the purified mix scored 0.95198 on the public board against 0.95217 for the plain one, so the plain one ships"
+        },
+        {
+          "cell": 27,
+          "line": 79,
+          "text": "# the test side uses one fold 0 model: GPT-2 medium since v18 (public 0.95303 against 0.95269 for GPT-2 small's fold 0 model)."
+        }
+      ]
+    },
+    "mehreenrahman/s6e11-beginner-eda-to-a-blended-baseline": {
+      "source": "https://www.kaggle.com/code/mehreenrahman/s6e11-beginner-eda-to-a-blended-baseline",
+      "code_references": {
+        "exact_and_target_encoding": [
+          {
+            "cell": 45,
+            "line": 1
+          },
+          {
+            "cell": 45,
+            "line": 29
+          },
+          {
+            "cell": 47,
+            "line": 61
+          }
+        ],
+        "digits_and_bins": [
+          {
+            "cell": 43,
+            "line": 28
+          },
+          {
+            "cell": 43,
+            "line": 30
+          },
+          {
+            "cell": 43,
+            "line": 33
+          }
+        ],
+        "frequency_and_support": [
+          {
+            "cell": 12,
+            "line": 1
+          },
+          {
+            "cell": 21,
+            "line": 4
+          },
+          {
+            "cell": 30,
+            "line": 32
+          }
+        ],
+        "glm_offset": [
+          {
+            "cell": 47,
+            "line": 24
+          }
+        ],
+        "probability_stacking": [
+          {
+            "cell": 68,
+            "line": 20
+          },
+          {
+            "cell": 68,
+            "line": 31
+          },
+          {
+            "cell": 68,
+            "line": 42
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 3,
+            "line": 6
+          },
+          {
+            "cell": 35,
+            "line": 14
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "monya1/s6e11-zero-fraud-zones-and-rank-extrapolation": {
+      "source": "https://www.kaggle.com/code/monya1/s6e11-zero-fraud-zones-and-rank-extrapolation",
+      "code_references": {
+        "tail_rules": [
+          {
+            "cell": 4,
+            "line": 2
+          },
+          {
+            "cell": 4,
+            "line": 3
+          },
+          {
+            "cell": 4,
+            "line": 15
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 5,
+          "text": "2. **Directional Rank-Space Extrapolation**: Using the progression vector from an earlier strong ensemble (`0.95432`) to the current public frontier (`0.95687` / `0.9569`) to push further along the validated improvement direction."
+        }
+      ]
+    },
+    "mpwolke/seems-legit-card-check-rf-auc": {
+      "source": "https://www.kaggle.com/code/mpwolke/seems-legit-card-check-rf-auc",
+      "code_references": {
+        "frequency_and_support": [
+          {
+            "cell": 12,
+            "line": 8
+          }
+        ],
+        "tail_rules": [
+          {
+            "cell": 12,
+            "line": 6
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "muhakabartay/s6e11-own-models-only-honest-5-fold-cv": {
+      "source": "https://www.kaggle.com/code/muhakabartay/s6e11-own-models-only-honest-5-fold-cv",
+      "code_references": {
+        "exact_and_target_encoding": [
+          {
+            "cell": 6,
+            "line": 452
+          },
+          {
+            "cell": 6,
+            "line": 483
+          }
+        ],
+        "digits_and_bins": [
+          {
+            "cell": 5,
+            "line": 120
+          },
+          {
+            "cell": 5,
+            "line": 125
+          },
+          {
+            "cell": 5,
+            "line": 132
+          }
+        ],
+        "frequency_and_support": [
+          {
+            "cell": 5,
+            "line": 57
+          },
+          {
+            "cell": 5,
+            "line": 271
+          },
+          {
+            "cell": 6,
+            "line": 467
+          }
+        ],
+        "one_hot_and_embeddings": [
+          {
+            "cell": 24,
+            "line": 3
+          }
+        ],
+        "numeric_tokens": [
+          {
+            "cell": 5,
+            "line": 184
+          },
+          {
+            "cell": 5,
+            "line": 190
+          },
+          {
+            "cell": 5,
+            "line": 222
+          }
+        ],
+        "glm_offset": [
+          {
+            "cell": 6,
+            "line": 195
+          },
+          {
+            "cell": 6,
+            "line": 207
+          },
+          {
+            "cell": 6,
+            "line": 240
+          }
+        ],
+        "splines_and_density": [
+          {
+            "cell": 6,
+            "line": 48
+          },
+          {
+            "cell": 6,
+            "line": 55
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 4,
+            "line": 12
+          },
+          {
+            "cell": 4,
+            "line": 87
+          },
+          {
+            "cell": 5,
+            "line": 71
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "muhammadshoaibaltaf/s6e11-0-95521-learning-to-rerank-step-l": {
+      "source": "https://www.kaggle.com/code/muhammadshoaibaltaf/s6e11-0-95521-learning-to-rerank-step-l",
+      "code_references": {},
+      "score_mentions_for_review": [
+        {
+          "cell": 2,
+          "line": 15,
+          "text": "| [S6E11 Sovereign 0.95423+ Simplex & OOF Vault · v1](https://www.kaggle.com/datasets/amanatar/s6e11-sovereign-095423-simplex-and-oof-vault/versions/1) | Aman Atar | `test_cv_fortress_0952563` from `s6e11_sovereign_095423_vault.npz` |"
+        }
+      ]
+    },
+    "mzishran/credit-card-fraud-fine-tuning-step-ag": {
+      "source": "https://www.kaggle.com/code/mzishran/credit-card-fraud-fine-tuning-step-ag",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "mzishran/credit-card-fraud-rank-fusion-with-three-models": {
+      "source": "https://www.kaggle.com/code/mzishran/credit-card-fraud-rank-fusion-with-three-models",
+      "code_references": {
+        "digits_and_bins": [
+          {
+            "cell": 4,
+            "line": 8
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 13
+          },
+          {
+            "cell": 4,
+            "line": 45
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "mzishran/s6e11-shallow-trees-binned-linear-model-gbdt": {
+      "source": "https://www.kaggle.com/code/mzishran/s6e11-shallow-trees-binned-linear-model-gbdt",
+      "code_references": {
+        "digits_and_bins": [
+          {
+            "cell": 6,
+            "line": 80
+          },
+          {
+            "cell": 6,
+            "line": 88
+          }
+        ],
+        "frequency_and_support": [
+          {
+            "cell": 6,
+            "line": 17
+          },
+          {
+            "cell": 6,
+            "line": 21
+          }
+        ],
+        "one_hot_and_embeddings": [
+          {
+            "cell": 6,
+            "line": 80
+          },
+          {
+            "cell": 6,
+            "line": 86
+          },
+          {
+            "cell": 6,
+            "line": 90
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 3
+          },
+          {
+            "cell": 8,
+            "line": 59
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "next2060/s6e11-no-public-inputs-refit-measured-0-95137": {
+      "source": "https://www.kaggle.com/code/next2060/s6e11-no-public-inputs-refit-measured-0-95137",
+      "code_references": {
+        "digits_and_bins": [
+          {
+            "cell": 8,
+            "line": 14
+          },
+          {
+            "cell": 8,
+            "line": 20
+          },
+          {
+            "cell": 8,
+            "line": 21
+          }
+        ],
+        "one_hot_and_embeddings": [
+          {
+            "cell": 3,
+            "line": 12
+          },
+          {
+            "cell": 11,
+            "line": 14
+          }
+        ],
+        "glm_offset": [
+          {
+            "cell": 11,
+            "line": 31
+          },
+          {
+            "cell": 11,
+            "line": 34
+          },
+          {
+            "cell": 11,
+            "line": 35
+          }
+        ],
+        "target_first_likelihood": [
+          {
+            "cell": 3,
+            "line": 22
+          }
+        ],
+        "probability_stacking": [
+          {
+            "cell": 21,
+            "line": 21
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 3,
+            "line": 10
+          },
+          {
+            "cell": 6,
+            "line": 2
+          },
+          {
+            "cell": 8,
+            "line": 31
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "nina2025/ps-s6e11-eos-1": {
+      "source": "https://www.kaggle.com/code/nina2025/ps-s6e11-eos-1",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "nina2025/ps-s6e11-eos-7": {
+      "source": "https://www.kaggle.com/code/nina2025/ps-s6e11-eos-7",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "ou20040313/s6e11-orange-fraud-lab": {
+      "source": "https://www.kaggle.com/code/ou20040313/s6e11-orange-fraud-lab",
+      "code_references": {
+        "digits_and_bins": [
+          {
+            "cell": 5,
+            "line": 23
+          },
+          {
+            "cell": 5,
+            "line": 26
+          },
+          {
+            "cell": 5,
+            "line": 27
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 3,
+            "line": 12
+          },
+          {
+            "cell": 3,
+            "line": 53
+          },
+          {
+            "cell": 5,
+            "line": 88
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "philippsinger/tabpfn-3-5-starter-playground-series-s6e11": {
+      "source": "https://www.kaggle.com/code/philippsinger/tabpfn-3-5-starter-playground-series-s6e11",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "raffiiullah/s6e11-fraud-lgbm-xgb-catboost-rank-blend": {
+      "source": "https://www.kaggle.com/code/raffiiullah/s6e11-fraud-lgbm-xgb-catboost-rank-blend",
+      "code_references": {
+        "frequency_and_support": [
+          {
+            "cell": 8,
+            "line": 6
+          },
+          {
+            "cell": 8,
+            "line": 10
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 3
+          },
+          {
+            "cell": 10,
+            "line": 1
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "rishabhbafnaiiitd/credit-card-fraud-beginner-friendly-sota-guide": {
+      "source": "https://www.kaggle.com/code/rishabhbafnaiiitd/credit-card-fraud-beginner-friendly-sota-guide",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "rishabhbafnaiiitd/credit-card-fraud-digit-forensics-frontier-fusion": {
+      "source": "https://www.kaggle.com/code/rishabhbafnaiiitd/credit-card-fraud-digit-forensics-frontier-fusion",
+      "code_references": {
+        "digits_and_bins": [
+          {
+            "cell": 8,
+            "line": 23
+          },
+          {
+            "cell": 8,
+            "line": 28
+          },
+          {
+            "cell": 8,
+            "line": 29
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 7,
+          "text": "Verified Public LB: <b>0.95499</b> (Rank #12 Worldwide)"
+        },
+        {
+          "cell": 1,
+          "line": 14,
+          "text": "A rigorous end-to-end investigation into synthetic CTGAN discretization artifacts, neural manifold divergence (<KaTeX>\\mathbf{D}</KaTeX>), public leaderboard score variance simulation (<KaTeX>\\sigma_{\\text{pub}} \\approx 0.00012</KaTeX>), and multi-stage board constraint optimization reaching the <b>0.95499</b> frontier."
+        },
+        {
+          "cell": 2,
+          "line": 28,
+          "text": "4. **Under-Damped Ridge Scaling (Step H)**: Scored submissions provide linear inequality constraints on public test labels. In regularized linear board modeling, L2 Ridge penalty ($\\lambda > 0$) systematically dampens the optimal step vector. By estimating the empirical scaling parabola, we uncover that a **$2.0\\times$ multiplier along the Step G board direction** breaks into the **0.95499** summit."
+        },
+        {
+          "cell": 5,
+          "line": 2,
+          "text": "# Demonstrating the public LB score progression from baseline to Step H (0.95499)"
+        },
+        {
+          "cell": 5,
+          "line": 45,
+          "text": "ax.set_title(\"Figure 1: S6E11 Public Leaderboard Score Ladder — Progressing to Summit (0.95499)\", fontsize=13, pad=18)"
+        },
+        {
+          "cell": 18,
+          "line": 6,
+          "text": "* **Selection 1 (Frontier Summit)**: The Step H Under-Damped Ridge Scaling file (**`0.95499`**), which aggressively captures the public score geometry."
+        },
+        {
+          "cell": 18,
+          "line": 7,
+          "text": "* **Selection 2 (Nested CV Guardrail)**: An honest out-of-fold cross-validated file (such as the LM Ladder OOF 0.95266 or pure shallow GAM refit), completely isolated from public leaderboard selection bias."
+        },
+        {
+          "cell": 18,
+          "line": 13,
+          "text": "* **goodpjw2008**: For the multi-stage board model formulation, the 87-member regularized constraint solver, and the public score progression (LB 0.95442 -> 0.95498)."
+        },
+        {
+          "cell": 18,
+          "line": 14,
+          "text": "* **Asterios Panoras**: For uncovering the 6x multiplier on Step F ($V22$, LB 0.95496) and the mathematical quantification of public split variance ($\\sigma_{\\text{pub}} \\approx 0.00012$)."
+        }
+      ]
+    },
+    "rishabhbafnaiiitd/s6e11-beginner-to-sota-guide-lb-0-95753": {
+      "source": "https://www.kaggle.com/code/rishabhbafnaiiitd/s6e11-beginner-to-sota-guide-lb-0-95753",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "robotoil/s6e11-fraud-pool-stacking-v4": {
+      "source": "https://www.kaggle.com/code/robotoil/s6e11-fraud-pool-stacking-v4",
+      "code_references": {
+        "digits_and_bins": [
+          {
+            "cell": 17,
+            "line": 27
+          }
+        ],
+        "target_first_likelihood": [
+          {
+            "cell": 13,
+            "line": 13
+          }
+        ],
+        "probability_stacking": [
+          {
+            "cell": 8,
+            "line": 8
+          },
+          {
+            "cell": 8,
+            "line": 24
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 7
+          },
+          {
+            "cell": 8,
+            "line": 5
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 3,
+          "text": "**Public score: 0.95254** (nested CV: 0.95238, 165 members)"
+        },
+        {
+          "cell": 9,
+          "line": 22,
+          "text": "│       └── Nested CV: 0.95238"
+        },
+        {
+          "cell": 9,
+          "line": 25,
+          "text": "├── Honest stack (pool_all)     → public 0.95247"
+        },
+        {
+          "cell": 9,
+          "line": 26,
+          "text": "├── Blend (pool_all + pool_nolm) → public 0.95254  ★ BEST"
+        },
+        {
+          "cell": 14,
+          "line": 5,
+          "text": "- Every public score ≥0.95235 is a rank mean of OTHER people's submission files, not a better model"
+        },
+        {
+          "cell": 14,
+          "line": 6,
+          "text": "- Best honest public stacks score nested 0.95199–0.95206; ours at 0.95238 beats all of them"
+        },
+        {
+          "cell": 15,
+          "line": 11,
+          "text": "ax.barh(0, our_public, color='#3987e5', height=0.4, label='Our public (0.95254)')"
+        },
+        {
+          "cell": 15,
+          "line": 14,
+          "text": "ax.barh(1, our_cv, color='#199e70', height=0.4, label='Our nested CV (0.95238)')"
+        },
+        {
+          "cell": 15,
+          "line": 20,
+          "text": "ax.axvspan(0.95199, 0.95206, alpha=0.15, color='#d55181', label='Best honest public (0.95199-0.95206)')"
+        },
+        {
+          "cell": 17,
+          "line": 25,
+          "text": "print(f'\\nBest: C=0.03 → nested CV 0.952332')"
+        },
+        {
+          "cell": 19,
+          "line": 2,
+          "text": "print(f'Best public score: 0.95254 (pool_two blend)')"
+        },
+        {
+          "cell": 19,
+          "line": 3,
+          "text": "print(f'Nested CV: 0.95238 (pool_all, 165 members, C=0.03)')"
+        }
+      ]
+    },
+    "saamhm/eda-blend-lb-0-95239-credit-card-fraud": {
+      "source": "https://www.kaggle.com/code/saamhm/eda-blend-lb-0-95239-credit-card-fraud",
+      "code_references": {
+        "frequency_and_support": [
+          {
+            "cell": 8,
+            "line": 7
+          },
+          {
+            "cell": 14,
+            "line": 4
+          },
+          {
+            "cell": 21,
+            "line": 19
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 7
+          },
+          {
+            "cell": 22,
+            "line": 18
+          },
+          {
+            "cell": 31,
+            "line": 23
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "samanyu1808/s6e11-fraud-pair-risk-stack": {
+      "source": "https://www.kaggle.com/code/samanyu1808/s6e11-fraud-pair-risk-stack",
+      "code_references": {
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 4
+          },
+          {
+            "cell": 6,
+            "line": 52
+          },
+          {
+            "cell": 6,
+            "line": 59
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "sameershaikh27/s6e11-fraud-wide-pooled-stack-every-bank-found": {
+      "source": "https://www.kaggle.com/code/sameershaikh27/s6e11-fraud-wide-pooled-stack-every-bank-found",
+      "code_references": {
+        "probability_stacking": [
+          {
+            "cell": 11,
+            "line": 28
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 5,
+            "line": 6
+          },
+          {
+            "cell": 5,
+            "line": 21
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 13,
+          "line": 14,
+          "text": "\"v12\": 0.95256, \"v15\": 0.95260, \"v21\": 0.95262, \"this run\": roc_auc_score(y, nested[WINNER])})"
+        },
+        {
+          "cell": 14,
+          "line": 14,
+          "text": "| that blend with 20% of the LM at test level, then 0.6/0.4 with goodpjw2008 Part 12 | no CV | 0.95300 |"
+        },
+        {
+          "cell": 14,
+          "line": 15,
+          "text": "| version 12, + goodpjw2008's GPT-2 target-first seed 2026 (OOF 0.95014, coefficient 0.217), 220 members | 0.95256 | not submitted |"
+        },
+        {
+          "cell": 14,
+          "line": 16,
+          "text": "| version 13, + goodpjw2008's compact LM seed 7, all five folds (OOF 0.94945), 221 members, four language models | 0.95255 | not submitted |"
+        },
+        {
+          "cell": 14,
+          "line": 17,
+          "text": "| version 15, same sources; the PyTabKit RealMLP (OOF 0.95020) happened to load | 0.95260 | not submitted |"
+        },
+        {
+          "cell": 14,
+          "line": 18,
+          "text": "| version 16, same sources; the PyTorch RealMLP (OOF 0.95002) happened to load | 0.95255 | not submitted |"
+        },
+        {
+          "cell": 14,
+          "line": 21,
+          "text": "| version 21, same code; yekenot's newest RealMLP run loaded (OOF 0.95031, coefficient 0.272) | **0.95262** | not submitted |"
+        },
+        {
+          "cell": 14,
+          "line": 24,
+          "text": "| 0.9 x the public 0.95330 file + 0.1 x megayak's LM test predictions (board-tuned, no CV) | no CV | 0.95332 |"
+        },
+        {
+          "cell": 14,
+          "line": 25,
+          "text": "| the public 0.95340 file + 6% megayak LM + 8% goodpjw2008 seed-7 LM, mixed in logit space (board-tuned, no CV) | no CV | 0.95346 |"
+        },
+        {
+          "cell": 14,
+          "line": 26,
+          "text": "| 0.6 × version 4 cavg + 0.4 × a 114-member fusion file, rank average | no CV | 0.95292 |"
+        },
+        {
+          "cell": 14,
+          "line": 44,
+          "text": "Version 9 mounted one more same-split bank (mathsonchain, 17 single models, fold ids identical): nested 0.95252, three hundred-thousandths below version 7. Seventeen more trees and GLMs of the families already present add nothing; the pool is saturated for this kind of member."
+        }
+      ]
+    },
+    "sanikamal/s6e11-data-analysis-and-visualization": {
+      "source": "https://www.kaggle.com/code/sanikamal/s6e11-data-analysis-and-visualization",
+      "code_references": {
+        "frequency_and_support": [
+          {
+            "cell": 17,
+            "line": 1
+          },
+          {
+            "cell": 17,
+            "line": 2
+          },
+          {
+            "cell": 33,
+            "line": 3
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "sirrajnish/s6e11-realmlp-structural-zero-fraud-audit": {
+      "source": "https://www.kaggle.com/code/sirrajnish/s6e11-realmlp-structural-zero-fraud-audit",
+      "code_references": {
+        "digits_and_bins": [
+          {
+            "cell": 1,
+            "line": 11
+          },
+          {
+            "cell": 1,
+            "line": 98
+          }
+        ],
+        "frequency_and_support": [
+          {
+            "cell": 1,
+            "line": 102
+          }
+        ],
+        "tail_rules": [
+          {
+            "cell": 1,
+            "line": 3
+          },
+          {
+            "cell": 1,
+            "line": 10
+          },
+          {
+            "cell": 1,
+            "line": 13
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 1,
+            "line": 24
+          },
+          {
+            "cell": 1,
+            "line": 123
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "snleee/notebookbf05ef51dd": {
+      "source": "https://www.kaggle.com/code/snleee/notebookbf05ef51dd",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "sofiagilka/s6e11-methods-for-handling-imbalanced-classes": {
+      "source": "https://www.kaggle.com/code/sofiagilka/s6e11-methods-for-handling-imbalanced-classes",
+      "code_references": {
+        "frequency_and_support": [
+          {
+            "cell": 5,
+            "line": 7
+          },
+          {
+            "cell": 54,
+            "line": 25
+          }
+        ],
+        "one_hot_and_embeddings": [
+          {
+            "cell": 2,
+            "line": 10
+          },
+          {
+            "cell": 8,
+            "line": 2
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 13
+          },
+          {
+            "cell": 3,
+            "line": 4
+          },
+          {
+            "cell": 48,
+            "line": 3
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "sylvie23/s6e11-v18-glm-feature-shallowtree-own-triple-blend": {
+      "source": "https://www.kaggle.com/code/sylvie23/s6e11-v18-glm-feature-shallowtree-own-triple-blend",
+      "code_references": {
+        "frequency_and_support": [
+          {
+            "cell": 10,
+            "line": 45
+          }
+        ],
+        "one_hot_and_embeddings": [
+          {
+            "cell": 3,
+            "line": 12
+          },
+          {
+            "cell": 11,
+            "line": 22
+          }
+        ],
+        "glm_offset": [
+          {
+            "cell": 11,
+            "line": 46
+          },
+          {
+            "cell": 11,
+            "line": 47
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 3,
+            "line": 8
+          },
+          {
+            "cell": 5,
+            "line": 36
+          },
+          {
+            "cell": 10,
+            "line": 23
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "tarunsingh931/s6e11-ag-continuation-alpha-curve-lb-0-95762": {
+      "source": "https://www.kaggle.com/code/tarunsingh931/s6e11-ag-continuation-alpha-curve-lb-0-95762",
+      "code_references": {},
+      "score_mentions_for_review": []
+    },
+    "thutoles/credit-card-fraud-motswana-intelligence": {
+      "source": "https://www.kaggle.com/code/thutoles/credit-card-fraud-motswana-intelligence",
+      "code_references": {
+        "frequency_and_support": [
+          {
+            "cell": 1,
+            "line": 24
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 1,
+            "line": 5
+          },
+          {
+            "cell": 1,
+            "line": 32
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "vijaikm/s6e11-grandmaster-tabular-dos-donts-guide": {
+      "source": "https://www.kaggle.com/code/vijaikm/s6e11-grandmaster-tabular-dos-donts-guide",
+      "code_references": {
+        "exact_and_target_encoding": [
+          {
+            "cell": 8,
+            "line": 1
+          },
+          {
+            "cell": 8,
+            "line": 30
+          }
+        ],
+        "glm_offset": [
+          {
+            "cell": 14,
+            "line": 13
+          },
+          {
+            "cell": 14,
+            "line": 14
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 6,
+            "line": 8
+          },
+          {
+            "cell": 8,
+            "line": 12
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "wenimohamed/s6e11-39-149-zero-fraud-rows-z1-z4-risk-eda": {
+      "source": "https://www.kaggle.com/code/wenimohamed/s6e11-39-149-zero-fraud-rows-z1-z4-risk-eda",
+      "code_references": {
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 9
+          },
+          {
+            "cell": 8,
+            "line": 9
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "wenimohamed/s6e11-realmlp-tabm-bpe-diversity-ensemble": {
+      "source": "https://www.kaggle.com/code/wenimohamed/s6e11-realmlp-tabm-bpe-diversity-ensemble",
+      "code_references": {
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 11
+          },
+          {
+            "cell": 5,
+            "line": 1
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "yashteotia/s6e11-beginner-expert-lb-0-95306": {
+      "source": "https://www.kaggle.com/code/yashteotia/s6e11-beginner-expert-lb-0-95306",
+      "code_references": {
+        "exact_and_target_encoding": [
+          {
+            "cell": 37,
+            "line": 1
+          },
+          {
+            "cell": 37,
+            "line": 24
+          },
+          {
+            "cell": 51,
+            "line": 37
+          }
+        ],
+        "digits_and_bins": [
+          {
+            "cell": 43,
+            "line": 4
+          },
+          {
+            "cell": 43,
+            "line": 10
+          },
+          {
+            "cell": 43,
+            "line": 13
+          }
+        ],
+        "frequency_and_support": [
+          {
+            "cell": 31,
+            "line": 2
+          }
+        ],
+        "one_hot_and_embeddings": [
+          {
+            "cell": 3,
+            "line": 19
+          },
+          {
+            "cell": 20,
+            "line": 7
+          },
+          {
+            "cell": 51,
+            "line": 40
+          }
+        ],
+        "interactions": [
+          {
+            "cell": 51,
+            "line": 18
+          },
+          {
+            "cell": 51,
+            "line": 19
+          },
+          {
+            "cell": 51,
+            "line": 22
+          }
+        ],
+        "glm_offset": [
+          {
+            "cell": 51,
+            "line": 49
+          },
+          {
+            "cell": 51,
+            "line": 50
+          }
+        ],
+        "probability_stacking": [
+          {
+            "cell": 66,
+            "line": 128
+          },
+          {
+            "cell": 66,
+            "line": 142
+          },
+          {
+            "cell": 66,
+            "line": 153
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 3,
+            "line": 17
+          },
+          {
+            "cell": 18,
+            "line": 1
+          },
+          {
+            "cell": 27,
+            "line": 5
+          }
+        ]
+      },
+      "score_mentions_for_review": [
+        {
+          "cell": 1,
+          "line": 11,
+          "text": "> models from 18 authors: nested CV 0.95262, public LB 0.95306 (version 4: 0.95214 and 0.95200).** It also measures two things nested CV cannot"
+        },
+        {
+          "cell": 1,
+          "line": 16,
+          "text": "> **Earlier versions.** Version 4 added the optional pooled stack (public LB 0.95200). Version 3 added boosting"
+        },
+        {
+          "cell": 1,
+          "line": 39,
+          "text": "| 8 | 🏆 | Optional: **pooled stack** of version 4's six public sources + ours, re-scored on the shared folds (Part D) | 0.95208 | +0.00098 |"
+        },
+        {
+          "cell": 1,
+          "line": 40,
+          "text": "| 9 | 🏆 | 🆕 **Wide stack**: every public source, 278 models | 0.95260 | +0.00052 |"
+        },
+        {
+          "cell": 1,
+          "line": 43,
+          "text": "**Public leaderboard: 0.95306 for step 10** (`submission.csv` when Part D's inputs are attached, chosen by nested CV"
+        },
+        {
+          "cell": 1,
+          "line": 45,
+          "text": "self-trained step-7 blend, the same as its CV, and 0.95200 for version 4's pooled stack. Section 11 shows how far a"
+        },
+        {
+          "cell": 75,
+          "line": 13,
+          "text": "two independently built stacks. It costs nothing in CV (0.95262 against 0.95260), and if their test-side errors are"
+        },
+        {
+          "cell": 75,
+          "line": 14,
+          "text": "independent, it halves their variance. This is step 10, `submission_wide_x2.csv`: public LB 0.95306, the best public"
+        },
+        {
+          "cell": 76,
+          "line": 3,
+          "text": "SPIKES = [(0.95330, 27, \"Moran Z's frozen Strike 9 file\"), (0.95300, 20, \"public blends of goodpjw2008's Part 12 files\"),"
+        },
+        {
+          "cell": 76,
+          "line": 5,
+          "text": "(0.95239, 14, \"goodpjw2008, Part 10\"), (0.95301, 8, \"a public rank-logit blend\"), (0.95298, 8, \"goodpjw2008, Part 12\"),"
+        },
+        {
+          "cell": 77,
+          "line": 3,
+          "text": "changes how to read the board: **27 teams have exactly 0.95330, the score of one public file**, Moran Z's Strike 9."
+        },
+        {
+          "cell": 79,
+          "line": 6,
+          "text": "+0.00027 is the size of the gap between 0.95300 and 0.95330 on the real board. That does not show that any public"
+        },
+        {
+          "cell": 79,
+          "line": 15,
+          "text": "blend of `submission_wide_x2.csv` with Strike 9, for its GPT-2 medium. It scored 0.95326 on the public board:"
+        },
+        {
+          "cell": 79,
+          "line": 16,
+          "text": "above the CV file alone (0.95306), and below Strike 9 alone (0.95330), whose public score includes its probes."
+        },
+        {
+          "cell": 79,
+          "line": 18,
+          "text": "With Part D's inputs attached, `submission.csv` is the step-10 file (public LB 0.95306), and Part C's self-trained"
+        }
+      ]
+    },
+    "yekenot/ps-s6-e11-realmlp-pytabkit": {
+      "source": "https://www.kaggle.com/code/yekenot/ps-s6-e11-realmlp-pytabkit",
+      "code_references": {
+        "exact_and_target_encoding": [
+          {
+            "cell": 3,
+            "line": 8
+          },
+          {
+            "cell": 11,
+            "line": 15
+          }
+        ],
+        "digits_and_bins": [
+          {
+            "cell": 3,
+            "line": 8
+          },
+          {
+            "cell": 7,
+            "line": 20
+          },
+          {
+            "cell": 7,
+            "line": 21
+          }
+        ],
+        "one_hot_and_embeddings": [
+          {
+            "cell": 9,
+            "line": 25
+          }
+        ],
+        "interactions": [
+          {
+            "cell": 7,
+            "line": 17
+          },
+          {
+            "cell": 7,
+            "line": 71
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 3,
+            "line": 7
+          },
+          {
+            "cell": 11,
+            "line": 2
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    },
+    "yekenot/ps-s6-e11-realmlp-pytorch": {
+      "source": "https://www.kaggle.com/code/yekenot/ps-s6-e11-realmlp-pytorch",
+      "code_references": {
+        "exact_and_target_encoding": [
+          {
+            "cell": 2,
+            "line": 9
+          },
+          {
+            "cell": 12,
+            "line": 15
+          }
+        ],
+        "digits_and_bins": [
+          {
+            "cell": 2,
+            "line": 9
+          },
+          {
+            "cell": 6,
+            "line": 44
+          },
+          {
+            "cell": 6,
+            "line": 45
+          }
+        ],
+        "one_hot_and_embeddings": [
+          {
+            "cell": 8,
+            "line": 53
+          }
+        ],
+        "interactions": [
+          {
+            "cell": 6,
+            "line": 17
+          },
+          {
+            "cell": 6,
+            "line": 87
+          }
+        ],
+        "fold_checks": [
+          {
+            "cell": 2,
+            "line": 6
+          },
+          {
+            "cell": 12,
+            "line": 2
+          }
+        ]
+      },
+      "score_mentions_for_review": []
+    }
+  }
+}

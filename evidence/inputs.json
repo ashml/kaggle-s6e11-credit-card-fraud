@@ -1,0 +1,425 @@
+{
+  "competition": "playground-series-s6e11",
+  "files": {
+    "artifacts/campaign/cpu_final_meta/oof.parquet": {
+      "sha256": "2ed1f4bad34735c745937869f06ec3d1161eeeeeb8fc6fdb80e8a7f518d0df7f",
+      "bytes": 15126167,
+      "source": "https://www.kaggle.com/code/ashml/s6e11-final-pairwise-disagreement",
+      "role": "replay"
+    },
+    "artifacts/campaign/cpu_final_meta/test_scores.parquet": {
+      "sha256": "4acc7c2f1dd0aa4bfd6d87bbd286cffe4255fc7a348fe4f5605471e6594ae509",
+      "bytes": 6818455,
+      "source": "https://www.kaggle.com/code/ashml/s6e11-final-pairwise-disagreement",
+      "role": "replay"
+    },
+    "artifacts/campaign/cpu_joint_structured/normalized/oof.parquet": {
+      "sha256": "d0c7dfe40a57d9fe0460e05c12d72e5106b711aa178a57f46d0a16b893cfb965",
+      "bytes": 24454588,
+      "source": "https://www.kaggle.com/code/ashml/s6e11-shared-token-context-splines",
+      "role": "replay"
+    },
+    "artifacts/campaign/cpu_joint_structured/normalized/test_scores.parquet": {
+      "sha256": "2aecfc35c1b2816ff3152e6aa284b3bbda119fb77c1ea2a57269302059b402e7",
+      "bytes": 12175924,
+      "source": "https://www.kaggle.com/code/ashml/s6e11-shared-token-context-splines",
+      "role": "replay"
+    },
+    "artifacts/campaign/cpu_joint_structured/oof.parquet": {
+      "sha256": "cd78f7d38067989f76b09c447729ddc73265f930e09545c3badacd2fad545f27",
+      "bytes": 50371626,
+      "source": "https://www.kaggle.com/code/ashml/s6e11-shared-token-context-splines",
+      "role": "training"
+    },
+    "artifacts/campaign/cpu_joint_structured/test_scores.parquet": {
+      "sha256": "3edd488b888b5ccf9e42297c91da3d82933d7caa1fb4182ec70fea4d49cfcebc",
+      "bytes": 22853799,
+      "source": "https://www.kaggle.com/code/ashml/s6e11-shared-token-context-splines",
+      "role": "training"
+    },
+    "artifacts/campaign/cpu_transfer_attention/normalized/oof.parquet": {
+      "sha256": "0a24d381a3d9a6dfe2986e6364a76eabf46387648ef01a3222afd564d3f5057b",
+      "bytes": 22390729,
+      "source": "https://www.kaggle.com/code/ashml/s6e11-fold-safe-attention-residual",
+      "role": "replay"
+    },
+    "artifacts/campaign/cpu_transfer_attention/normalized/test_scores.parquet": {
+      "sha256": "251a36ac855b33fd0344998c934897c3ca1d2b5554aa9f538491cbcd3a0bc179",
+      "bytes": 8697612,
+      "source": "https://www.kaggle.com/code/ashml/s6e11-fold-safe-attention-residual",
+      "role": "replay"
+    },
+    "artifacts/campaign/cpu_transfer_pairwise/oof.parquet": {
+      "sha256": "0eec4706b5c04888fb0b57d0917bd568f8d18cd7faa5c634441e4e572771b099",
+      "bytes": 19347668,
+      "source": "https://www.kaggle.com/code/ashml/s6e11-pairwise-residual-mlp",
+      "role": "replay"
+    },
+    "artifacts/campaign/cpu_transfer_pairwise/test_scores.parquet": {
+      "sha256": "d90d6cc233b6ce62b97ef152e30069eb8c643cc1dd271b05aa636523cb05415d",
+      "bytes": 9437013,
+      "source": "https://www.kaggle.com/code/ashml/s6e11-pairwise-residual-mlp",
+      "role": "replay"
+    },
+    "artifacts/campaign/cpu_transfer_teacher/oof.parquet": {
+      "sha256": "5cbf2ca5d239ecab5a50326e93cbe996e3629b8427e7ddde589a8165dff5f76f",
+      "bytes": 26874964,
+      "source": "https://www.kaggle.com/code/ashml/s6e11-origin-teacher-ablation",
+      "role": "replay"
+    },
+    "artifacts/campaign/cpu_transfer_teacher/test_scores.parquet": {
+      "sha256": "3a12b655c21822bec4f6a48f5737967f29cca7593786e281789cce95c0057208",
+      "bytes": 12163493,
+      "source": "https://www.kaggle.com/code/ashml/s6e11-origin-teacher-ablation",
+      "role": "replay"
+    },
+    "artifacts/campaign/cpu_transfer_windows/oof.parquet": {
+      "sha256": "8f688f5b72368e8a39790fc6e1ba5f370e8a0db74f4ce29c4cef118633438e0a",
+      "bytes": 38623088,
+      "source": "https://www.kaggle.com/code/ashml/s6e11-asymmetric-windows-linear-trees",
+      "role": "replay"
+    },
+    "artifacts/campaign/cpu_transfer_windows/test_scores.parquet": {
+      "sha256": "35bad830fe80bf4c7bc95aac7ec67906d7c4d84086148a0701cebdf354a311d7",
+      "bytes": 17508449,
+      "source": "https://www.kaggle.com/code/ashml/s6e11-asymmetric-windows-linear-trees",
+      "role": "replay"
+    },
+    "artifacts/own_neural/oof.parquet": {
+      "sha256": "43e25d24f631cd6523d4dbbde40a37279abce9016ddb1bb475f6c4306db887ff",
+      "bytes": 6744066,
+      "source": "https://www.kaggle.com/code/ashml/s6e11-digit-residual-mlp-oof",
+      "role": "replay"
+    },
+    "artifacts/own_neural/test_scores.parquet": {
+      "sha256": "007e08e3d45bc28dbef07f0c4955d1f29ed699fbef11333c8b38d30b0bdbbfe6",
+      "bytes": 3234905,
+      "source": "https://www.kaggle.com/code/ashml/s6e11-digit-residual-mlp-oof",
+      "role": "replay"
+    },
+    "artifacts/own_trees/oof.parquet": {
+      "sha256": "9f2fd7e105a44f7c01f61681f9449c65bfc2c76a8b8b6d52210d00302d11025b",
+      "bytes": 26874880,
+      "source": "https://www.kaggle.com/code/ashml/s6e11-digit-glm-offset-oof",
+      "role": "replay"
+    },
+    "artifacts/own_trees/test_scores.parquet": {
+      "sha256": "068cb1d21529f3466c2a537183a69b607cb9106a2658e7cdf2f926de2290c80a",
+      "bytes": 12163407,
+      "source": "https://www.kaggle.com/code/ashml/s6e11-digit-glm-offset-oof",
+      "role": "replay"
+    },
+    "research/final_20261130/sources/j08_dhan/oof/18_wide_mix_oof.npy": {
+      "sha256": "4fb2390a5fc4906665fb09e8f6a7eedab57608556c534eaef95dd5659c42a228",
+      "bytes": 5599808,
+      "source": "https://www.kaggle.com/code/dhananjayk2609/s6e11-fraud-part-3-final-blend-lb-0-953",
+      "role": "training"
+    },
+    "research/final_20261130/sources/j08_dhan/oof/18_wide_mix_test.npy": {
+      "sha256": "ad0845ac60d58156653bafa8e221236e7b1a6c87efc67e004f835e89626ef576",
+      "bytes": 2400000,
+      "source": "https://www.kaggle.com/code/dhananjayk2609/s6e11-fraud-part-3-final-blend-lb-0-953",
+      "role": "training"
+    },
+    "research/final_20261130/sources/j08_sameer/oof.csv": {
+      "sha256": "4d78b50609ff330784fe0d45d744ddc0fd9bb6d1ec10157017d0ddb867de2415",
+      "bytes": 19559006,
+      "source": "https://www.kaggle.com/code/sameershaikh27/s6e11-fraud-wide-pooled-stack-every-bank-found",
+      "role": "training"
+    },
+    "research/final_20261130/sources/j08_sameer/submission.csv": {
+      "sha256": "96429dd96a780d3117d6474bfa04f3435b10ad55f0f0c9ee0b8409e4ae413d59",
+      "bytes": 7880392,
+      "source": "https://www.kaggle.com/code/sameershaikh27/s6e11-fraud-wide-pooled-stack-every-bank-found",
+      "role": "training"
+    },
+    "research/final_20261130/sources/kalidenblend/predictions/pairwise_source.npz": {
+      "sha256": "685d5afbffb7254297f8a8d8dea072f412e4d55e75d744d397373888f08fcf41",
+      "bytes": 5040455,
+      "source": "https://www.kaggle.com/code/kalidenaiarys/s6e11-fraud-public-reference-and-holdout-blend",
+      "role": "replay"
+    },
+    "research/final_20261130/sources/kalidenblend/predictions/rishabh98_replay.npz": {
+      "sha256": "5f1c183aeaaf8be72ff111a2e5d86d3e4563f399619018b4e747c84704dece7a",
+      "bytes": 26281641,
+      "source": "https://www.kaggle.com/code/kalidenaiarys/s6e11-fraud-public-reference-and-holdout-blend",
+      "role": "replay"
+    },
+    "research/oof/bizz/oof.csv": {
+      "sha256": "032e3c2903dd79c7d2731a4ea9198b2e399b3f4ff2b5f0fd8e4b1e58815954f7",
+      "bytes": 62150986,
+      "source": "https://www.kaggle.com/datasets/bizziberri/s6e11-digit-te-shallow-trees-oof",
+      "role": "replay"
+    },
+    "research/oof/bizz/test.csv": {
+      "sha256": "d0ec6d321dbbf7f11c4e4a754bc3d0a0f6a82f36451415a95f05895063cc8551",
+      "bytes": 25507262,
+      "source": "https://www.kaggle.com/datasets/bizziberri/s6e11-digit-te-shallow-trees-oof",
+      "role": "replay"
+    },
+    "research/oof/goodpjw/wide_lm_stack_nested.npy": {
+      "sha256": "69375871698f1adf2b4c666fc7f5180edf00ac6836668353b8e7e4ca43eb2722",
+      "bytes": 5599808,
+      "source": "https://www.kaggle.com/datasets/goodpjw2008/s6e11-fraud-series-artifacts",
+      "role": "replay"
+    },
+    "research/oof/goodpjw/wide_lm_stack_test.npy": {
+      "sha256": "b37471e6c34a50715284e807d68e15e5f3ad033e72400904f27876b24041f8cc",
+      "bytes": 2400000,
+      "source": "https://www.kaggle.com/datasets/goodpjw2008/s6e11-fraud-series-artifacts",
+      "role": "replay"
+    },
+    "research/oof/ladder_cv/submission_cv.csv": {
+      "sha256": "0db9a63bf70e120302a818bf96af68c048ff50750b2545c0d2f402a1d57ca71b",
+      "bytes": 7880432,
+      "source": "https://www.kaggle.com/code/goodpjw2008/s6e11-lm-ladder-ladder-meets-stack-lb-0-95432",
+      "role": "replay"
+    },
+    "research/oof/lm/lm_oof.npy": {
+      "sha256": "181ceac8f3a48fcf9a1702e1222ee13178f0688a28c1aff22c8f881532ea981a",
+      "bytes": 2799968,
+      "source": "https://www.kaggle.com/datasets/megayak/s6e11-target-first-lm",
+      "role": "replay"
+    },
+    "research/oof/lm/lm_test.npy": {
+      "sha256": "3168779be644a530c6bdc4c141cae168bfc2feb01ac21090c917cc978a7687d3",
+      "bytes": 1200064,
+      "source": "https://www.kaggle.com/datasets/megayak/s6e11-target-first-lm",
+      "role": "replay"
+    },
+    "research/oof/masaya/fold_ids.npy": {
+      "sha256": "1d459900f6c3a001ff971c09d9c607b383bdc732105c54701587189e52eeab45",
+      "bytes": 700088,
+      "source": "https://www.kaggle.com/datasets/masayakawamata/s6e11-gpt2-target-first-oof",
+      "role": "replay"
+    },
+    "research/oof/masaya/manifest.json": {
+      "sha256": "0083d23b46f71311ceeed66874b093ec927d25d98b37f6d2e78b1de17f0f22d0",
+      "bytes": 4894,
+      "source": "https://www.kaggle.com/datasets/masayakawamata/s6e11-gpt2-target-first-oof",
+      "role": "replay"
+    },
+    "research/oof/masaya/oof.npy": {
+      "sha256": "3468aaaeb7851739ec0de1e06b780da6d2777fcaeef638a6852c56e68e67a206",
+      "bytes": 5599808,
+      "source": "https://www.kaggle.com/datasets/masayakawamata/s6e11-gpt2-target-first-oof",
+      "role": "replay"
+    },
+    "research/oof/masaya/test.npy": {
+      "sha256": "6c27aff7be744f7a0cc17809e0cd04fcdea0664234af88e3040a25235fb67906",
+      "bytes": 2400000,
+      "source": "https://www.kaggle.com/datasets/masayakawamata/s6e11-gpt2-target-first-oof",
+      "role": "replay"
+    },
+    "research/oof/mlp/mlp_oof.npy": {
+      "sha256": "b5b820f0c1b3868bfe7342a7c332841391b53ab3ba67f29ed50b0c19d6e633ed",
+      "bytes": 2799968,
+      "source": "https://www.kaggle.com/datasets/megayak/s6e11-realmlp-member",
+      "role": "replay"
+    },
+    "research/oof/mlp/mlp_test.npy": {
+      "sha256": "b7f06bd827fe067163c946c33ee768bbfb1db7a864fa79905446e662ef3a8183",
+      "bytes": 1200064,
+      "source": "https://www.kaggle.com/datasets/megayak/s6e11-realmlp-member",
+      "role": "replay"
+    },
+    "research/oof/next/oof.csv": {
+      "sha256": "df418195476c7048aed6ea28d9b5f33356ba5a9b4e89576652efe092a7d2b77a",
+      "bytes": 39746446,
+      "source": "https://www.kaggle.com/datasets/next2060/s6e11-next2060-oof",
+      "role": "replay"
+    },
+    "research/oof/next/test.csv": {
+      "sha256": "645ff83bd9ee6c09f57290fdd0476d97ec1bb525be9db390e36a4decf0953f56",
+      "bytes": 24947219,
+      "source": "https://www.kaggle.com/datasets/next2060/s6e11-next2060-oof",
+      "role": "replay"
+    },
+    "research/oof/oof_refresh/sameer/oof.csv": {
+      "sha256": "08f72a1ba8f49a8d0451f50954bd8d20eecc21141ebccb2c4191f22cba4be087",
+      "bytes": 19559018,
+      "source": "https://www.kaggle.com/code/sameershaikh27/s6e11-fraud-wide-pooled-stack-every-bank-found",
+      "role": "replay"
+    },
+    "research/oof/oof_refresh/sameer/submission.csv": {
+      "sha256": "e3468aadd402f5f2256f2ff7e427bbde65e0d29994020e740c1ac1265d1b1196",
+      "bytes": 7880392,
+      "source": "https://www.kaggle.com/code/sameershaikh27/s6e11-fraud-wide-pooled-stack-every-bank-found",
+      "role": "replay"
+    },
+    "research/oof/pool/stack_oof.npy": {
+      "sha256": "c5ea5cf3e7c8a5dbc31ee401ce81b7e5ba304f79eda5a9d1313ae5677826c8b8",
+      "bytes": 2799968,
+      "source": "https://www.kaggle.com/code/dariushafshar/s6e11-145-oof-pairs-one-stack-lb-0-95246",
+      "role": "replay"
+    },
+    "research/oof/pool/stack_test.npy": {
+      "sha256": "74f4b7b12aab14ac38074e1d3c951aa838c9f7d31653c554da9c55f4a53bb0be",
+      "bytes": 1200064,
+      "source": "https://www.kaggle.com/code/dariushafshar/s6e11-145-oof-pairs-one-stack-lb-0-95246",
+      "role": "replay"
+    },
+    "research/oof/tpu/k9_summary.json": {
+      "sha256": "ffdebab86a3da13ce5587b3800c4ed5d0893806fb5b9d6966542550535575fef",
+      "bytes": 10197,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+      "role": "replay"
+    },
+    "research/oof/tpu/parts/gpt2tf_f0_oof_scores.npy": {
+      "sha256": "5fa60fd0bdf4e5c916e6ca6e7dff7020dab5effd155b52f6ee323919ec209552",
+      "bytes": 35838080,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+      "role": "replay"
+    },
+    "research/oof/tpu/parts/gpt2tf_f0_test_scores.npy": {
+      "sha256": "9f07233180743aba2140397aa9ad5af51904eb4ac188037745011c497cdbee94",
+      "bytes": 38398080,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+      "role": "replay"
+    },
+    "research/oof/tpu/parts/gpt2tf_f0_val_idx.npy": {
+      "sha256": "d6545f6812b918377f70137c870afa7014bab5401cc113b02fc0fa625a72ec80",
+      "bytes": 1120064,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+      "role": "replay"
+    },
+    "research/oof/tpu/parts/gpt2tf_f1_oof_scores.npy": {
+      "sha256": "64047803b794456690e5b46391d36f05e6585450ab1ab7f6b3dfa6ea2785fa12",
+      "bytes": 35838080,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+      "role": "replay"
+    },
+    "research/oof/tpu/parts/gpt2tf_f1_test_scores.npy": {
+      "sha256": "406cb691bf1ec3bd4cfcbee4f896ebe1b974ce536f203a4625af3f3388054490",
+      "bytes": 38398080,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+      "role": "replay"
+    },
+    "research/oof/tpu/parts/gpt2tf_f1_val_idx.npy": {
+      "sha256": "71ff885bb9b9f38fa042756796fe14d79ac62afce02f10c46c5b5f82c30ad2af",
+      "bytes": 1120064,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+      "role": "replay"
+    },
+    "research/oof/tpu/parts/gpt2tf_f2_oof_scores.npy": {
+      "sha256": "9a9a90c45899f891950a77eef6560522b405d4fbc7fd64c78b3c9e01dc119558",
+      "bytes": 35838080,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+      "role": "replay"
+    },
+    "research/oof/tpu/parts/gpt2tf_f2_test_scores.npy": {
+      "sha256": "5381c8950a84b3a371a54b9748ea7e8c6e703a8c696161719bdfe9e99e7aa09a",
+      "bytes": 38398080,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+      "role": "replay"
+    },
+    "research/oof/tpu/parts/gpt2tf_f2_val_idx.npy": {
+      "sha256": "737bab2e88eaaca188ba490bfd9f8bc9f2d7442dbe0dc23147304b5370286e20",
+      "bytes": 1120064,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+      "role": "replay"
+    },
+    "research/oof/tpu/parts/gpt2tf_f3_oof_scores.npy": {
+      "sha256": "87497d92296c409f6304bfc73e54a4e7fc0b134db45186168807ceafd661836d",
+      "bytes": 35838080,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+      "role": "replay"
+    },
+    "research/oof/tpu/parts/gpt2tf_f3_test_scores.npy": {
+      "sha256": "f647629194f47c079be2b1d2bc130e7cf124f04a3827a119bf48ecd545367677",
+      "bytes": 38398080,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+      "role": "replay"
+    },
+    "research/oof/tpu/parts/gpt2tf_f3_val_idx.npy": {
+      "sha256": "996788435a27663fb3d5068acb09c3fdcb1a52799a104af3afba9e99d05ea2b5",
+      "bytes": 1120064,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+      "role": "replay"
+    },
+    "research/oof/tpu/parts/gpt2tf_f4_oof_scores.npy": {
+      "sha256": "1e782485706e28993f363d009b6fef31c28b1c3dc6504866c48164538d2e1222",
+      "bytes": 35838080,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+      "role": "replay"
+    },
+    "research/oof/tpu/parts/gpt2tf_f4_test_scores.npy": {
+      "sha256": "049ef1e5ed08b5af7724854aaba805cae6489b10053f581b3acd98b30d231b5b",
+      "bytes": 38398080,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+      "role": "replay"
+    },
+    "research/oof/tpu/parts/gpt2tf_f4_val_idx.npy": {
+      "sha256": "16d4ddb2be4d89b7c5a5f53bcb4d709666c8417e9106d9779c80603b3cab3f5c",
+      "bytes": 1120064,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+      "role": "replay"
+    },
+    "research/oof/wall/oof_wall_stack.csv": {
+      "sha256": "39dcfb1bc84aa619c78580fd32dd00af76d98688f0c08b96de6c01d5a9e4fb4a",
+      "bytes": 33163150,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-the-0-9526-wall-who-still-adds-signal",
+      "role": "replay"
+    },
+    "research/oof/wall/test_wall_stack.csv": {
+      "sha256": "0a78c6e02510240b10707b1e3a55777674bd76621efb4115fa7a9419acb1e24c",
+      "bytes": 13660897,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-the-0-9526-wall-who-still-adds-signal",
+      "role": "replay"
+    },
+    "research/public_refresh_20261126/dhan/predictions/oof/18_wide_mix_oof.npy": {
+      "sha256": "dd38817958c9505bc34d22312f1a15c3ddf8bbe9cc9c744859b6b1cfb95203f4",
+      "bytes": 5599808,
+      "source": "https://www.kaggle.com/code/dhananjayk2609/s6e11-fraud-part-3-final-blend-lb-0-953",
+      "role": "replay"
+    },
+    "research/public_refresh_20261126/dhan/predictions/oof/18_wide_mix_test.npy": {
+      "sha256": "e5c86069ad503f1b1392b8d1bfe8a3fd5d93b2cfedce64cd62dd7e8e4396b1b8",
+      "bytes": 2400000,
+      "source": "https://www.kaggle.com/code/dhananjayk2609/s6e11-fraud-part-3-final-blend-lb-0-953",
+      "role": "replay"
+    },
+    "research/public_refresh_20261126/dhan/predictions/oof/18_wide_stack_oof.npy": {
+      "sha256": "733b7c49db03e669cec1dca5d0b18025501d55ed7efe55384ddc05f2e4cdb763",
+      "bytes": 5599808,
+      "source": "https://www.kaggle.com/code/dhananjayk2609/s6e11-fraud-part-3-final-blend-lb-0-953",
+      "role": "replay"
+    },
+    "research/public_refresh_20261126/dhan/predictions/oof/18_wide_stack_test.npy": {
+      "sha256": "4cbf9dff119d6fddd22e5e3a809f2d5f4227d7b4c34a31cff907c4cd2497599d",
+      "bytes": 2400000,
+      "source": "https://www.kaggle.com/code/dhananjayk2609/s6e11-fraud-part-3-final-blend-lb-0-953",
+      "role": "replay"
+    },
+    "research/public_refresh_20261126/xiffly/models/10_xgb_freq_block/predictions.npz": {
+      "sha256": "6a913699b7859257fec6ef077651ea1fc5657c071288771bf715f13d961126a3",
+      "bytes": 4280644,
+      "source": "https://www.kaggle.com/datasets/xiffly/s6e11-eleven-models-oof-0-951227",
+      "role": "replay"
+    },
+    "research/sources/tpu/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep.ipynb": {
+      "sha256": "076bbdc7cac4a64990bdaa6bf965f1b7032d00249298fbf8e147e43fdf7b4cf4",
+      "bytes": 38122,
+      "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+      "role": "training"
+    },
+    "sample_submission.csv": {
+      "sha256": "13fc6ed8b73de5329884ec490f2a0b750cf29a7cda772b78cfa0cf486f6f35fa",
+      "bytes": 8399564,
+      "source": "https://www.kaggle.com/competitions/playground-series-s6e11/data",
+      "role": "competition"
+    },
+    "test.csv": {
+      "sha256": "10f516959020357b565abaaa4fd25baae97fc2f536d0805695bb7cc15c1660f0",
+      "bytes": 41068069,
+      "source": "https://www.kaggle.com/competitions/playground-series-s6e11/data",
+      "role": "competition"
+    },
+    "train.csv": {
+      "sha256": "87eaa10b8d17a7e4f657b8da1c66242431338bdd8b6ad45861521ac0c0e9fbd5",
+      "bytes": 98533176,
+      "source": "https://www.kaggle.com/competitions/playground-series-s6e11/data",
+      "role": "competition"
+    }
+  }
+}

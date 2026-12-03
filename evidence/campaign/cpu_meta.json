@@ -1,0 +1,407 @@
+{
+  "experiment": "M01",
+  "families": [
+    "anchor",
+    "other_stacks",
+    "language_model",
+    "own_glm_offset"
+  ],
+  "fold_weights": {
+    "ridge_0p002": [
+      {
+        "fold": 0,
+        "coef": [
+          0.443891635789283,
+          0.4223528770828369,
+          0.30914192664253143,
+          0.2008734428421309
+        ],
+        "intercept": -6.77370753476781,
+        "iterations": 9
+      },
+      {
+        "fold": 1,
+        "coef": [
+          0.4571842307595656,
+          0.43286358526586405,
+          0.28953197649518575,
+          0.1925954078021561
+        ],
+        "intercept": -6.759006922223532,
+        "iterations": 9
+      },
+      {
+        "fold": 2,
+        "coef": [
+          0.44210362391629465,
+          0.4250004203633748,
+          0.2794373530486259,
+          0.2099711301349324
+        ],
+        "intercept": -6.709142084468242,
+        "iterations": 9
+      },
+      {
+        "fold": 3,
+        "coef": [
+          0.447836525739411,
+          0.428785615743442,
+          0.29565497799385987,
+          0.19295320446707667
+        ],
+        "intercept": -6.737213747388023,
+        "iterations": 9
+      },
+      {
+        "fold": 4,
+        "coef": [
+          0.4433513860541786,
+          0.4200014652886743,
+          0.2984126641588653,
+          0.2173082164226052
+        ],
+        "intercept": -6.784084591739004,
+        "iterations": 9
+      }
+    ],
+    "ridge_0p02": [
+      {
+        "fold": 0,
+        "coef": [
+          0.7256928247029519,
+          0.5023003076742801,
+          0.15149272336614972,
+          0.010086028576527082
+        ],
+        "intercept": -6.825154678582879,
+        "iterations": 9
+      },
+      {
+        "fold": 1,
+        "coef": [
+          0.7825003949283909,
+          0.5361049110344007,
+          0.08463861113707641,
+          -0.017590718863166672
+        ],
+        "intercept": -6.815383644581664,
+        "iterations": 9
+      },
+      {
+        "fold": 2,
+        "coef": [
+          0.725193083643183,
+          0.5274081753355578,
+          0.08437067985989748,
+          0.03287652746922799
+        ],
+        "intercept": -6.7626718361924025,
+        "iterations": 9
+      },
+      {
+        "fold": 3,
+        "coef": [
+          0.7525355820636679,
+          0.5241005086515557,
+          0.11109769367721713,
+          -0.008832555300243398
+        ],
+        "intercept": -6.791871595548979,
+        "iterations": 9
+      },
+      {
+        "fold": 4,
+        "coef": [
+          0.7341877917247978,
+          0.4864824261099334,
+          0.12724158560921128,
+          0.04467644765143176
+        ],
+        "intercept": -6.835973641704776,
+        "iterations": 9
+      }
+    ]
+  },
+  "metrics": {
+    "anchor": {
+      "auc": 0.9527017949471989,
+      "delta": 0.0,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.9518450520327597,
+          "delta": 0.0
+        },
+        {
+          "fold": 1,
+          "auc": 0.9526661378077612,
+          "delta": 0.0
+        },
+        {
+          "fold": 2,
+          "auc": 0.9575978193947625,
+          "delta": 0.0
+        },
+        {
+          "fold": 3,
+          "auc": 0.9528238319423329,
+          "delta": 0.0
+        },
+        {
+          "fold": 4,
+          "auc": 0.9485788654866593,
+          "delta": 0.0
+        }
+      ],
+      "segments": {
+        "no_cvv_retries": {
+          "rows": 642088,
+          "fraud": 5990,
+          "auc": 0.9343759834551802,
+          "delta": 0.0
+        },
+        "control_bottom_half": {
+          "rows": 349980,
+          "fraud": 129,
+          "auc": 0.7355664301739617,
+          "delta": 0.0
+        }
+      }
+    },
+    "ridge_0p002": {
+      "auc": 0.9524921904552163,
+      "delta": -0.00020960449198265685,
+      "paired_95": [
+        -0.00030063425736521934,
+        -0.00011857472660009438
+      ],
+      "wins": 0,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.9515418593677113,
+          "delta": -0.0003031926650484129
+        },
+        {
+          "fold": 1,
+          "auc": 0.9526280530810546,
+          "delta": -3.80847267066331e-05
+        },
+        {
+          "fold": 2,
+          "auc": 0.9574153190746917,
+          "delta": -0.00018250032007083306
+        },
+        {
+          "fold": 3,
+          "auc": 0.9527243508578426,
+          "delta": -9.948108449031601e-05
+        },
+        {
+          "fold": 4,
+          "auc": 0.9483129264614719,
+          "delta": -0.000265939025187345
+        }
+      ],
+      "segments": {
+        "no_cvv_retries": {
+          "rows": 642088,
+          "fraud": 5990,
+          "auc": 0.9340926221241275,
+          "delta": -0.0002833613310527783
+        },
+        "control_bottom_half": {
+          "rows": 349980,
+          "fraud": 129,
+          "auc": 0.729997414846307,
+          "delta": -0.005569015327654747
+        }
+      }
+    },
+    "ridge_0p02": {
+      "auc": 0.9526328330793302,
+      "delta": -6.89618678688274e-05,
+      "paired_95": [
+        -0.00011797278395347528,
+        -1.995095178417951e-05
+      ],
+      "wins": 1,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.951763208633044,
+          "delta": -8.184339971573085e-05
+        },
+        {
+          "fold": 1,
+          "auc": 0.9526677846140886,
+          "delta": 1.6468063274155398e-06
+        },
+        {
+          "fold": 2,
+          "auc": 0.957539718203224,
+          "delta": -5.8101191538484365e-05
+        },
+        {
+          "fold": 3,
+          "auc": 0.9527872308949119,
+          "delta": -3.6601047420981025e-05
+        },
+        {
+          "fold": 4,
+          "auc": 0.9485280490827332,
+          "delta": -5.081640392601283e-05
+        }
+      ],
+      "segments": {
+        "no_cvv_retries": {
+          "rows": 642088,
+          "fraud": 5990,
+          "auc": 0.9342887450837509,
+          "delta": -8.723837142932123e-05
+        },
+        "control_bottom_half": {
+          "rows": 349980,
+          "fraud": 129,
+          "auc": 0.7336049749994344,
+          "delta": -0.0019614551745272824
+        }
+      }
+    },
+    "anchored_ridge": {
+      "auc": 0.9526907409021651,
+      "delta": -1.1054045033833284e-05,
+      "paired_95": [
+        -2.3323031037798003e-05,
+        1.2149409701314343e-06
+      ],
+      "wins": 1,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.9518299136926549,
+          "delta": -1.5138340104803305e-05
+        },
+        {
+          "fold": 1,
+          "auc": 0.9526710067615629,
+          "delta": 4.868953801695497e-06
+        },
+        {
+          "fold": 2,
+          "auc": 0.9575870654387267,
+          "delta": -1.0753956035780554e-05
+        },
+        {
+          "fold": 3,
+          "auc": 0.9528195176204735,
+          "delta": -4.314321859433257e-06
+        },
+        {
+          "fold": 4,
+          "auc": 0.9485711177289663,
+          "delta": -7.747757692966317e-06
+        }
+      ],
+      "segments": {
+        "no_cvv_retries": {
+          "rows": 642088,
+          "fraud": 5990,
+          "auc": 0.9343634978474327,
+          "delta": -1.2485607747581007e-05
+        },
+        "control_bottom_half": {
+          "rows": 349980,
+          "fraud": 129,
+          "auc": 0.7351958626727892,
+          "delta": -0.0003705675011724807
+        }
+      }
+    }
+  },
+  "sources": {
+    "wide": {
+      "/kaggle/input/datasets/goodpjw2008/s6e11-fraud-series-artifacts/wide_lm_stack_nested.npy": "69375871698f1adf2b4c666fc7f5180edf00ac6836668353b8e7e4ca43eb2722",
+      "/kaggle/input/datasets/goodpjw2008/s6e11-fraud-series-artifacts/wide_lm_stack_test.npy": "b37471e6c34a50715284e807d68e15e5f3ad033e72400904f27876b24041f8cc"
+    },
+    "davut": {
+      "/kaggle/input/notebooks/davutkursun/s6e11-the-0-9526-wall-who-still-adds-signal/oof_wall_stack.csv": "39dcfb1bc84aa619c78580fd32dd00af76d98688f0c08b96de6c01d5a9e4fb4a",
+      "/kaggle/input/notebooks/davutkursun/s6e11-the-0-9526-wall-who-still-adds-signal/test_wall_stack.csv": "0a78c6e02510240b10707b1e3a55777674bd76621efb4115fa7a9419acb1e24c"
+    },
+    "sameer": {
+      "/kaggle/input/notebooks/sameershaikh27/s6e11-fraud-wide-pooled-stack-every-bank-found/oof.csv": "08f72a1ba8f49a8d0451f50954bd8d20eecc21141ebccb2c4191f22cba4be087",
+      "/kaggle/input/notebooks/sameershaikh27/s6e11-fraud-wide-pooled-stack-every-bank-found/submission.csv": "e3468aadd402f5f2256f2ff7e427bbde65e0d29994020e740c1ac1265d1b1196"
+    },
+    "dhananjay": {
+      "/kaggle/input/notebooks/dhananjayk2609/s6e11-fraud-part-3-final-blend-lb-0-953/oof/18_wide_stack_oof.npy": "733b7c49db03e669cec1dca5d0b18025501d55ed7efe55384ddc05f2e4cdb763",
+      "/kaggle/input/notebooks/dhananjayk2609/s6e11-fraud-part-3-final-blend-lb-0-953/oof/18_wide_stack_test.npy": "4cbf9dff119d6fddd22e5e3a809f2d5f4227d7b4c34a31cff907c4cd2497599d"
+    },
+    "megayak": {
+      "/kaggle/input/datasets/megayak/s6e11-target-first-lm/lm_oof.npy": "181ceac8f3a48fcf9a1702e1222ee13178f0688a28c1aff22c8f881532ea981a",
+      "/kaggle/input/datasets/megayak/s6e11-target-first-lm/lm_test.npy": "3168779be644a530c6bdc4c141cae168bfc2feb01ac21090c917cc978a7687d3"
+    },
+    "masaya": {
+      "/kaggle/input/datasets/masayakawamata/s6e11-gpt2-target-first-oof/oof.npy": "3468aaaeb7851739ec0de1e06b780da6d2777fcaeef638a6852c56e68e67a206",
+      "/kaggle/input/datasets/masayakawamata/s6e11-gpt2-target-first-oof/test.npy": "6c27aff7be744f7a0cc17809e0cd04fcdea0664234af88e3040a25235fb67906"
+    },
+    "own": {
+      "/kaggle/input/notebooks/ashml/s6e11-digit-glm-offset-oof/oof.parquet": "9f2fd7e105a44f7c01f61681f9449c65bfc2c76a8b8b6d52210d00302d11025b",
+      "/kaggle/input/notebooks/ashml/s6e11-digit-glm-offset-oof/test_scores.parquet": "068cb1d21529f3466c2a537183a69b607cb9106a2658e7cdf2f926de2290c80a"
+    }
+  },
+  "zone_checks": [
+    {
+      "fold": 0,
+      "cut_z1": 13.1,
+      "cut_z3": 34.8,
+      "rows_z1": 2557,
+      "rows_z3": 4825,
+      "fraud_z1": 0,
+      "fraud_z3": 0
+    },
+    {
+      "fold": 1,
+      "cut_z1": 13.1,
+      "cut_z3": 34.8,
+      "rows_z1": 2552,
+      "rows_z3": 4709,
+      "fraud_z1": 0,
+      "fraud_z3": 0
+    },
+    {
+      "fold": 2,
+      "cut_z1": 13.1,
+      "cut_z3": 34.8,
+      "rows_z1": 2587,
+      "rows_z3": 4877,
+      "fraud_z1": 0,
+      "fraud_z3": 0
+    },
+    {
+      "fold": 3,
+      "cut_z1": 13.1,
+      "cut_z3": 34.8,
+      "rows_z1": 2459,
+      "rows_z3": 4649,
+      "fraud_z1": 0,
+      "fraud_z3": 0
+    },
+    {
+      "fold": 4,
+      "cut_z1": 13.1,
+      "cut_z3": 34.8,
+      "rows_z1": 2581,
+      "rows_z3": 4847,
+      "fraud_z1": 0,
+      "fraud_z3": 0
+    }
+  ],
+  "seconds": 29.428831065999987,
+  "fold_sha256": "6133bec68225cb0860bc56c164005283417b69f88b6723e5138cd2f821af1b04",
+  "validation": "Meta-fold holdout on saved base OOF only. Base models are not refitted within the meta-folds."
+}

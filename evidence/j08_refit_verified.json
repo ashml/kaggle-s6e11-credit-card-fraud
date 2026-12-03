@@ -1,0 +1,12 @@
+{
+  "bce": {
+    "auc": 0.9527484420178879,
+    "test_rank_sha256": "ac009d1db7a9e8f777e73d81c518d16f6da9b661a8462c0ee7f22a0846222db4",
+    "test_rank_matches_submission": true
+  },
+  "pairwise": {
+    "auc": 0.9527536170292557,
+    "test_rank_sha256": "2b506fe3ebad3b26d45690dbaa6c71715cbf87d6fd638753f6af6c84c71e748c",
+    "test_rank_matches_submission": true
+  }
+}

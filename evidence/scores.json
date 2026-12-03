@@ -1,0 +1,364 @@
+{
+  "competition": "playground-series-s6e11",
+  "baseline": "P01_open_stacks.csv",
+  "scores": "Kaggle displayed precision",
+  "late_count": 31,
+  "late_vs_p01": {
+    "above": 4,
+    "equal": 3,
+    "below": 24
+  },
+  "submissions": [
+    {
+      "file": "late_J08_pairwise.csv",
+      "submission_ref": 59198372,
+      "late": true,
+      "oof_auc": 0.9527536170292557,
+      "public_auc": "0.95313",
+      "private_auc": "0.94952",
+      "private_delta_vs_p01": "0.00004"
+    },
+    {
+      "file": "late_P01_rishabh10_diagnostic.csv",
+      "submission_ref": 59198398,
+      "late": true,
+      "oof_auc": 0.9527670168209034,
+      "public_auc": "0.95321",
+      "private_auc": "0.94952",
+      "private_delta_vs_p01": "0.00004"
+    },
+    {
+      "file": "late_P01_xiffly10.csv",
+      "submission_ref": 59198376,
+      "late": true,
+      "oof_auc": 0.9527715698464688,
+      "public_auc": "0.95315",
+      "private_auc": "0.94951",
+      "private_delta_vs_p01": "0.00003"
+    },
+    {
+      "file": "late_J08_bce.csv",
+      "submission_ref": 59198371,
+      "late": true,
+      "oof_auc": 0.9527484420178879,
+      "public_auc": "0.95319",
+      "private_auc": "0.94950",
+      "private_delta_vs_p01": "0.00002"
+    },
+    {
+      "file": "P01_open_stacks.csv",
+      "submission_ref": 59106544,
+      "late": false,
+      "oof_auc": 0.9527568549849198,
+      "public_auc": "0.95324",
+      "private_auc": "0.94948",
+      "private_delta_vs_p01": "0.00000"
+    },
+    {
+      "file": "P03_P01_pairwise25.csv",
+      "submission_ref": 59174100,
+      "late": false,
+      "oof_auc": null,
+      "public_auc": "0.95325",
+      "private_auc": "0.94948",
+      "private_delta_vs_p01": "0.00000"
+    },
+    {
+      "file": "late_P01_attention05.csv",
+      "submission_ref": 59198378,
+      "late": true,
+      "oof_auc": 0.9527609007514808,
+      "public_auc": "0.95321",
+      "private_auc": "0.94948",
+      "private_delta_vs_p01": "0.00000"
+    },
+    {
+      "file": "late_P01_j03_05.csv",
+      "submission_ref": 59198388,
+      "late": true,
+      "oof_auc": 0.9527623439723336,
+      "public_auc": "0.95320",
+      "private_auc": "0.94948",
+      "private_delta_vs_p01": "0.00000"
+    },
+    {
+      "file": "late_P01_soft_extra_cells.csv",
+      "submission_ref": 59198399,
+      "late": true,
+      "oof_auc": 0.9527433422066425,
+      "public_auc": "0.95332",
+      "private_auc": "0.94948",
+      "private_delta_vs_p01": "0.00000"
+    },
+    {
+      "file": "late_P01_attention10.csv",
+      "submission_ref": 59198379,
+      "late": true,
+      "oof_auc": 0.9527549907676816,
+      "public_auc": "0.95316",
+      "private_auc": "0.94946",
+      "private_delta_vs_p01": "-0.00002"
+    },
+    {
+      "file": "B01.csv",
+      "submission_ref": 59106558,
+      "late": false,
+      "oof_auc": 0.952729551125765,
+      "public_auc": "0.95320",
+      "private_auc": "0.94939",
+      "private_delta_vs_p01": "-0.00009"
+    },
+    {
+      "file": "late_P01_B00_equal.csv",
+      "submission_ref": 59198380,
+      "late": true,
+      "oof_auc": 0.9527401580718917,
+      "public_auc": "0.95340",
+      "private_auc": "0.94937",
+      "private_delta_vs_p01": "-0.00011"
+    },
+    {
+      "file": "B02_xiffly10.csv",
+      "submission_ref": 59106585,
+      "late": false,
+      "oof_auc": 0.952715685963445,
+      "public_auc": "0.95334",
+      "private_auc": "0.94932",
+      "private_delta_vs_p01": "-0.00016"
+    },
+    {
+      "file": "B03_public20.csv",
+      "submission_ref": 59106570,
+      "late": false,
+      "oof_auc": 0.9527146053190478,
+      "public_auc": "0.95340",
+      "private_auc": "0.94930",
+      "private_delta_vs_p01": "-0.00018"
+    },
+    {
+      "file": "P01_public50.csv",
+      "submission_ref": 59198222,
+      "late": true,
+      "oof_auc": null,
+      "public_auc": "0.95369",
+      "private_auc": "0.94930",
+      "private_delta_vs_p01": "-0.00018"
+    },
+    {
+      "file": "B04_own_j03_10.csv",
+      "submission_ref": 59198287,
+      "late": true,
+      "oof_auc": 0.9527027291688793,
+      "public_auc": "0.95335",
+      "private_auc": "0.94928",
+      "private_delta_vs_p01": "-0.00020"
+    },
+    {
+      "file": "submission_wide_wall_own_floor.csv",
+      "submission_ref": 59198313,
+      "late": true,
+      "oof_auc": 0.9526782289691471,
+      "public_auc": "0.95336",
+      "private_auc": "0.94928",
+      "private_delta_vs_p01": "-0.00020"
+    },
+    {
+      "file": "submission_wide_wall_floor.csv",
+      "submission_ref": 59106387,
+      "late": false,
+      "oof_auc": 0.9527017949471989,
+      "public_auc": "0.95346",
+      "private_auc": "0.94925",
+      "private_delta_vs_p01": "-0.00023"
+    },
+    {
+      "file": "submission_wide_wall_two_regions.csv",
+      "submission_ref": 59198323,
+      "late": true,
+      "oof_auc": 0.9525516081224833,
+      "public_auc": "0.95347",
+      "private_auc": "0.94925",
+      "private_delta_vs_p01": "-0.00023"
+    },
+    {
+      "file": "submission_wide_wall_with_own_all10.csv",
+      "submission_ref": 59198322,
+      "late": true,
+      "oof_auc": 0.9526454217040426,
+      "public_auc": "0.95332",
+      "private_auc": "0.94923",
+      "private_delta_vs_p01": "-0.00025"
+    },
+    {
+      "file": "submission_wide_wall_with_own10.csv",
+      "submission_ref": 59198320,
+      "late": true,
+      "oof_auc": 0.9526485129883946,
+      "public_auc": "0.95332",
+      "private_auc": "0.94922",
+      "private_delta_vs_p01": "-0.00026"
+    },
+    {
+      "file": "submission_wide_wall_equal.csv",
+      "submission_ref": 59198315,
+      "late": true,
+      "oof_auc": 0.9526693703947813,
+      "public_auc": "0.95342",
+      "private_auc": "0.94920",
+      "private_delta_vs_p01": "-0.00028"
+    },
+    {
+      "file": "submission_compact.csv",
+      "submission_ref": 59198289,
+      "late": true,
+      "oof_auc": 0.951838488846345,
+      "public_auc": "0.95204",
+      "private_auc": "0.94919",
+      "private_delta_vs_p01": "-0.00029"
+    },
+    {
+      "file": "H01_ladder_cv20.csv",
+      "submission_ref": 59106605,
+      "late": false,
+      "oof_auc": null,
+      "public_auc": "0.95364",
+      "private_auc": "0.94917",
+      "private_delta_vs_p01": "-0.00031"
+    },
+    {
+      "file": "B00_public50.csv",
+      "submission_ref": 59198296,
+      "late": true,
+      "oof_auc": null,
+      "public_auc": "0.95377",
+      "private_auc": "0.94916",
+      "private_delta_vs_p01": "-0.00032"
+    },
+    {
+      "file": "P02_ladder_cv_open.csv",
+      "submission_ref": 59106595,
+      "late": false,
+      "oof_auc": null,
+      "public_auc": "0.95393",
+      "private_auc": "0.94894",
+      "private_delta_vs_p01": "-0.00054"
+    },
+    {
+      "file": "submission_compact_with_own.csv",
+      "submission_ref": 59198294,
+      "late": true,
+      "oof_auc": 0.9516933877872323,
+      "public_auc": "0.95180",
+      "private_auc": "0.94889",
+      "private_delta_vs_p01": "-0.00059"
+    },
+    {
+      "file": "submission_wide_with_tpu20.csv",
+      "submission_ref": 59198354,
+      "late": true,
+      "oof_auc": 0.9525593359604699,
+      "public_auc": "0.95318",
+      "private_auc": "0.94882",
+      "private_delta_vs_p01": "-0.00066"
+    },
+    {
+      "file": "submission_wide_tpu10_floor.csv",
+      "submission_ref": 59198312,
+      "late": true,
+      "oof_auc": 0.9526213279578621,
+      "public_auc": "0.95309",
+      "private_auc": "0.94861",
+      "private_delta_vs_p01": "-0.00087"
+    },
+    {
+      "file": "submission_wide_with_compact.csv",
+      "submission_ref": 59198343,
+      "late": true,
+      "oof_auc": 0.9525574472565805,
+      "public_auc": "0.95296",
+      "private_auc": "0.94857",
+      "private_delta_vs_p01": "-0.00091"
+    },
+    {
+      "file": "submission_wide_with_tpu10.csv",
+      "submission_ref": 59198352,
+      "late": true,
+      "oof_auc": 0.9525912532538833,
+      "public_auc": "0.95306",
+      "private_auc": "0.94856",
+      "private_delta_vs_p01": "-0.00092"
+    },
+    {
+      "file": "submission_wide_with_own20.csv",
+      "submission_ref": 59198345,
+      "late": true,
+      "oof_auc": 0.9524923638505387,
+      "public_auc": "0.95285",
+      "private_auc": "0.94850",
+      "private_delta_vs_p01": "-0.00098"
+    },
+    {
+      "file": "submission_wide_with_mlp10.csv",
+      "submission_ref": 59198344,
+      "late": true,
+      "oof_auc": 0.9525296557774614,
+      "public_auc": "0.95287",
+      "private_auc": "0.94843",
+      "private_delta_vs_p01": "-0.00105"
+    },
+    {
+      "file": "submission_wide_with_own10.csv",
+      "submission_ref": 59198335,
+      "late": true,
+      "oof_auc": 0.9525487487776808,
+      "public_auc": "0.95288",
+      "private_auc": "0.94840",
+      "private_delta_vs_p01": "-0.00108"
+    },
+    {
+      "file": "submission_wide_floor.csv",
+      "submission_ref": 59198302,
+      "late": true,
+      "oof_auc": 0.9525924235169382,
+      "public_auc": "0.95289",
+      "private_auc": "0.94828",
+      "private_delta_vs_p01": "-0.00120"
+    },
+    {
+      "file": "submission_wide_lm.csv",
+      "submission_ref": 59198303,
+      "late": true,
+      "oof_auc": 0.9525651344492123,
+      "public_auc": "0.95285",
+      "private_auc": "0.94824",
+      "private_delta_vs_p01": "-0.00124"
+    },
+    {
+      "file": "late_P01_extra_cells.csv",
+      "submission_ref": 59198392,
+      "late": true,
+      "oof_auc": 0.9503335181280415,
+      "public_auc": "0.95349",
+      "private_auc": "0.94786",
+      "private_delta_vs_p01": "-0.00162"
+    },
+    {
+      "file": "submission_own_tree_mlp.csv",
+      "submission_ref": 59198299,
+      "late": true,
+      "oof_auc": 0.9504932659335514,
+      "public_auc": "0.95050",
+      "private_auc": "0.94756",
+      "private_delta_vs_p01": "-0.00192"
+    },
+    {
+      "file": "submission_own_fixed_blend.csv",
+      "submission_ref": 59198292,
+      "late": true,
+      "oof_auc": 0.9505274056702383,
+      "public_auc": "0.95053",
+      "private_auc": "0.94745",
+      "private_delta_vs_p01": "-0.00203"
+    }
+  ]
+}

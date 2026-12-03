@@ -1,0 +1,49 @@
+{
+  "experiment": "LM02-SMOKE",
+  "format": "compact-aliases-v1",
+  "source": "https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep",
+  "devices": [
+    "TPU_0(process=0,(0,0,0,0))",
+    "TPU_1(process=0,(1,0,0,0))",
+    "TPU_2(process=0,(0,1,0,0))",
+    "TPU_3(process=0,(1,1,0,0))",
+    "TPU_4(process=0,(0,2,0,0))",
+    "TPU_5(process=0,(1,2,0,0))",
+    "TPU_6(process=0,(0,3,0,0))",
+    "TPU_7(process=0,(1,3,0,0))"
+  ],
+  "inputs": {
+    "train.csv": "87eaa10b8d17a7e4f657b8da1c66242431338bdd8b6ad45861521ac0c0e9fbd5",
+    "test.csv": "10f516959020357b565abaaa4fd25baae97fc2f536d0805695bb7cc15c1660f0",
+    "credit_card_fraud_2026.csv": "4e32b1ad4880cae452d1f2e5aa53224d38eb913c185455c00a3759df5eb3da61"
+  },
+  "tokenizer_sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+  "fold_sha256": "6133bec68225cb0860bc56c164005283417b69f88b6723e5138cd2f821af1b04",
+  "epochs": 1,
+  "orders": 2,
+  "replica_history": [
+    {
+      "epoch": 0,
+      "loss": 6.630724014380039,
+      "min": 0.0584495226542155
+    }
+  ],
+  "fold_metrics": {
+    "0": {
+      "roc_auc": {
+        "lm_mean": 0.3919297289261113,
+        "lm_marginal": 0.3988800237871054,
+        "lm_mean4": 0.3919297289261113
+      },
+      "train": [
+        {
+          "epoch": 0,
+          "loss": 6.0952492791253166,
+          "min": 0.003609740734100342
+        }
+      ],
+      "rows": 1221
+    }
+  },
+  "seconds": 10.009803733000012
+}

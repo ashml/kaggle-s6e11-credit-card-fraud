@@ -1,0 +1,508 @@
+{
+  "benchmark": "wide_wall_floor",
+  "benchmark_auc": 0.9527017949471989,
+  "reference_files": {
+    "artifacts/ensemble/oof.parquet": "8d05ed8c9c5744b0044959beb6d30ab2cbfe75b9a4b84c394c526cea06122592",
+    "artifacts/ensemble/test_scores.parquet": "28f9e2b345421ae08677aecc7352b12ae5e237afa9f455f0ac513fcdd4304eb2"
+  },
+  "fold_sha256": "6133bec68225cb0860bc56c164005283417b69f88b6723e5138cd2f821af1b04",
+  "zone_checks": [
+    {
+      "fold": 0,
+      "cut_z1": 13.1,
+      "cut_z3": 34.8,
+      "rows_z1": 2557,
+      "rows_z3": 4825,
+      "fraud_z1": 0,
+      "fraud_z3": 0
+    },
+    {
+      "fold": 1,
+      "cut_z1": 13.1,
+      "cut_z3": 34.8,
+      "rows_z1": 2552,
+      "rows_z3": 4709,
+      "fraud_z1": 0,
+      "fraud_z3": 0
+    },
+    {
+      "fold": 2,
+      "cut_z1": 13.1,
+      "cut_z3": 34.8,
+      "rows_z1": 2587,
+      "rows_z3": 4877,
+      "fraud_z1": 0,
+      "fraud_z3": 0
+    },
+    {
+      "fold": 3,
+      "cut_z1": 13.1,
+      "cut_z3": 34.8,
+      "rows_z1": 2459,
+      "rows_z3": 4649,
+      "fraud_z1": 0,
+      "fraud_z3": 0
+    },
+    {
+      "fold": 4,
+      "cut_z1": 13.1,
+      "cut_z3": 34.8,
+      "rows_z1": 2581,
+      "rows_z3": 4847,
+      "fraud_z1": 0,
+      "fraud_z3": 0
+    }
+  ],
+  "members": {
+    "wide": {
+      "files": {
+        "research/oof/goodpjw/wide_lm_stack_nested.npy": "69375871698f1adf2b4c666fc7f5180edf00ac6836668353b8e7e4ca43eb2722",
+        "research/oof/goodpjw/wide_lm_stack_test.npy": "b37471e6c34a50715284e807d68e15e5f3ad033e72400904f27876b24041f8cc"
+      },
+      "alignment": "Documented official CSV order",
+      "url": "https://www.kaggle.com/code/goodpjw2008/s6e11-part-12-wide-stack-2nd-lm-lb-0-95298"
+    },
+    "davut": {
+      "files": {
+        "research/oof/wall/oof_wall_stack.csv": "39dcfb1bc84aa619c78580fd32dd00af76d98688f0c08b96de6c01d5a9e4fb4a",
+        "research/oof/wall/test_wall_stack.csv": "0a78c6e02510240b10707b1e3a55777674bd76621efb4115fa7a9419acb1e24c"
+      },
+      "alignment": "Official ids and any available target/fold columns checked",
+      "url": "https://www.kaggle.com/code/davutkursun/s6e11-the-0-9526-wall-who-still-adds-signal"
+    },
+    "xgb_digit_te": {
+      "files": {
+        "artifacts\\campaign\\cpu_xgb_freq\\oof.parquet": "6e4fdbf6d835a53ff73cbf13495ce7e76e99ad5f5ceb15b62bfae315644e8c92",
+        "artifacts\\campaign\\cpu_xgb_freq\\test_scores.parquet": "03ce3cd5d91103190e0a301ad20bb0f0bf116d98c16e555116b6676086784296"
+      },
+      "alignment": "Official ids and any available target/fold columns checked",
+      "url": null
+    },
+    "xgb_digit_te_freq": {
+      "files": {
+        "artifacts\\campaign\\cpu_xgb_freq\\oof.parquet": "6e4fdbf6d835a53ff73cbf13495ce7e76e99ad5f5ceb15b62bfae315644e8c92",
+        "artifacts\\campaign\\cpu_xgb_freq\\test_scores.parquet": "03ce3cd5d91103190e0a301ad20bb0f0bf116d98c16e555116b6676086784296"
+      },
+      "alignment": "Official ids and any available target/fold columns checked",
+      "url": null
+    }
+  },
+  "recipes": {
+    "two_logit_rank_z1": {
+      "space": "logit_rank",
+      "weights": {
+        "wide": 0.5,
+        "davut": 0.5
+      },
+      "zone": "z1",
+      "kind": "control"
+    },
+    "anchor_xgb_digit_te_5": {
+      "space": "logit_rank",
+      "weights": {
+        "two_logit_rank_none": 0.95,
+        "xgb_digit_te": 0.05
+      },
+      "zone": "z1",
+      "kind": "sensitivity"
+    },
+    "anchor_xgb_digit_te_10": {
+      "space": "logit_rank",
+      "weights": {
+        "two_logit_rank_none": 0.9,
+        "xgb_digit_te": 0.1
+      },
+      "zone": "z1",
+      "kind": "primary"
+    },
+    "anchor_xgb_digit_te_20": {
+      "space": "logit_rank",
+      "weights": {
+        "two_logit_rank_none": 0.8,
+        "xgb_digit_te": 0.2
+      },
+      "zone": "z1",
+      "kind": "sensitivity"
+    },
+    "anchor_xgb_digit_te_freq_5": {
+      "space": "logit_rank",
+      "weights": {
+        "two_logit_rank_none": 0.95,
+        "xgb_digit_te_freq": 0.05
+      },
+      "zone": "z1",
+      "kind": "sensitivity"
+    },
+    "anchor_xgb_digit_te_freq_10": {
+      "space": "logit_rank",
+      "weights": {
+        "two_logit_rank_none": 0.9,
+        "xgb_digit_te_freq": 0.1
+      },
+      "zone": "z1",
+      "kind": "primary"
+    },
+    "anchor_xgb_digit_te_freq_20": {
+      "space": "logit_rank",
+      "weights": {
+        "two_logit_rank_none": 0.8,
+        "xgb_digit_te_freq": 0.2
+      },
+      "zone": "z1",
+      "kind": "sensitivity"
+    }
+  },
+  "metrics": {
+    "two_logit_rank_z1": {
+      "auc": 0.9527017949471989,
+      "delta": 0.0,
+      "paired_95": [
+        0.0,
+        0.0
+      ],
+      "wins": 0,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.9518450520327597,
+          "delta": 0.0
+        },
+        {
+          "fold": 1,
+          "auc": 0.9526661378077612,
+          "delta": 0.0
+        },
+        {
+          "fold": 2,
+          "auc": 0.9575978193947625,
+          "delta": 0.0
+        },
+        {
+          "fold": 3,
+          "auc": 0.9528238319423329,
+          "delta": 0.0
+        },
+        {
+          "fold": 4,
+          "auc": 0.9485788654866593,
+          "delta": 0.0
+        }
+      ],
+      "segments": {
+        "no_cvv_retries": {
+          "rows": 642088,
+          "fraud": 5990,
+          "auc": 0.9343759834551802,
+          "delta": 0.0
+        },
+        "control_bottom_half": {
+          "rows": 349980,
+          "fraud": 129,
+          "auc": 0.7355664301739617,
+          "delta": 0.0
+        }
+      }
+    },
+    "anchor_xgb_digit_te_5": {
+      "auc": 0.9526894501946174,
+      "delta": -1.2344752581524237e-05,
+      "paired_95": [
+        -3.643204395720333e-05,
+        1.1742538794154856e-05
+      ],
+      "wins": 3,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.9518594878544119,
+          "delta": 1.4435821652170056e-05
+        },
+        {
+          "fold": 1,
+          "auc": 0.9527164896880156,
+          "delta": 5.035188025437343e-05
+        },
+        {
+          "fold": 2,
+          "auc": 0.9575612540799314,
+          "delta": -3.656531483109404e-05
+        },
+        {
+          "fold": 3,
+          "auc": 0.9528246537919058,
+          "delta": 8.218495729517272e-07
+        },
+        {
+          "fold": 4,
+          "auc": 0.9484862077732914,
+          "delta": -9.265771336786077e-05
+        }
+      ],
+      "segments": {
+        "no_cvv_retries": {
+          "rows": 642088,
+          "fraud": 5990,
+          "auc": 0.9343417503243677,
+          "delta": -3.4233130812522106e-05
+        },
+        "control_bottom_half": {
+          "rows": 349980,
+          "fraud": 129,
+          "auc": 0.7351980562976765,
+          "delta": -0.0003683738762851885
+        }
+      }
+    },
+    "anchor_xgb_digit_te_10": {
+      "auc": 0.9526602159918363,
+      "delta": -4.15789553626621e-05,
+      "paired_95": [
+        -8.979692024278793e-05,
+        6.6390095174637234e-06
+      ],
+      "wins": 2,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.9518551608381026,
+          "delta": 1.0108805342912142e-05
+        },
+        {
+          "fold": 1,
+          "auc": 0.9527500037503683,
+          "delta": 8.386594260711977e-05
+        },
+        {
+          "fold": 2,
+          "auc": 0.9575125179341869,
+          "delta": -8.530146057561527e-05
+        },
+        {
+          "fold": 3,
+          "auc": 0.9528080614413622,
+          "delta": -1.577050097067989e-05
+        },
+        {
+          "fold": 4,
+          "auc": 0.9483785097466636,
+          "delta": -0.00020035573999566125
+        }
+      ],
+      "segments": {
+        "no_cvv_retries": {
+          "rows": 642088,
+          "fraud": 5990,
+          "auc": 0.9342836493243911,
+          "delta": -9.2334130789129e-05
+        },
+        "control_bottom_half": {
+          "rows": 349980,
+          "fraud": 129,
+          "auc": 0.734528823444417,
+          "delta": -0.0010376067295447822
+        }
+      }
+    },
+    "anchor_xgb_digit_te_20": {
+      "auc": 0.9525505032400302,
+      "delta": -0.00015129170716862012,
+      "paired_95": [
+        -0.00024784952980746696,
+        -5.47338845297733e-05
+      ],
+      "wins": 1,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.9517939267186526,
+          "delta": -5.1125314107114406e-05
+        },
+        {
+          "fold": 1,
+          "auc": 0.9527673107527145,
+          "delta": 0.00010117294495326501
+        },
+        {
+          "fold": 2,
+          "auc": 0.9573695565018816,
+          "delta": -0.00022826289288091495
+        },
+        {
+          "fold": 3,
+          "auc": 0.9527275885412259,
+          "delta": -9.624340110703233e-05
+        },
+        {
+          "fold": 4,
+          "auc": 0.9481096825960398,
+          "delta": -0.0004691828906194795
+        }
+      ],
+      "segments": {
+        "no_cvv_retries": {
+          "rows": 642088,
+          "fraud": 5990,
+          "auc": 0.9340959122168002,
+          "delta": -0.0002800712383800308
+        },
+        "control_bottom_half": {
+          "rows": 349980,
+          "fraud": 129,
+          "auc": 0.7326484216015858,
+          "delta": -0.0029180085723758964
+        }
+      }
+    },
+    "anchor_xgb_digit_te_freq_5": {
+      "auc": 0.9526814118609206,
+      "delta": -2.0383086278483105e-05,
+      "paired_95": [
+        -4.417645578052677e-05,
+        3.4102832235605605e-06
+      ],
+      "wins": 1,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.9518422916947693,
+          "delta": -2.7603379904039826e-06
+        },
+        {
+          "fold": 1,
+          "auc": 0.9527102473598804,
+          "delta": 4.410955211919809e-05
+        },
+        {
+          "fold": 2,
+          "auc": 0.9575611266854797,
+          "delta": -3.6692709282859504e-05
+        },
+        {
+          "fold": 3,
+          "auc": 0.9528073405751961,
+          "delta": -1.6491367136772794e-05
+        },
+        {
+          "fold": 4,
+          "auc": 0.9484903651824724,
+          "delta": -8.850030418683374e-05
+        }
+      ],
+      "segments": {
+        "no_cvv_retries": {
+          "rows": 642088,
+          "fraud": 5990,
+          "auc": 0.9343343271446329,
+          "delta": -4.1656310547311115e-05
+        },
+        "control_bottom_half": {
+          "rows": 349980,
+          "fraud": 129,
+          "auc": 0.7351102891443553,
+          "delta": -0.0004561410296064494
+        }
+      }
+    },
+    "anchor_xgb_digit_te_freq_10": {
+      "auc": 0.9526448859808597,
+      "delta": -5.690896633911192e-05,
+      "paired_95": [
+        -0.00010454264154476743,
+        -9.275291133456402e-06
+      ],
+      "wins": 1,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.951821107344089,
+          "delta": -2.394468867072952e-05
+        },
+        {
+          "fold": 1,
+          "auc": 0.9527405827753032,
+          "delta": 7.44449675419423e-05
+        },
+        {
+          "fold": 2,
+          "auc": 0.957513015083267,
+          "delta": -8.480431149548995e-05
+        },
+        {
+          "fold": 3,
+          "auc": 0.9527754267114447,
+          "delta": -4.840523088822657e-05
+        },
+        {
+          "fold": 4,
+          "auc": 0.9483863118800373,
+          "delta": -0.00019255360662195908
+        }
+      ],
+      "segments": {
+        "no_cvv_retries": {
+          "rows": 642088,
+          "fraud": 5990,
+          "auc": 0.9342701293950723,
+          "delta": -0.00010585406010799048
+        },
+        "control_bottom_half": {
+          "rows": 349980,
+          "fraud": 129,
+          "auc": 0.7343393740223274,
+          "delta": -0.0012270561516343204
+        }
+      }
+    },
+    "anchor_xgb_digit_te_freq_20": {
+      "auc": 0.952522139867091,
+      "delta": -0.00017965508010777661,
+      "paired_95": [
+        -0.0002750352287127551,
+        -8.427493150279817e-05
+      ],
+      "wins": 1,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.9517253316978953,
+          "delta": -0.00011972033486440381
+        },
+        {
+          "fold": 1,
+          "auc": 0.9527457904119158,
+          "delta": 7.965260415454534e-05
+        },
+        {
+          "fold": 2,
+          "auc": 0.9573721074980982,
+          "delta": -0.00022571189666431568
+        },
+        {
+          "fold": 3,
+          "auc": 0.9526632263784618,
+          "delta": -0.0001606055638710968
+        },
+        {
+          "fold": 4,
+          "auc": 0.9481344406202218,
+          "delta": -0.00044442486643747614
+        }
+      ],
+      "segments": {
+        "no_cvv_retries": {
+          "rows": 642088,
+          "fraud": 5990,
+          "auc": 0.9340715661609054,
+          "delta": -0.0003044172942748835
+        },
+        "control_bottom_half": {
+          "rows": 349980,
+          "fraud": 129,
+          "auc": 0.7322853212881613,
+          "delta": -0.0032811088858004656
+        }
+      }
+    }
+  },
+  "caveat": "Scores share upstream fold training. Paired intervals condition on saved predictions and ignore recipe selection."
+}

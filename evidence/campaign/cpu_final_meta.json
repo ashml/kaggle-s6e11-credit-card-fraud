@@ -1,0 +1,128 @@
+{
+  "control": 0.9527454277981238,
+  "sources": {
+    "s6e11-fraud-series-artifacts": {
+      "wide_lm_stack_nested.npy": "69375871698f1adf2b4c666fc7f5180edf00ac6836668353b8e7e4ca43eb2722",
+      "wide_lm_stack_test.npy": "b37471e6c34a50715284e807d68e15e5f3ad033e72400904f27876b24041f8cc"
+    },
+    "s6e11-the-0-9526-wall-who-still-adds-signal": {
+      "oof_wall_stack.csv": "39dcfb1bc84aa619c78580fd32dd00af76d98688f0c08b96de6c01d5a9e4fb4a",
+      "test_wall_stack.csv": "0a78c6e02510240b10707b1e3a55777674bd76621efb4115fa7a9419acb1e24c"
+    },
+    "s6e11-fraud-part-3-final-blend-lb-0-953": {
+      "18_wide_mix_oof.npy": "4fb2390a5fc4906665fb09e8f6a7eedab57608556c534eaef95dd5659c42a228",
+      "18_wide_mix_test.npy": "ad0845ac60d58156653bafa8e221236e7b1a6c87efc67e004f835e89626ef576"
+    },
+    "s6e11-fraud-wide-pooled-stack-every-bank-found": {
+      "oof.csv": "4d78b50609ff330784fe0d45d744ddc0fd9bb6d1ec10157017d0ddb867de2415",
+      "submission.csv": "96429dd96a780d3117d6474bfa04f3435b10ad55f0f0c9ee0b8409e4ae413d59"
+    },
+    "s6e11-shared-token-context-splines": {
+      "oof.parquet": "cd78f7d38067989f76b09c447729ddc73265f930e09545c3badacd2fad545f27",
+      "test_scores.parquet": "3edd488b888b5ccf9e42297c91da3d82933d7caa1fb4182ec70fea4d49cfcebc"
+    }
+  },
+  "metrics": {
+    "bce": {
+      "auc": 0.9527484420178879,
+      "delta": 3.0142197642068162e-06,
+      "paired_95": [
+        -1.5904128603732469e-06,
+        7.618852388786879e-06
+      ],
+      "wins": 5,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.9518991086517369,
+          "delta": 1.2433954865720409e-08
+        },
+        {
+          "fold": 1,
+          "auc": 0.9527012241040794,
+          "delta": 1.7151643260104876e-06
+        },
+        {
+          "fold": 2,
+          "auc": 0.9576188363721178,
+          "delta": 6.64936894445578e-06
+        },
+        {
+          "fold": 3,
+          "auc": 0.9528833453479765,
+          "delta": 5.192100703599323e-06
+        },
+        {
+          "fold": 4,
+          "auc": 0.9486133381145817,
+          "delta": 1.3236594252896694e-06
+        }
+      ],
+      "segments": {
+        "no_cvv_retries": {
+          "rows": 642088,
+          "fraud": 5990,
+          "auc": 0.9344529526222298,
+          "delta": 3.409508129603722e-06
+        },
+        "control_bottom_half": {
+          "rows": 349980,
+          "fraud": 126,
+          "auc": 0.7327181197852964,
+          "delta": 5.272040463866201e-05
+        }
+      }
+    },
+    "pairwise": {
+      "auc": 0.9527536170292557,
+      "delta": 8.189231131752364e-06,
+      "paired_95": [
+        -3.829035528180273e-06,
+        2.0207497791685e-05
+      ],
+      "wins": 3,
+      "folds": [
+        {
+          "fold": 0,
+          "auc": 0.951889593567741,
+          "delta": -9.50265004096007e-06
+        },
+        {
+          "fold": 1,
+          "auc": 0.9527074850753049,
+          "delta": 7.97613555147958e-06
+        },
+        {
+          "fold": 2,
+          "auc": 0.9576236400751029,
+          "delta": 1.1453071929623526e-05
+        },
+        {
+          "fold": 3,
+          "auc": 0.9529092499222241,
+          "delta": 3.1096674951269776e-05
+        },
+        {
+          "fold": 4,
+          "auc": 0.9486087456999556,
+          "delta": -3.2687552008470178e-06
+        }
+      ],
+      "segments": {
+        "no_cvv_retries": {
+          "rows": 642088,
+          "fraud": 5990,
+          "auc": 0.9344551653512762,
+          "delta": 5.622237175928468e-06
+        },
+        "control_bottom_half": {
+          "rows": 349980,
+          "fraud": 126,
+          "auc": 0.7328665490484421,
+          "delta": 0.0002011496677842839
+        }
+      }
+    }
+  },
+  "qualification": "Meta-layer F42, reused precomputed public base OOF with shared training rows."
+}

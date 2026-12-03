@@ -1,0 +1,92 @@
+{
+  "metrics": {
+    "lm_mean": {
+      "raw_auc": 0.9497660304758433,
+      "fold_rank_auc": 0.9497771063972763,
+      "test_cdf_auc": 0.9497757477610236,
+      "raw_fold_auc": [
+        0.9475199567696256,
+        0.9505383972284038,
+        0.9549453115504647,
+        0.949735116173735,
+        0.9461458007998457
+      ],
+      "raw_fold_median": [
+        -2.39650297164917,
+        -2.407597541809082,
+        -2.39382266998291,
+        -2.419569492340088,
+        -2.3983407020568848
+      ],
+      "test_fold_median": [
+        -2.3975207805633545,
+        -2.409498929977417,
+        -2.3930470943450928,
+        -2.416159152984619,
+        -2.4032840728759766
+      ]
+    },
+    "lm_marginal": {
+      "raw_auc": 0.9497357075493131,
+      "fold_rank_auc": 0.9497438717966027,
+      "test_cdf_auc": 0.9497438248742124,
+      "raw_fold_auc": [
+        0.9475915001919415,
+        0.9504478322019443,
+        0.954952656928121,
+        0.9496999320011917,
+        0.9460265316283821
+      ],
+      "raw_fold_median": [
+        -2.3666114807128906,
+        -2.3837051391601562,
+        -2.369007110595703,
+        -2.394855499267578,
+        -2.369770050048828
+      ],
+      "test_fold_median": [
+        -2.3679580688476562,
+        -2.3864402770996094,
+        -2.36798095703125,
+        -2.3894577026367188,
+        -2.3736190795898438
+      ]
+    },
+    "lm_mean4": {
+      "raw_auc": 0.949492254860951,
+      "fold_rank_auc": 0.9495039815431088,
+      "test_cdf_auc": 0.949502091782689,
+      "raw_fold_auc": [
+        0.9471104211509531,
+        0.9502228007780831,
+        0.9549228295369143,
+        0.9495122861881433,
+        0.9457505532989613
+      ],
+      "raw_fold_median": [
+        -2.396272659301758,
+        -2.406674385070801,
+        -2.396052360534668,
+        -2.4226455688476562,
+        -2.396378517150879
+      ],
+      "test_fold_median": [
+        -2.398716926574707,
+        -2.409684181213379,
+        -2.3938732147216797,
+        -2.415774345397949,
+        -2.404308319091797
+      ]
+    }
+  },
+  "sources": {
+    "artifacts\\campaign\\tpu_full\\oof.parquet": "f5a7fdc752d66ef5aa4bacfa8b3fab20c6dd48c493e8147d67005c61bda92777",
+    "artifacts\\campaign\\tpu_full\\test_scores.parquet": "be15a2efa396ca3ee28cd549954f6630e29d2e432a7cf4983fdbc3f86e8d8e90",
+    "artifacts\\campaign\\tpu_full\\parts\\fold_0.npz": "9ebba2725cb611ec00458fcf42f4d8b9f8513f2aae1494a0026506f6c36b2d3f",
+    "artifacts\\campaign\\tpu_full\\parts\\fold_1.npz": "cac35044a569250f9c718da177c02a1fc4392be848a8833fc6853c4c2db7ed6e",
+    "artifacts\\campaign\\tpu_full\\parts\\fold_2.npz": "04a034546bdade4a245b9dd3f9aa55de1c45e745a230fe579a384dee0d4a57c1",
+    "artifacts\\campaign\\tpu_full\\parts\\fold_3.npz": "94f22f51e9556eea7775c929962395f76e7b70536d786bca079d27cd54e3035c",
+    "artifacts\\campaign\\tpu_full\\parts\\fold_4.npz": "edde3e84fc20b6fbc926a6db6f27043c9c879c4ae25d1494d47e107749eead6f"
+  },
+  "validation": "No label is used to fit score maps. Shared fold OOF selection remains exploratory."
+}
