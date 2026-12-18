@@ -4,6 +4,7 @@
 
 | Route | Inputs | Verification |
 |---|---|---|
+| **Public J08 refit** | Official CSVs and GitHub release asset `j08-meta-inputs.npz` | Train both learned corrections, compare OOF AUC, and check submission rank hashes |
 | Public P01 replay | Official CSVs and GitHub release asset `p01-pre-zone.npz` | Pooled and fold AUC within `1e-12`, identical order and ties on all test IDs |
 | P01 component replay | Official CSVs and historical `replay-p01.zip` | Rebuild the 50/25/25 blend from the three original OOF/test pairs and verify the same result |
 | Full candidate replay | Official CSVs and `replay-full.zip` | OOF metrics and exact rankings for all 39 scored candidates |
@@ -36,6 +37,16 @@ kaggle competitions download -c playground-series-s6e11 -p .local/data
 python -m zipfile -e .local/data/playground-series-s6e11.zip .local/data
 ```
 
+## Train J08 from the GitHub release
+
+Save `j08-meta-inputs.npz` to `.local/`. It contains OOF and test arrays for the 15 disagreement features and the ranking offset. These inputs were generated with the archived five-member prediction bank. The release asset omits raw transaction fields, IDs, labels, and fitted J08 coefficients. The command refits both objectives on five folds using the official train labels and applies the low-risk thresholds learned from the corresponding training partitions. [Download J08 inputs](https://github.com/ashml/kaggle-s6e11-credit-card-fraud/releases/download/v1.1.0/j08-meta-inputs.npz) · [Asset checksum](../evidence/j08_public_input.json)
+
+```bash
+python scripts/refit.py j08 --data-dir .local/data --j08-features .local/j08-meta-inputs.npz --output runs/j08
+```
+
+The expected pooled OOF AUCs are **0.9527536170292557** for Pairwise and **0.9527484420178879** for BCE. `refit_comparison.json` reports the score differences and `submission_verification.json` compares the regenerated CSVs and test rankings with the historical late submissions. The late Pairwise receipt reports **0.94952 private AUC**. The private score can be checked against the receipt and is calculated by Kaggle on labels it holds. [Kaggle receipts](../evidence/kaggle_receipts.json) · [Public training verification](../evidence/j08_public_verified.json)
+
 ## Replay P01 from the GitHub release
 
 Save `p01-pre-zone.npz` to `.local/`. The asset contains just the project's blended OOF and test ranks before the risk adjustment. It uses twice the average rank to store every ordering and tie exactly in integer arrays. The program rebuilds the split and risk rules from the Kaggle CSVs and verifies the resulting P01 ranking and OOF AUC. The release includes the blended scores as the starting point. [Download the asset](https://github.com/ashml/kaggle-s6e11-credit-card-fraud/releases/download/v1.0.0/p01-pre-zone.npz) · [Asset checksum](../evidence/public_replay.json)
@@ -48,7 +59,7 @@ Expected pooled out-of-fold ROC AUC is **0.9527568549849198**. The output folder
 
 ## Replay from the original component predictions
 
-The full source-level replay was checked using locally archived component inputs. These archives include third-party outputs and training artifacts. The GitHub release supplies the public P01 replay asset. Users with the historical working directory can rebuild the two original archives with the commands below. The builder checks each file against the input manifest. An updated notebook output with a different SHA-256 cannot replace a frozen input for an exact replay.
+The full source-level replay was checked using locally archived component inputs. These archives include third-party outputs and training artifacts. GitHub serves the J08 meta-features and the P01 blended ranks in their respective releases. Users with the historical working directory can rebuild the two original archives with the commands below. The builder checks each file against the input manifest. An updated notebook output with a different SHA-256 cannot replace a frozen input for an exact replay.
 
 ```bash
 python scripts/build_snapshot.py --workspace /path/to/s6e11 --output .local/replay-p01.zip --scope p01

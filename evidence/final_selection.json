@@ -1,0 +1,10 @@
+{
+  "competition": "playground-series-s6e11",
+  "team": "ASHML",
+  "source": "https://www.kaggle.com/competitions/playground-series-s6e11/submissions",
+  "query": "Kaggle SDK competition_submissions with SUBMISSION_GROUP_SELECTED",
+  "selected": [
+    {"ref": 59106544, "file": "P01_open_stacks.csv", "public_auc": "0.95324", "private_auc": "0.94948"},
+    {"ref": 59106387, "file": "submission_wide_wall_floor.csv", "public_auc": "0.95346", "private_auc": "0.94925"}
+  ]
+}

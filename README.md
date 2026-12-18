@@ -1,56 +1,43 @@
 # Credit card fraud ranking · Kaggle S6E11
 
-**163rd on the private leaderboard · 0.94948 private ROC AUC · 0.952756855 out-of-fold ROC AUC**
+**J08 Pairwise · 0.952753617 OOF ROC AUC · 0.94952 private ROC AUC**
 
-A case study in fraud ranking on a synthetic, highly imbalanced tabular dataset. The project covers feature engineering, CPU and TPU experiments, cross-validation, a blend of public out-of-fold predictions, and a post-deadline audit of rejected candidates. [Competition](https://www.kaggle.com/competitions/playground-series-s6e11) · [Leaderboard](https://www.kaggle.com/competitions/playground-series-s6e11/leaderboard)
+I built a pairwise ranking model that learns when to correct a fraud ensemble based on disagreement between its members. I also trained separate fraud models on the raw transaction features and tested which of their signals improved a strong ensemble. Kaggle scored J08 privately after the deadline. The official entry scored **0.94948 private AUC**. [Competition](https://www.kaggle.com/competitions/playground-series-s6e11) · [Kaggle scores](evidence/scores.json)
 
-| Candidate | OOF AUC | Public AUC | Private AUC |
-|---|---:|---:|---:|
-| B00 · Wide + LM and Davut, with Z1 | 0.952701795 | 0.95346 | 0.94925 |
-| B01 · equal blend of four public stacks | 0.952729551 | 0.95320 | 0.94939 |
-| **P01 · primary OOF candidate** | **0.952756855** | 0.95324 | **0.94948** |
-| P02 · Ladder and Davut | — | **0.95393** | 0.94894 |
-| P03 · P01 with a pairwise correction | holdout only | 0.95325 | **0.94948** |
-| J08 pairwise · late diagnostic | 0.952753617 | 0.95313 | 0.94952 |
-| P01 + 10% Rishabh · late diagnostic | 0.952767017 | 0.95321 | 0.94952 |
+| Candidate | OOF AUC | Private AUC | Role |
+|---|---:|---:|---|
+| **J08 Pairwise** | **0.952753617** | **0.94952** | My learned ranking model, scored after the deadline |
+| P01 | 0.952756855 | 0.94948 | Fixed-weight fallback in this case study and the official scoring submission |
+| My standalone tree + MLP blend | 0.950493266 | 0.94756 | Best private result using only models I trained from raw features |
 
-Kaggle evaluated **eight on-time and 31 late submissions**. The late results are diagnostics. They did not change the official ranking. [All scores and submission IDs](evidence/scores.json) · [Leaderboard record](evidence/leaderboard.json)
+## My model
 
-## The approach
-
-The train set contains 699,960 transactions, including 11,689 frauds (1.67%). The test set contains 299,984 rows. Repeated numeric values and their digits carried signal, so we tested fold-local target encodings, additive GLMs, shallow LightGBM corrections, and several neural or language-model members. We then evaluated new members by their marginal contribution to strong frozen ensembles on a common five-fold stratified split (seed 42). [Experiments and ablations](docs/EXPERIMENTS.md)
+The train set contains 699,960 synthetic transactions, of which 11,689 are frauds. My J03 model used a GLM with a four-leaf LightGBM correction. Its features included smoothed target encodings for recurring numeric values and their digits, shared numeric-token encodings, conditional ranks, and splines. J03 reached **0.951095 OOF AUC** before normalization. I used its predictions as one of five inputs to J08. Four inputs came from credited public stacks. [Feature experiments](docs/EXPERIMENTS.md#experiment-map) · [J03 metrics](evidence/campaign/cpu_joint_structured.json)
 
 ```mermaid
 flowchart LR
-    A[Davut stack] -->|50%| D[Blend logit ranks]
-    B[Dhan Wide Mix] -->|25%| D
-    C[Sameer Nested Winner] -->|25%| D
-    D --> E[Apply low-risk rules Z1 and Z3]
-    E --> F[P01: OOF scores and submission ranks]
+    A[My J03 GLM with shallow boosting] --> C[Disagreements in three risk bands]
+    B[Four public OOF prediction pairs] --> C
+    C --> D[Train pairwise correction on five folds]
+    D --> E[Apply bounded correction and low-risk rules]
+    E --> F[J08 test ranking]
 ```
 
-P01 turns each member's predictions into logit-transformed percentile ranks, averages them, and moves rows in two low-risk regions to the bottom while preserving their order. Region thresholds for each validation fold are fitted using that fold's training partition. The final ensemble uses credited public prediction pairs. The repository includes our own models and a separate CPU training route. [Protocol and limitations](docs/EXPERIMENTS.md#validation)
+J08 starts from a fixed blend and measures how far each model's rank differs from it in low, middle, and high risk ranges. On each training partition, it pairs frauds with non-frauds near the same baseline rank and fits a regularized logistic ranking loss. The learned score adds a bounded correction before the low-risk rules are applied. I compared this objective with binary cross-entropy using the same inputs. [J08 implementation](cpu_final_meta.py) · [Validation and ablations](docs/EXPERIMENTS.md#learned-ranking-with-j08)
 
-The private audit favored the OOF route. P02 led our public scores and finished last among our eight timely files on private. Four late variants beat P01 by **0.00002–0.00004**, three tied at the displayed precision, and 24 scored lower. The strongest adverse ablation was the hard extension of low-risk regions, which raised public AUC and cut private AUC by **0.00162**. [Postmortem](docs/EXPERIMENTS.md#private-leaderboard-audit)
+Compared with its fixed input blend, J08 Pairwise gained **+0.00000819 OOF** on 3 of 5 folds, with a paired interval crossing zero. Its private AUC beat P01 by **+0.00004** at Kaggle's reported precision. The comparison uses a fixed bank of base OOF predictions. [J08 audit](evidence/campaign/cpu_final_meta.json) · [Submission receipts](evidence/kaggle_receipts.json)
 
-![Scatter plot of public versus private AUC for all 39 submissions, highlighting P01, P03, P02, J08 pairwise and the hard zone expansion.](figures/leaderboard_transfer.png)
+## Why I kept P01
 
-## Reproduce the result
+P01 averaged the logit ranks of three public prediction pairs with fixed weights of **50% Davut, 25% Dhan Wide Mix, and 25% Sameer**, then applied fold-fitted low-risk rules. It beat the earlier B00 blend by **+0.00005506 OOF** on all five folds and all five ID blocks. This made it a strong fallback with fewer fitted parameters and a reproducible OOF score. Before the deadline, J08 had no clear OOF advantage over P01. Kaggle's selected finals were **P01 (0.94948)** and **B00 (0.94925)**. J08 was evaluated in the late audit. [Final selection](evidence/final_selection.json) · [OOF audit](evidence/final_audit.json)
 
-Use Python **3.12** and an isolated environment. Download the three competition CSVs from Kaggle and place them in `.local/data/`. Download the 3.1 MB P01 scores from the release. They capture the ensemble ordering before the low-risk adjustment. [GitHub release](https://github.com/ashml/kaggle-s6e11-credit-card-fraud/releases/tag/v1.0.0) · [Setup and source hashes](docs/REPRODUCE.md)
+## Reproduce J08 on CPU
+
+Use Python **3.12** in an isolated environment. Put the three official competition CSVs in `.local/data/` and download `j08-meta-inputs.npz` to `.local/`. The archive contains the frozen meta-features. The script trains both corrections, regenerates the predictions and checks them against the historical evidence. [J08 release](https://github.com/ashml/kaggle-s6e11-credit-card-fraud/releases/tag/v1.1.0) · [Reproduction guide](docs/REPRODUCE.md)
 
 ```bash
 python -m pip install -r requirements.txt
-python scripts/replay.py --scope p01 --data-dir .local/data --p01-scores .local/p01-pre-zone.npz --output runs/p01
+python scripts/refit.py j08 --data-dir .local/data --j08-features .local/j08-meta-inputs.npz --output runs/j08
 ```
 
-The public replay recomputes the F42 folds, fits the risk thresholds, rebuilds P01, checks the train AUC, and verifies the test rank hash against the submitted file. The source-level replay of all 39 candidates uses the original historical prediction snapshot. Kaggle public and private scores come from submission receipts. [Verification reports](evidence/)
-
-| Where | What to find |
-|---|---|
-| [Experiments](docs/EXPERIMENTS.md) | Feature engineering, model families, selection, and postmortem |
-| [Reproduction](docs/REPRODUCE.md) | Exact replay, local refits, notebook builds, and provenance |
-| [Experiment log](docs/EXPERIMENT_LOG.ru.md) | Chronological notes in Russian, including failed attempts |
-| [Evidence](evidence/) | JSON metrics, source hashes, submission checksums, and Kaggle receipts |
-
-The upstream work includes OOF pairs from DavutKursun, Dhananjay K, Sameer Shaikh, goodpjw2008, Megayak, Masaya Kawamata, and other participants cited in the [input manifest](evidence/inputs.json). The target-first LM experiment builds on the Storyteller notebook and the S6E10 target-first approach. [DavutKursun](https://www.kaggle.com/code/davutkursun/s6e11-gpt-2-storyteller-on-tpu-seed-2027-8-ep) · [S6E10 write-up](https://www.kaggle.com/competitions/playground-series-s6e10/discussion/754683)
+The guide also covers training the standalone GLM + LightGBM blend from raw data, replaying P01, and the 39-file audit. [Experiment log in Russian](docs/EXPERIMENT_LOG.ru.md) · [Input provenance](evidence/inputs.json)

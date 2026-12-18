@@ -1,14 +1,17 @@
 """Refit the original standalone tree blend or the J08 meta-layer on CPU."""
 
 import argparse
+import hashlib
 import shutil
 import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
 import numpy as np
+import pandas as pd
+from scipy.stats import rankdata
 
-from inputs import EVIDENCE, ROOT, copy_data, load_json, unpack_snapshot, write_json
+from inputs import EVIDENCE, ROOT, copy_data, load_json, sha256, unpack_snapshot, verify as verify_input, write_json
 
 sys.path.insert(0, str(ROOT))
 
@@ -25,17 +28,39 @@ J08_INPUTS = {
 }
 
 
-def refit_j08(work, snapshot, output):
+def refit_j08(work, args, output):
     from cpu_final_meta import main
 
+    if args.j08_features is not None:
+        verify_input(args.j08_features, load_json(EVIDENCE / "j08_public_input.json"))
+        main(root=work, out=output, meta_inputs=args.j08_features)
+        return
+
     sources = [f"{folder}/{name}" for folder, *names in J08_INPUTS.values() for name in names]
-    unpack_snapshot(snapshot, work / "archive", "full", names=sources)
+    unpack_snapshot(args.snapshot, work / "archive", "full", names=sources)
     for slug, (folder, *names) in J08_INPUTS.items():
         destination = work / slug
         destination.mkdir()
         for name in names:
             shutil.move(work / "archive" / folder / name, destination / name)
-    main(root=work, out=output)
+    main(root=work, out=output, export_features=args.export_j08_features)
+
+
+def export_j08_submissions(output):
+    from blend import percentile
+
+    reference = load_json(EVIDENCE / "submission_checksums.json")
+    scores = pd.read_parquet(output / "test_scores.parquet")
+    checks = {}
+    for name in ("bce", "pairwise"):
+        filename = f"late_J08_{name}.csv"
+        path = output / filename
+        pd.DataFrame({"id": scores.id, "is_fraud": percentile(scores[name])}).to_csv(path, index=False)
+        digest = hashlib.sha256(rankdata(scores[name]).astype("<f8").tobytes()).hexdigest()
+        checks[name] = {"rank_sha256": digest, "rank_match": digest == reference[filename]["rank_sha256"],
+                        "csv_sha256": sha256(path), "historical_csv_sha256": reference[filename]["sha256"]}
+    write_json(output / "submission_verification.json", checks)
+    print(f"J08 submission ranks matched: {sum(item['rank_match'] for item in checks.values())}/2")
 
 
 def verify(output, run):
@@ -58,12 +83,19 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("model", choices=("trees", "j08"))
     parser.add_argument("--data-dir", type=Path, required=True)
-    parser.add_argument("--snapshot", type=Path)
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument("--snapshot", type=Path)
+    source.add_argument("--j08-features", type=Path, help="Release archive for training the J08 meta-layer")
+    parser.add_argument("--export-j08-features", type=Path, help="Save the inputs derived from the historical snapshot")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--threads", type=int, default=4, help="Thread count for the tree blend")
     args = parser.parse_args()
-    if args.model == "j08" and args.snapshot is None:
-        parser.error("j08 requires the full input snapshot")
+    if args.model == "j08" and args.snapshot is None and args.j08_features is None:
+        parser.error("j08 requires --snapshot or --j08-features")
+    if args.model == "trees" and (args.snapshot or args.j08_features or args.export_j08_features):
+        parser.error("tree training uses the competition CSVs directly")
+    if args.export_j08_features is not None and args.snapshot is None:
+        parser.error("--export-j08-features requires --snapshot")
     if args.threads < 1:
         parser.error("--threads must be positive")
     output = args.output.resolve()
@@ -77,7 +109,7 @@ def main():
         copy_data(args.data_dir, data)
         results = work / "results"
         if args.model == "j08":
-            refit_j08(work, args.snapshot, results)
+            refit_j08(work, args, results)
             run = "cpu_final_meta"
         else:
             from train import main as train
@@ -86,6 +118,8 @@ def main():
             run = "own_trees"
         results.rename(output)
     verify(output, run)
+    if run == "cpu_final_meta":
+        export_j08_submissions(output)
 
 
 if __name__ == "__main__":

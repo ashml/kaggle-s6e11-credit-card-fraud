@@ -14,7 +14,24 @@ The [source fraud dataset](https://www.kaggle.com/datasets/uditjain13/credit-car
 - **Ranking.** With average ranks for ties, transform each model via `logit((rank − 0.5) / n)` on OOF and test separately. For P01 use weights `0.50 / 0.25 / 0.25` for Davut / Dhan Wide Mix / Sameer Nested Winner. Subtract more than the range of the blended score from each flagged row, preserving the score order within the flagged and unflagged groups.
 - **Z1 and Z3.** Z1 means merchant risk below the minimum positive risk on the fitted partition. Z3 requires zero CVV retries and prior disputes, zero in six behavioral flags, and `velocity_score <= 4.1`. Among rows that meet those conditions, it uses the minimum positive merchant risk to define the lower region. The final union is refitted on full train for test. Z3's predicates come from published EDA of the same training dataset, which limits the independence of its validation. [Risk rules in code](../stack_experiments.py) · [Public EDA](https://www.kaggle.com/code/mathsonchain/s6e11-fraud-what-worked-what-didn-t)
 
-## Why the final recipe changed
+## Learned ranking with J08
+
+J08 takes the disagreements of five predictions with a fixed anchor. The anchor uses 50% Davut, 25% Dhan Wide Mix, and 25% Sameer. J08 also observes the Wide + LM stack and my J03 GLM with four-leaf boosting, shared numeric-token target encoding, conditional ranks, and splines. The Dhan and Sameer artifacts used for J08 are later versions than the files used for P01. Their SHA-256 hashes are recorded with the results. [J03 metrics](../evidence/campaign/cpu_joint_structured.json) · [J08 inputs](../evidence/campaign/cpu_final_meta.json)
+
+I multiply each of the five disagreements by three smooth functions of the anchor percentile. This gives the model 15 features and lets it treat disagreements differently near the low, middle, and high ends of the ranking. Within each fold's training partition, it samples non-fraud partners near each fraud at three rank-window widths. The pairwise variant minimizes a regularized logistic loss on fraud/non-fraud score differences. A BCE variant uses the same features and ranking offset. For validation and test, I clip each correction to ±0.12, scale it by 0.25, and apply Z1/Z3 after adding it to the anchor. [Training code](../cpu_final_meta.py)
+
+| Candidate | OOF AUC | Private AUC | Evaluation |
+|---|---:|---:|---|
+| J08 anchor | 0.952745428 | — | Matched OOF control |
+| J08 BCE | 0.952748442 | 0.94950 | Late Kaggle score |
+| **J08 Pairwise** | **0.952753617** | **0.94952** | Late Kaggle score |
+| P01 | 0.952756855 | 0.94948 | Official scoring submission |
+
+The pairwise variant improved on its anchor by `0.00000819` OOF, with 3/5 fold wins and a paired 95% interval of `[−0.00000383, +0.00002021]`. Its direct comparison against P01 was also within CV noise. The late private result provides a second measurement at Kaggle's reported precision. The contribution of J03 to J08 was not measured in a standalone matched ablation. [J08 audit](../evidence/campaign/cpu_final_meta.json) · [Direct comparison with P01](../evidence/diagnostic_oof.json)
+
+Two late files contained only models I trained. The tree and MLP blend scored `0.950493266` OOF and `0.94756` private. The GLM and LightGBM blend scored `0.950527406` OOF and `0.94745` private. These provide a direct benchmark for the gain available from combining predictions with the wider OOF bank. [Kaggle scores](../evidence/scores.json)
+
+## Why P01 was a useful fallback
 
 | Step | Result | Decision |
 |---|---:|---|
@@ -27,6 +44,8 @@ The [source fraud dataset](https://www.kaggle.com/datasets/uditjain13/credit-car
 | Ladder mix (P02) | 0.95393 public | Public comparator with no matched full OOF |
 
 The final-day ablations reproduced P01 before applying any new corrections. P01 + 10% Xiffly attained a slightly higher point estimate (`0.952771570`) with 3/5 fold wins and an interval crossing zero. P01 + 10% Rishabh attained `0.952767017` using a base F42 bank with a different meta-layer seed. Both were scored after the deadline. The hard extension to low-risk cells dropped OOF AUC to `0.950333518`. In fold-local checks, the added cells contained 49 frauds among 44,626 rows. [Final audit](../evidence/final_audit.json) · [Full diagnostic OOF audit](../evidence/diagnostic_oof.json)
+
+Kaggle's selected finals were P01 and B00. P01 had the better OOF and private AUC of the two, while B00 was the simpler Z1-only control. J08 is the primary model in this case study because it exposes and retrains the learned correction. P01 is its fixed-weight fallback and remains the official scoring submission. [Final selection](../evidence/final_selection.json)
 
 ## Experiment map
 
@@ -52,5 +71,7 @@ Recipe names are arguments to `python build_notebook.py`. See the [chronological
 ## Private leaderboard audit
 
 P01 and P03 tied at `0.94948` at Kaggle's displayed precision. P02's `0.95393` public ranked first among the team's timely files, while its `0.94894` private ranked last. The 50/50 P01/P02 blend also fell below P01 (`0.94930` private). The two best late candidates were J08 pairwise and P01 + Rishabh, both at `0.94952`. P01 + Xiffly and J08 BCE followed at `0.94951` and `0.94950`. There are no private labels for a paired confidence interval. [All 39 scores](../evidence/scores.json)
+
+![Public and private AUC for all 39 submissions](../figures/leaderboard_transfer.png)
 
 The second-place write-up offers a useful comparison. D1 reported `0.953299` CV and scored `0.95003` private. Its bank held individual OOF model predictions and its meta-layer combined a group-penalized regularized model with a smaller forward-selected model. Our central P01 worked with three already aggregated stacks. The difference in available model-level signals is a plausible contributor to the gap. The published ablations do not identify its exact share. [Second-place solution](https://www.kaggle.com/competitions/playground-series-s6e11/writeups/2nd-place-solution)

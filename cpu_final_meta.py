@@ -68,20 +68,7 @@ def disagreement(pairs, anchor, split):
     return np.column_stack([delta * gate[:, None] for gate in (1 - lo, lo - hi, hi)])
 
 
-def main(root=Path("/kaggle/input"), out=Path("/kaggle/working")):
-    out.mkdir(parents=True, exist_ok=True)
-    data, = {p.parent for p in root.rglob("sample_submission.csv") if "playground-series-s6e11" in p.parts}
-    cols = ["id", "merchant_risk_score", "velocity_score", *FLAGS]
-    train = pd.read_csv(data / "train.csv", usecols=[*cols, TARGET])
-    test = pd.read_csv(data / "test.csv", usecols=cols)
-    np.testing.assert_array_equal(test.id, pd.read_csv(data / "sample_submission.csv", usecols=["id"]).id)
-    y = train[TARGET].to_numpy(np.int8)
-    split = list(StratifiedKFold(5, shuffle=True, random_state=42).split(y, y))
-    folds = np.zeros(len(y), dtype=np.int8)
-    for fold, (_, valid) in enumerate(split):
-        folds[valid] = fold
-    train["fold"] = folds
-    zones, _ = risk_zones(train, test, y, folds)
+def build_meta_inputs(root, train, test):
     sources = {}
 
     def predict_pair(slug, filenames, columns=None):
@@ -104,16 +91,45 @@ def main(root=Path("/kaggle/input"), out=Path("/kaggle/working")):
     own = predict_pair("s6e11-shared-token-context-splines", ("oof.parquet", "test_scores.parquet"),
                        ("offset_shared_context_splines",) * 2)
     anchor = weighted((davut, dhan, sameer), (.5, .25, .25))
-    baseline = demote(anchor, zones["z1_z3"])
-    control = evaluate(baseline.oof, baseline.oof, y, folds, train.cvv_retry_count.to_numpy())
-    np.testing.assert_allclose(control["auc"], .9527454277981238, atol=2e-10, rtol=0)
-    x = disagreement((wide, davut, dhan, sameer, own), anchor, "oof")
-    q = disagreement((wide, davut, dhan, sameer, own), anchor, "test")
-    rank_anchor = anchor.transformed("logit_rank")
+    members = (wide, davut, dhan, sameer, own)
+    return disagreement(members, anchor, "oof"), disagreement(members, anchor, "test"), anchor.transformed("logit_rank"), sources
+
+
+def main(root=Path("/kaggle/input"), out=Path("/kaggle/working"), *, meta_inputs=None, export_features=None):
+    out.mkdir(parents=True, exist_ok=True)
+    data, = {p.parent for p in root.rglob("sample_submission.csv") if "playground-series-s6e11" in p.parts}
+    cols = ["id", "merchant_risk_score", "velocity_score", *FLAGS]
+    train = pd.read_csv(data / "train.csv", usecols=[*cols, TARGET])
+    test = pd.read_csv(data / "test.csv", usecols=cols)
+    np.testing.assert_array_equal(test.id, pd.read_csv(data / "sample_submission.csv", usecols=["id"]).id)
+    y = train[TARGET].to_numpy(np.int8)
+    split = list(StratifiedKFold(5, shuffle=True, random_state=42).split(y, y))
+    folds = np.zeros(len(y), dtype=np.int8)
+    for fold, (_, valid) in enumerate(split):
+        folds[valid] = fold
+    train["fold"] = folds
+    zones, _ = risk_zones(train, test, y, folds)
+
+    if meta_inputs is None:
+        x, q, rank_anchor, sources = build_meta_inputs(root, train, test)
+    else:
+        with np.load(meta_inputs, allow_pickle=False) as archive:
+            x, q = archive["train_disagreement"], archive["test_disagreement"]
+            rank_anchor = arrays_pair(archive["base_oof"], archive["base_test"], len(train), len(test))
+        for matrix, rows in ((x, len(train)), (q, len(test))):
+            if matrix.shape != (rows, 15) or not np.isfinite(matrix).all():
+                raise ValueError(f"Invalid J08 feature matrix: {matrix.shape}")
+        sources = {"meta_input_sha256": sha256(meta_inputs)}
+
     base_oof, base_test = rank_anchor.oof, rank_anchor.test
+    if export_features is not None:
+        with export_features.open("xb") as handle:
+            np.savez_compressed(handle, train_disagreement=x, test_disagreement=q, base_oof=base_oof, base_test=base_test)
     held = {name: np.empty(len(y)) for name in ("bce", "pairwise")}
     query = {name: [] for name in held}
     base_rank = demote(Pair(base_oof, base_test), zones["z1_z3"])
+    control = evaluate(base_rank.oof, base_rank.oof, y, folds, train.cvv_retry_count.to_numpy())
+    np.testing.assert_allclose(control["auc"], .9527454277981238, atol=2e-10, rtol=0)
     for fold, (fit, valid) in enumerate(split):
         center, scale, coefs = fit_corrections(x[fit], base_oof[fit], y[fit])
         for name, coef in coefs.items():
