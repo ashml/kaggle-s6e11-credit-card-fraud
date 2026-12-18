@@ -25,7 +25,7 @@ P01 = "P01_open_stacks.csv"
 ATOL = 1e-12
 
 
-def rebuild_p01(work):
+def load_p01_data(work):
     columns = ["id", "merchant_risk_score", "velocity_score", *FLAGS]
     train = pd.read_csv(work / "train.csv", usecols=[*columns, TARGET])
     test = pd.read_csv(work / "test.csv", usecols=columns)
@@ -34,7 +34,13 @@ def rebuild_p01(work):
     for fold, (_, valid) in enumerate(StratifiedKFold(5, shuffle=True, random_state=42).split(y, y)):
         folds[valid] = fold
     train["fold"] = folds
-    assert hashlib.sha256(folds.tobytes()).hexdigest() == load_json(EVIDENCE / "ensemble.json")["fold_sha256"]
+    expected_fold_hash = load_json(EVIDENCE / "ensemble.json")["fold_sha256"]
+    if hashlib.sha256(folds.tobytes()).hexdigest() != expected_fold_hash:
+        raise ValueError("Cross-validation fold hash differs")
+    return train, test, y, folds
+
+
+def blend_p01(work, train, test):
 
     def csv_pair(folder, left, right, columns):
         directory = work / "research/oof" / folder
@@ -45,7 +51,19 @@ def rebuild_p01(work):
     dhan_folder = work / "research/public_refresh_20261126/dhan/predictions/oof"
     dhan_values = [np.load(dhan_folder / f"18_wide_mix_{part}.npy", allow_pickle=False) for part in ("oof", "test")]
     dhan = arrays_pair(*dhan_values, len(train), len(test))
-    raw = weighted([pair.transformed("logit_rank") for pair in (davut, dhan, sameer)], (.5, .25, .25))
+    return weighted([pair.transformed("logit_rank") for pair in (davut, dhan, sameer)], (.5, .25, .25))
+
+
+def rebuild_p01(work, scores=None):
+    train, test, y, folds = load_p01_data(work)
+    if scores is None:
+        raw = blend_p01(work, train, test)
+    else:
+        expected = load_json(EVIDENCE / "public_replay.json")["sha256"]
+        if sha256(scores) != expected:
+            raise ValueError(f"P01 score archive checksum differs: {scores}")
+        with np.load(scores, allow_pickle=False) as archive:
+            raw = arrays_pair(archive["oof"], archive["test"], len(train), len(test))
     zones, counts = risk_zones(train, test, y, folds)
     result = demote(raw, zones["z1_z3"])
 
@@ -139,10 +157,14 @@ def verify_submissions(out, sample_ids, scope):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data-dir", type=Path, required=True)
-    parser.add_argument("--snapshot", type=Path, required=True)
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument("--snapshot", type=Path, help="Original historical component predictions")
+    source.add_argument("--p01-scores", type=Path, help="Public pre-zone blend scores, for P01 only")
     parser.add_argument("--output", type=Path, required=True, help="New directory for verified results")
     parser.add_argument("--scope", choices=("p01", "full"), default="full")
     args = parser.parse_args()
+    if args.p01_scores is not None and args.scope != "p01":
+        parser.error("--p01-scores requires --scope p01")
     output = args.output.resolve()
     if output.exists():
         parser.error(f"Output already exists: {output}")
@@ -150,13 +172,15 @@ def main():
     with TemporaryDirectory(prefix="s6e11-", dir=output.parent) as temp:
         work = Path(temp)
         copy_data(args.data_dir, work)
-        unpack_snapshot(args.snapshot, work, args.scope)
-        auc = rebuild_full(work) if args.scope == "full" else rebuild_p01(work)
+        if args.snapshot is not None:
+            unpack_snapshot(args.snapshot, work, args.scope)
+        auc = rebuild_full(work) if args.scope == "full" else rebuild_p01(work, args.p01_scores)
         out = work / "artifacts"
         ids = pd.read_csv(work / "sample_submission.csv", usecols=["id"]).id.to_numpy()
         verified = verify_submissions(out, ids, args.scope)
         write_json(out / "replay_report.json", {
-            "scope": args.scope, "p01_oof_auc": auc, "auc_tolerance": ATOL,
+            "scope": args.scope, "input": "pre-zone blend scores" if args.p01_scores else "historical snapshot",
+            "p01_oof_auc": auc, "auc_tolerance": ATOL,
             "submission_rank_match_count": len(verified), "submissions": verified,
         })
         if args.scope == "full":

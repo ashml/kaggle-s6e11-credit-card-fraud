@@ -1,0 +1,15 @@
+{
+  "scope": "p01",
+  "input": "pre-zone blend scores",
+  "p01_oof_auc": 0.9527568549849198,
+  "auc_tolerance": 1e-12,
+  "submission_rank_match_count": 1,
+  "submissions": {
+    "P01_open_stacks.csv": {
+      "path": "P01_open_stacks.csv",
+      "rank_sha256": "8ae65597ac61bb1c5ff03db148e7cfef244676c24c9296dfeb7b70976c89e51d",
+      "csv_sha256": "6b9da76db08d09910a4bccf5eab63302979bc4a62a44db4c63730a2b6caf8861",
+      "archived_csv_sha256": "6b9da76db08d09910a4bccf5eab63302979bc4a62a44db4c63730a2b6caf8861"
+    }
+  }
+}

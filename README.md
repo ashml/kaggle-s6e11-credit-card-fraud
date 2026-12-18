@@ -37,15 +37,14 @@ The private audit favored the OOF route. P02 led our public scores and finished 
 
 ## Reproduce the result
 
-Use Python **3.12** and an isolated environment. Download the three competition CSVs from Kaggle and place them in `.local/data/`. Use the companion snapshots supplied with this project for the historical prediction inputs. The underlying data and prediction files live outside Git. [Setup, source hashes and snapshot details](docs/REPRODUCE.md)
+Use Python **3.12** and an isolated environment. Download the three competition CSVs from Kaggle and place them in `.local/data/`. Download the 3.1 MB P01 scores from the release. They capture the ensemble ordering before the low-risk adjustment. [GitHub release](https://github.com/ashml/kaggle-s6e11-credit-card-fraud/releases/tag/v1.0.0) · [Setup and source hashes](docs/REPRODUCE.md)
 
 ```bash
 python -m pip install -r requirements.txt
-python scripts/replay.py --scope p01 --data-dir .local/data --snapshot .local/replay-p01.zip --output runs/p01
-python scripts/replay.py --data-dir .local/data --snapshot .local/replay-full.zip --output runs/full
+python scripts/replay.py --scope p01 --data-dir .local/data --p01-scores .local/p01-pre-zone.npz --output runs/p01
 ```
 
-The small replay rebuilds P01 and its train predictions. The full replay rebuilds all 39 evaluated submission rankings and checks the ensemble, batch, and final-audit metrics against the archived evidence. Kaggle public and private scores come from submission receipts. The held-back test labels remain with Kaggle.
+The public replay recomputes the F42 folds, fits the risk thresholds, rebuilds P01, checks the train AUC, and verifies the test rank hash against the submitted file. The source-level replay of all 39 candidates uses the original historical prediction snapshot. Kaggle public and private scores come from submission receipts. [Verification reports](evidence/)
 
 | Where | What to find |
 |---|---|

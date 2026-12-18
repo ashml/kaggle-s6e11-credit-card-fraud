@@ -4,7 +4,8 @@
 
 | Route | Inputs | Verification |
 |---|---|---|
-| Exact P01 replay | Official CSVs and `replay-p01.zip` | Pooled and fold AUC within `1e-12`, identical order and ties on all test IDs |
+| Public P01 replay | Official CSVs and GitHub release asset `p01-pre-zone.npz` | Pooled and fold AUC within `1e-12`, identical order and ties on all test IDs |
+| P01 component replay | Official CSVs and historical `replay-p01.zip` | Rebuild the 50/25/25 blend from the three original OOF/test pairs and verify the same result |
 | Full candidate replay | Official CSVs and `replay-full.zip` | OOF metrics and exact rankings for all 39 scored candidates |
 | Standalone CPU fit | Official CSVs | Train the original digit-TE GLM, four-leaf LightGBM and GLM-offset model, then compare OOF to the historical run |
 | J08 meta-layer refit | Official CSVs and `replay-full.zip` | Refit both disagreement corrections and compare OOF to the historical run |
@@ -14,9 +15,11 @@ The exact replay starts from frozen upstream and own-model predictions. Retraini
 
 ## Environment and inputs
 
-Create an isolated Python 3.12 environment. The replay has been exercised on Windows with Python 3.12.13.
+Clone the repository and create an isolated Python 3.12 environment. The replay has been exercised on Windows with Python 3.12.13.
 
 ```bash
+git clone https://github.com/ashml/kaggle-s6e11-credit-card-fraud.git
+cd kaggle-s6e11-credit-card-fraud
 python -m venv .venv
 ```
 
@@ -33,7 +36,19 @@ kaggle competitions download -c playground-series-s6e11 -p .local/data
 python -m zipfile -e .local/data/playground-series-s6e11.zip .local/data
 ```
 
-Copy the associated snapshot archive into `.local/`. Users who have the original working directory can rebuild both archives after Git checkout with the commands below. The builder checks every input against the manifest before packing it. An updated notebook output with a different SHA-256 cannot replace a frozen input for an exact replay.
+## Replay P01 from the GitHub release
+
+Save `p01-pre-zone.npz` to `.local/`. The asset contains just the project's blended OOF and test ranks before the risk adjustment. It uses twice the average rank to store every ordering and tie exactly in integer arrays. The program rebuilds the split and risk rules from the Kaggle CSVs and verifies the resulting P01 ranking and OOF AUC. The release includes the blended scores as the starting point. [Download the asset](https://github.com/ashml/kaggle-s6e11-credit-card-fraud/releases/download/v1.0.0/p01-pre-zone.npz) · [Asset checksum](../evidence/public_replay.json)
+
+```bash
+python scripts/replay.py --scope p01 --data-dir .local/data --p01-scores .local/p01-pre-zone.npz --output runs/p01
+```
+
+Expected pooled out-of-fold ROC AUC is **0.9527568549849198**. The output folder includes `P01_open_stacks.csv`, `p01_oof.parquet`, `p01_metrics.json`, and `replay_report.json`. Kaggle keeps the private labels. The verified test rank hash ties the reproduced prediction to the submission whose receipt reports **0.94948 private AUC**. [Public replay report](../evidence/p01_public_verified.json) · [Kaggle receipts](../evidence/kaggle_receipts.json)
+
+## Replay from the original component predictions
+
+The full source-level replay was checked using locally archived component inputs. These archives include third-party outputs and training artifacts. The GitHub release supplies the public P01 replay asset. Users with the historical working directory can rebuild the two original archives with the commands below. The builder checks each file against the input manifest. An updated notebook output with a different SHA-256 cannot replace a frozen input for an exact replay.
 
 ```bash
 python scripts/build_snapshot.py --workspace /path/to/s6e11 --output .local/replay-p01.zip --scope p01

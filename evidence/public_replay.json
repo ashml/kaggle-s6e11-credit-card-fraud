@@ -1,0 +1,7 @@
+{
+  "asset": "p01-pre-zone.npz",
+  "bytes": 3100791,
+  "sha256": "bbbaa0dfe423045550ea5573b4e81959f77dcc92f90395c9a9aeae8e6cb6042d",
+  "contents": "Two positional arrays containing twice the average rank of the P01 ensemble before low-risk adjustment. No feature, ID, label or component prediction columns.",
+  "release": "https://github.com/ashml/kaggle-s6e11-credit-card-fraud/releases/tag/v1.0.0"
+}
